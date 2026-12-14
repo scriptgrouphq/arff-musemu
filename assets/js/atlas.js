@@ -25,7 +25,7 @@ function hatchPattern(ctx) {
     const c = document.createElement('canvas');
     c.width = c.height = 12;
     const g = c.getContext('2d');
-    g.strokeStyle = `rgba(${COL.ac2},0.42)`;
+    g.strokeStyle = `rgba(${COL.hist},0.5)`;
     g.lineWidth = 1;
     g.beginPath();
     g.moveTo(-3, 15);
@@ -515,18 +515,19 @@ export class Atlas {
     ctx.beginPath();
     for (const o of offs) this._ringPath(ctx, set.coast, o, s, cx, cy, hw, hh, false);
     ctx.stroke();
-    // country borders: bold Scarlet Red
-    const bw = clamp(1.7 + (this.cam.z - 3) * 0.3, 1.7, 3.4);
-    ctx.lineWidth = bw;
+    // other countries: thin, light Electric Blue
+    ctx.lineWidth = clamp(0.8 + (this.cam.z - 3) * 0.08, 0.8, 1.3);
     ctx.strokeStyle = COL.border;
     ctx.beginPath();
     for (const o of offs) this._ringPath(ctx, set.borders, o, s, cx, cy, hw, hh, false);
     ctx.stroke();
-    if (arm && this.cam.z > 3.4) {
+    // present-day Armenia: bold Scarlet Red (same weight as before)
+    if (arm) {
+      const bw = clamp(1.7 + (this.cam.z - 3) * 0.3, 1.7, 3.4);
       ctx.beginPath();
       for (const o of offs) this._ringPath(ctx, arm.rings, o, s, cx, cy, hw, hh, true);
-      ctx.strokeStyle = COL.armLine;
-      ctx.lineWidth = bw + 0.8;
+      ctx.strokeStyle = COL.armBorder;
+      ctx.lineWidth = bw;
       ctx.stroke();
     }
   }
@@ -601,23 +602,23 @@ export class Atlas {
           ctx.beginPath();
           this._ringPath(ctx, t.rings, o, s, cx, cy, hw, hh, true);
           if (k === 'solid') {
-            ctx.fillStyle = `rgba(${COL.ac},${0.13 * t.a})`;
+            ctx.fillStyle = `rgba(${COL.hist},${0.14 * t.a})`;
             ctx.fill('evenodd');
-            ctx.strokeStyle = `rgba(${COL.ac2},${0.9 * t.a})`;
-            ctx.lineWidth = 1.4;
+            ctx.strokeStyle = `rgba(${COL.hist},${0.95 * t.a})`;
+            ctx.lineWidth = 1.5;
             ctx.stroke();
           } else if (k === 'ghost') {
             ctx.globalAlpha = 0.5 * t.a;
             ctx.fillStyle = hatchPattern(ctx);
             ctx.fill('evenodd');
             ctx.globalAlpha = 1;
-            ctx.strokeStyle = `rgba(${COL.ac2},${0.4 * t.a})`;
-            ctx.lineWidth = 1;
+            ctx.strokeStyle = `rgba(${COL.hist},${0.6 * t.a})`;
+            ctx.lineWidth = 1.5;
             ctx.stroke();
           } else {
             ctx.setLineDash([5, 4]);
-            ctx.strokeStyle = `rgba(${COL.ac2},${0.7 * t.a})`;
-            ctx.lineWidth = 1.3;
+            ctx.strokeStyle = `rgba(${COL.hist},${0.9 * t.a})`;
+            ctx.lineWidth = 1.5;
             ctx.stroke();
             ctx.setLineDash([]);
           }
@@ -953,10 +954,11 @@ export class Atlas {
       for (const o of offs) {
         ctx.beginPath();
         this._ringPath(ctx, rings, o, s, cx, cy, hw, hh, true);
-        ctx.fillStyle = gap ? `rgba(${COL.ac},0.05)` : `rgba(${COL.ac},0.15)`;
+        const cc = modern ? COL.ac : COL.hist;
+        ctx.fillStyle = gap ? `rgba(${cc},0.05)` : `rgba(${cc},0.15)`;
         ctx.fill('evenodd');
-        ctx.strokeStyle = gap ? `rgba(${COL.ac2},0.6)` : `rgba(${COL.ac2},0.95)`;
-        ctx.lineWidth = 1.8;
+        ctx.strokeStyle = modern ? (gap ? 'rgba(195,38,56,0.7)' : COL.armBorder) : gap ? `rgba(${COL.hist},0.6)` : `rgba(${COL.hist},0.95)`;
+        ctx.lineWidth = modern ? 2.6 : 1.5;
         ctx.setLineDash(gap ? [6, 5] : []);
         ctx.stroke();
       }

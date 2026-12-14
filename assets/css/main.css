@@ -1327,3 +1327,16 @@ body{overscroll-behavior-y:contain}
 /* reveal can never leave content invisible (JS observer is an enhancement) */
 @keyframes revealFallback{to{opacity:1;transform:none}}
 .motion-ok .reveal:not(.in){animation:revealFallback .01s 2.6s forwards}
+
+/* ── map caption show/hide ── */
+.cap-toggle{position:absolute;left:clamp(14px,2vw,32px);bottom:calc(clamp(14px,3vh,32px) + var(--cap-h,0px) + 8px);z-index:6;display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 14px;border:1px solid var(--line-2);border-radius:999px;background:var(--s1);color:var(--tx2);font:600 12px var(--f-ui);box-shadow:var(--shadow)}
+.cap-toggle::before{content:'';width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translate(-2px,-2px);transition:transform .25s}
+.atlas-caption{transition:opacity .25s var(--ease),transform .3s var(--ease)}
+.cap-hidden .atlas-caption{opacity:0;transform:translateY(16px);pointer-events:none;visibility:hidden}
+.cap-hidden .cap-toggle{bottom:clamp(14px,3vh,32px)}
+.cap-hidden .cap-toggle::before{transform:rotate(-135deg) translate(-2px,-2px)}
+.with-borders .cap-toggle,.info-open .cap-toggle{display:none}
+/* ── intro: free touch scroll on small screens ── */
+#intro{overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y;place-items:start center}
+#intro .intro-inner{margin:auto 0}
+#introMap,.intro-shade{position:fixed}

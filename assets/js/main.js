@@ -118,6 +118,21 @@ function syncAtlas() {
   if (app.atlasOpen && !borders.isOpen) frameAtlas();
 }
 
+function initCapToggle() {
+  const v = $('atlasView'), b = $('capToggle'), cap = $('atlasCaption');
+  if (!b) return;
+  const apply = (hide) => {
+    v.classList.toggle('cap-hidden', hide);
+    b.setAttribute('aria-expanded', String(!hide));
+    b.firstElementChild.textContent = hide ? 'Ցոյց տալ' : 'Թաքցնել';
+  };
+  const measure = () => v.style.setProperty('--cap-h', (v.classList.contains('cap-hidden') ? 0 : cap.offsetHeight) + 'px');
+  apply(matchMedia('(max-width:700px)').matches);
+  b.addEventListener('click', () => { apply(!v.classList.contains('cap-hidden')); measure(); });
+  if (window.ResizeObserver) new ResizeObserver(measure).observe(cap);
+  measure();
+}
+
 function frameAtlas({ instant = false } = {}) {
   const ev = curEvent();
   const wide = innerWidth > 900;
@@ -723,6 +738,7 @@ async function boot() {
   search = new Search($('search'), { onAction, aboutIndex: () => about.index() });
   guardVisitor();
   initAuth();
+  initCapToggle();
   // swipe down closes panels on touch screens
   swipeToClose(document.querySelector('#sheet .sheet-panel'), { scroller: document.querySelector('#sheet .sheet-body'), isOpen: () => sheet.isOpen, onClose: () => sheet.close() });
   swipeToClose(document.querySelector('#viewer .viewer-panel'), { scroller: document.querySelector('#viewer .viewer-meta') || document.querySelector('#viewer .viewer-panel'), isOpen: () => viewer.isOpen, onClose: () => viewer.close() });
