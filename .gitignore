@@ -1,0 +1,4 @@
+node_modules/
+.DS_Store
+# full OCR text of the source books is kept out of the public repository
+docs/research/*/ocr/

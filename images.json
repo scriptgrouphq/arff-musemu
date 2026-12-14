@@ -1,0 +1,1944 @@
+{
+ "version": 2,
+ "images": [
+  {
+   "id": "programme-1998-cover",
+   "kind": "publication",
+   "title": "Հ.Յ.Դ. Ծրագիր, 1998",
+   "caption": "Հ.Յ.Դ. Ծրագիրի հրատարակութեան կողքը. «Հաստատուած Իէ. Ընդհանուր Ժողովին (արտակարգ) կողմէ», 1998։",
+   "alt": "Հ.Յ.Դ. Ծրագիրի հրատարակութեան կողքը. «Հաստատուած Իէ. Ընդհանուր Ժողովին (արտակարգ) կողմէ», 1998։",
+   "src": "assets/images/archive/A/web/programme-1998-cover.webp",
+   "thumb": "assets/images/archive/A/thumb/programme-1998-cover.webp",
+   "full": "assets/images/archive/A/full/programme-1998-cover.jpg",
+   "w": 524,
+   "h": 940,
+   "sw": 524,
+   "links": {
+    "about": [
+     "principles",
+     "goals"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part002_p30-58.pdf",
+    "p": 15,
+    "g": 44,
+    "pr": 43,
+    "sec": "Գլուխ 2 · Հ.Յ.Դ.-ի ծնունդն ու կազմաւորումը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "bylaws-1998-cover",
+   "kind": "publication",
+   "title": "Հ.Յ.Դ. կանոնագիրի հրատարակութիւն, 1998",
+   "caption": "Կազմակերպական կանոններու հրատարակութեան կողքը. «Հաստատուած Իէ. Ընդհանուր Ժողովին (արտակարգ) կողմէ», 1998։",
+   "alt": "Կազմակերպական կանոններու հրատարակութեան կողքը. «Հաստատուած Իէ. Ընդհանուր Ժողովին (արտակարգ) կողմէ», 1998։",
+   "src": "assets/images/archive/A/web/bylaws-1998-cover.webp",
+   "thumb": "assets/images/archive/A/thumb/bylaws-1998-cover.webp",
+   "full": "assets/images/archive/A/full/bylaws-1998-cover.jpg",
+   "w": 649,
+   "h": 945,
+   "sw": 649,
+   "links": {
+    "about": [
+     "rules",
+     "membership"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part002_p30-58.pdf",
+    "p": 17,
+    "g": 46,
+    "pr": 45,
+    "sec": "Գլուխ 2 · Հ.Յ.Դ.-ի ծնունդն ու կազմաւորումը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "arf-emblem-colour",
+   "kind": "symbol",
+   "title": "Հ.Յ.Դ. զինանշանը",
+   "caption": "Կուսակցութեան զինանշանը՝ կարմիր դրօշ, բռունցք, բահ, դաշոյն եւ գրիչ։ Գիրքը իւրաքանչիւր տարրի իմաստը կը բացատրէ նոյն էջին վրայ։",
+   "alt": "Կուսակցութեան զինանշանը՝ կարմիր դրօշ, բռունցք, բահ, դաշոյն եւ գրիչ։ Գիրքը իւրաքանչիւր տարրի իմաստը կը բացատրէ նոյն էջին վրայ։",
+   "src": "assets/images/archive/A/web/arf-emblem-colour.webp",
+   "thumb": "assets/images/archive/A/thumb/arf-emblem-colour.webp",
+   "full": "assets/images/archive/A/full/arf-emblem-colour.jpg",
+   "w": 499,
+   "h": 440,
+   "sw": 499,
+   "links": {
+    "about": [
+     "flag"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part002_p30-58.pdf",
+    "p": 19,
+    "g": 48,
+    "pr": 47,
+    "sec": "Գլուխ 2 · Հ.Յ.Դ.-ի ծնունդն ու կազմաւորումը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "droshak-pro-armenia-mastheads",
+   "kind": "publication",
+   "title": "«Դրօշակ» եւ «Փրօ Արմենիա» թերթերու խորագրեր",
+   "caption": "Կուսակցութեան պաշտօնաթերթ «Դրօշակ»ի եւ Արեւմտեան Բիւրոյի ֆրանսերէն «Փրօ Արմենիա» (1900–1908) թերթի խորագրերը։",
+   "alt": "Կուսակցութեան պաշտօնաթերթ «Դրօշակ»ի եւ Արեւմտեան Բիւրոյի ֆրանսերէն «Փրօ Արմենիա» (1900–1908) թերթի խորագրերը։",
+   "src": "assets/images/archive/A/web/droshak-pro-armenia-mastheads.webp",
+   "thumb": "assets/images/archive/A/thumb/droshak-pro-armenia-mastheads.webp",
+   "full": "assets/images/archive/A/full/droshak-pro-armenia-mastheads.jpg",
+   "w": 1289,
+   "h": 405,
+   "sw": 1289,
+   "links": {
+    "event": [
+     "e1_2"
+    ],
+    "about": [
+     "identity"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part002_p30-58.pdf",
+    "p": 22,
+    "g": 51,
+    "pr": 50,
+    "sec": "Գլուխ 2 · Հ.Յ.Դ.-ի ծնունդն ու կազմաւորումը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "pro-armenia-page",
+   "kind": "publication",
+   "title": "«Փրօ Արմենիա»՝ ֆրանսերէն պաշտօնաթերթը",
+   "caption": "Արեւմտեան Բիւրոյի Փարիզի մէջ հրատարակած «Փրօ Արմենիա» թերթին էջ մը. խմբագրապետ՝ Փիեռ Քիառ։",
+   "alt": "Արեւմտեան Բիւրոյի Փարիզի մէջ հրատարակած «Փրօ Արմենիա» թերթին էջ մը. խմբագրապետ՝ Փիեռ Քիառ։",
+   "src": "assets/images/archive/A/web/pro-armenia-page.webp",
+   "thumb": "assets/images/archive/A/thumb/pro-armenia-page.webp",
+   "full": "assets/images/archive/A/full/pro-armenia-page.jpg",
+   "w": 834,
+   "h": 515,
+   "sw": 834,
+   "links": {
+    "event": [
+     "e1_2"
+    ],
+    "person": [
+     "mikaelian"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part002_p30-58.pdf",
+    "p": 22,
+    "g": 51,
+    "pr": 50,
+    "sec": "Գլուխ 2 · Հ.Յ.Դ.-ի ծնունդն ու կազմաւորումը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "founders-trinity",
+   "kind": "group",
+   "title": "Հիմնադիր երրորդութիւնը",
+   "caption": "Գլուխ 3-ի բացման պատկերը՝ Քրիստափոր Միքայէլեան, Սիմոն Զաւարեան եւ Ռոստոմ (Ստեփան Զօրեան)։ Դիրքերը գիրքին մէջ առանձին նշուած չեն։",
+   "alt": "Գլուխ 3-ի բացման պատկերը՝ Քրիստափոր Միքայէլեան, Սիմոն Զաւարեան եւ Ռոստոմ (Ստեփան Զօրեան)։ Դիրքերը գիրքին մէջ առանձին նշուած չեն։",
+   "src": "assets/images/archive/A/web/founders-trinity.webp",
+   "thumb": "assets/images/archive/A/thumb/founders-trinity.webp",
+   "full": "assets/images/archive/A/full/founders-trinity.jpg",
+   "w": 1164,
+   "h": 1400,
+   "sw": 1164,
+   "links": {
+    "event": [
+     "e1_1"
+    ],
+    "person": [
+     "mikaelian",
+     "zavarian",
+     "rostom"
+    ],
+    "about": [
+     "identity",
+     "why"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part002_p30-58.pdf",
+    "p": 28,
+    "g": 57,
+    "pr": 56,
+    "sec": "Գլուխ 3 · Հիմնադիր սերունդը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "mikaelian-portrait-01",
+   "kind": "person",
+   "title": "Քրիստափոր Միքայէլեան",
+   "caption": "Քրիստափոր Միքայէլեան (1859–1905), հիմնադիր եւ «Դրօշակ»ի խմբագիր։",
+   "alt": "Քրիստափոր Միքայէլեան (1859–1905), հիմնադիր եւ «Դրօշակ»ի խմբագիր։",
+   "src": "assets/images/archive/A/web/mikaelian-portrait-01.webp",
+   "thumb": "assets/images/archive/A/thumb/mikaelian-portrait-01.webp",
+   "full": "assets/images/archive/A/full/mikaelian-portrait-01.jpg",
+   "w": 699,
+   "h": 745,
+   "sw": 699,
+   "links": {
+    "person": [
+     "mikaelian"
+    ],
+    "event": [
+     "e1_1"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part003_p59-87.pdf",
+    "p": 2,
+    "g": 60,
+    "pr": 59,
+    "sec": "Գլուխ 3 · Հիմնադիր սերունդը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "sofia-1904-congress",
+   "kind": "congress",
+   "title": "Հ.Յ.Դ. Գ. Ընդհանուր Ժողովի մասնակիցներ, Սոֆիա, 1904",
+   "caption": "1904, Սոֆիա. Գ. Ընդհանուր Ժողովի մասնակիցներ։ Ոտքի՝ Հ. Օհանջանեան, Քրիստափոր. նստած՝ Սիմոն Զաւարեան, Սամսոն (Ստեփան Թադէոսեան՝ Քրիստափորի քրոջ որդին)։ Լուսանկարին ամբողջական անուանացանկը աղբիւրին մէջ մասամբ ընթեռնելի է։",
+   "alt": "1904, Սոֆիա. Գ. Ընդհանուր Ժողովի մասնակիցներ։ Ոտքի՝ Հ. Օհանջանեան, Քրիստափոր. նստած՝ Սիմոն Զաւարեան, Սամսոն (Ստեփան Թադէոսեան՝ Քրիստափորի քրոջ որդին)։ Լուսանկարին ամբողջական անուանացանկը աղբիւրին մէջ մասամբ ընթեռնելի է։",
+   "src": "assets/images/archive/A/web/sofia-1904-congress.webp",
+   "thumb": "assets/images/archive/A/thumb/sofia-1904-congress.webp",
+   "full": "assets/images/archive/A/full/sofia-1904-congress.jpg",
+   "w": 868,
+   "h": 1209,
+   "sw": 868,
+   "links": {
+    "person": [
+     "mikaelian",
+     "zavarian"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part003_p59-87.pdf",
+    "p": 4,
+    "g": 62,
+    "pr": 61,
+    "sec": "Գլուխ 3 · Հիմնադիր սերունդը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "rostom-family",
+   "kind": "person",
+   "title": "Ռոստոմ իր ընտանիքով",
+   "caption": "Ռոստոմ, կինը՝ Եղիսաբէթ (Լիզա), եւ աղջիկը՝ Թագուհի։",
+   "alt": "Ռոստոմ, կինը՝ Եղիսաբէթ (Լիզա), եւ աղջիկը՝ Թագուհի։",
+   "src": "assets/images/archive/A/web/rostom-family.webp",
+   "thumb": "assets/images/archive/A/thumb/rostom-family.webp",
+   "full": "assets/images/archive/A/full/rostom-family.jpg",
+   "w": 764,
+   "h": 825,
+   "sw": 764,
+   "links": {
+    "person": [
+     "rostom"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part003_p59-87.pdf",
+    "p": 6,
+    "g": 64,
+    "pr": 63,
+    "sec": "Գլուխ 3 · Հիմնադիր սերունդը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "rostom-matteos",
+   "kind": "group",
+   "title": "Ռոստոմ եւ ահաբեկիչ Մատթէոս",
+   "caption": "Ռոստոմ եւ «ահաբեկիչ Մատթէոս» (ըստ գիրքի մակագրութեան)։",
+   "alt": "Ռոստոմ եւ «ահաբեկիչ Մատթէոս» (ըստ գիրքի մակագրութեան)։",
+   "src": "assets/images/archive/A/web/rostom-matteos.webp",
+   "thumb": "assets/images/archive/A/thumb/rostom-matteos.webp",
+   "full": "assets/images/archive/A/full/rostom-matteos.jpg",
+   "w": 609,
+   "h": 750,
+   "sw": 609,
+   "links": {
+    "person": [
+     "rostom"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part003_p59-87.pdf",
+    "p": 9,
+    "g": 67,
+    "pr": 66,
+    "sec": "Գլուխ 3 · Հիմնադիր սերունդը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "rostom-karin-1910",
+   "kind": "group",
+   "title": "Ռոստոմ Կարինի մէջ, 1910",
+   "caption": "Ռոստոմ, 1910-ին, Կարնոյ Հռիփսիմեան վարժարանի տնօրէն, ուսուցիչներու եւ աշակերտներու հետ։",
+   "alt": "Ռոստոմ, 1910-ին, Կարնոյ Հռիփսիմեան վարժարանի տնօրէն, ուսուցիչներու եւ աշակերտներու հետ։",
+   "src": "assets/images/archive/A/web/rostom-karin-1910.webp",
+   "thumb": "assets/images/archive/A/thumb/rostom-karin-1910.webp",
+   "full": "assets/images/archive/A/full/rostom-karin-1910.jpg",
+   "w": 1303,
+   "h": 961,
+   "sw": 1303,
+   "links": {
+    "person": [
+     "rostom"
+    ],
+    "place": [
+     "karin"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part003_p59-87.pdf",
+    "p": 10,
+    "g": 68,
+    "pr": 67,
+    "sec": "Գլուխ 3 · Հիմնադիր սերունդը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "congress-8-karin-1914",
+   "kind": "congress",
+   "title": "Ը. Ընդհանուր Ժողով, Կարին, 1914",
+   "caption": "Ռոստոմ (կեդրոնը նստած) Հ.Յ.Դ. Ը. Ընդհանուր Ժողովին, 1914-ին, Կարին։",
+   "alt": "Ռոստոմ (կեդրոնը նստած) Հ.Յ.Դ. Ը. Ընդհանուր Ժողովին, 1914-ին, Կարին։",
+   "src": "assets/images/archive/A/web/congress-8-karin-1914.webp",
+   "thumb": "assets/images/archive/A/thumb/congress-8-karin-1914.webp",
+   "full": "assets/images/archive/A/full/congress-8-karin-1914.jpg",
+   "w": 1303,
+   "h": 906,
+   "sw": 1303,
+   "links": {
+    "event": [
+     "e2_12"
+    ],
+    "person": [
+     "rostom"
+    ],
+    "place": [
+     "karin"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part003_p59-87.pdf",
+    "p": 12,
+    "g": 70,
+    "pr": 69,
+    "sec": "Գլուխ 3 · Հիմնադիր սերունդը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "shatirian-portrait-01",
+   "kind": "person",
+   "title": "Մարտին Շաթիրեան",
+   "caption": "Մարտին Շաթիրեան (ծն. 1867, Ալեքսանդրապոլ), Դաշնակցութեան հիմնադիրներէն։",
+   "alt": "Մարտին Շաթիրեան (ծն. 1867, Ալեքսանդրապոլ), Դաշնակցութեան հիմնադիրներէն։",
+   "src": "assets/images/archive/A/web/shatirian-portrait-01.webp",
+   "thumb": "assets/images/archive/A/thumb/shatirian-portrait-01.webp",
+   "full": "assets/images/archive/A/full/shatirian-portrait-01.jpg",
+   "w": 634,
+   "h": 640,
+   "sw": 634,
+   "links": {
+    "person": [
+     "shatirian"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part003_p59-87.pdf",
+    "p": 19,
+    "g": 77,
+    "pr": 76,
+    "sec": "Գլուխ 3 · Հիմնադիր սերունդը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "sahakian-portrait-01",
+   "kind": "person",
+   "title": "Աւետիք Սահակեան (Հայր Աբրահամ)",
+   "caption": "Աւետիք Սահակեան՝ «Հայր Աբրահամ» (ծն. 1865, Ջալալօղլի)։",
+   "alt": "Աւետիք Սահակեան՝ «Հայր Աբրահամ» (ծն. 1865, Ջալալօղլի)։",
+   "src": "assets/images/archive/A/web/sahakian-portrait-01.webp",
+   "thumb": "assets/images/archive/A/thumb/sahakian-portrait-01.webp",
+   "full": "assets/images/archive/A/full/sahakian-portrait-01.jpg",
+   "w": 624,
+   "h": 736,
+   "sw": 624,
+   "links": {
+    "person": [
+     "sahakian"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part003_p59-87.pdf",
+    "p": 20,
+    "g": 78,
+    "pr": 77,
+    "sec": "Գլուխ 3 · Հիմնադիր սերունդը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "yusufian-portrait-01",
+   "kind": "person",
+   "title": "Յովհաննէս Եուսուֆեան",
+   "caption": "Յովհաննէս Եուսուֆեան (Մելիք Տ. Վահանեան), Պոլսոյ մէջ Դաշնակցութեան հիմնադիրը։",
+   "alt": "Յովհաննէս Եուսուֆեան (Մելիք Տ. Վահանեան), Պոլսոյ մէջ Դաշնակցութեան հիմնադիրը։",
+   "src": "assets/images/archive/A/web/yusufian-portrait-01.webp",
+   "thumb": "assets/images/archive/A/thumb/yusufian-portrait-01.webp",
+   "full": "assets/images/archive/A/full/yusufian-portrait-01.jpg",
+   "w": 609,
+   "h": 391,
+   "sw": 609,
+   "links": {
+    "person": [
+     "yusufian"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part003_p59-87.pdf",
+    "p": 22,
+    "g": 80,
+    "pr": 79,
+    "sec": "Գլուխ 3 · Հիմնադիր սերունդը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "aknouni-portrait-01",
+   "kind": "person",
+   "title": "Խաչատուր Մալումեան (Է. Ակնունի)",
+   "caption": "Խաչատուր Մալումեան՝ Է. Ակնունի (ծն. 1863, Մեղրի)։",
+   "alt": "Խաչատուր Մալումեան՝ Է. Ակնունի (ծն. 1863, Մեղրի)։",
+   "src": "assets/images/archive/A/web/aknouni-portrait-01.webp",
+   "thumb": "assets/images/archive/A/thumb/aknouni-portrait-01.webp",
+   "full": "assets/images/archive/A/full/aknouni-portrait-01.jpg",
+   "w": 629,
+   "h": 741,
+   "sw": 629,
+   "links": {
+    "person": [
+     "aknouni"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part003_p59-87.pdf",
+    "p": 24,
+    "g": 82,
+    "pr": 81,
+    "sec": "Գլուխ 3 · Հիմնադիր սերունդը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "kocharian-portrait-01",
+   "kind": "person",
+   "title": "Յակոբ Քոչարեան",
+   "caption": "Յակոբ Քոչարեան, հիմնադիր սերունդի գործիչ։",
+   "alt": "Յակոբ Քոչարեան, հիմնադիր սերունդի գործիչ։",
+   "src": "assets/images/archive/A/web/kocharian-portrait-01.webp",
+   "thumb": "assets/images/archive/A/thumb/kocharian-portrait-01.webp",
+   "full": "assets/images/archive/A/full/kocharian-portrait-01.jpg",
+   "w": 609,
+   "h": 705,
+   "sw": 609,
+   "links": {
+    "person": [
+     "kocharian"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part003_p59-87.pdf",
+    "p": 25,
+    "g": 83,
+    "pr": 82,
+    "sec": "Գլուխ 3 · Հիմնադիր սերունդը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "fedayi-costume",
+   "kind": "document",
+   "title": "Հայ ֆետայիին տարազը",
+   "caption": "«Հայ ֆետայիի տարազ»՝ գիրքի նկարազարդումը (ոչ լուսանկար)։",
+   "alt": "«Հայ ֆետայիի տարազ»՝ գիրքի նկարազարդումը (ոչ լուսանկար)։",
+   "src": "assets/images/archive/A/web/fedayi-costume.webp",
+   "thumb": "assets/images/archive/A/thumb/fedayi-costume.webp",
+   "full": "assets/images/archive/A/full/fedayi-costume.jpg",
+   "w": 893,
+   "h": 1400,
+   "sw": 893,
+   "links": {
+    "event": [
+     "e1_9"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part004_p88-116.pdf",
+    "p": 2,
+    "g": 89,
+    "pr": 88,
+    "sec": "Գլուխ 4 · Ֆետայական շարժումը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "nevruz-group-1904",
+   "kind": "military",
+   "title": "Նեւրուզի խումբը",
+   "caption": "Նեւրուզի խումբը. Բասէնի եւ Դալիբաբայի կռիւներուն մասնակցած ֆետայիներ, որոնք 1904-ին Սասունի օգնութեան գացին։",
+   "alt": "Նեւրուզի խումբը. Բասէնի եւ Դալիբաբայի կռիւներուն մասնակցած ֆետայիներ, որոնք 1904-ին Սասունի օգնութեան գացին։",
+   "src": "assets/images/archive/A/web/nevruz-group-1904.webp",
+   "thumb": "assets/images/archive/A/thumb/nevruz-group-1904.webp",
+   "full": "assets/images/archive/A/full/nevruz-group-1904.jpg",
+   "w": 1298,
+   "h": 899,
+   "sw": 1298,
+   "links": {
+    "event": [
+     "a_nevruz_khan"
+    ],
+    "person": [
+     "nevruz"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part004_p88-116.pdf",
+    "p": 6,
+    "g": 93,
+    "pr": 92,
+    "sec": "Գլուխ 4 · Ֆետայական շարժումը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "shant-group-1902",
+   "kind": "military",
+   "title": "«Շանթ» խումբը, 20 Յունիս 1902",
+   "caption": "«Շանթ» խումբը, նկարուած 20 Յունիս 1902-ին։ Վերի շարքին գիրքը կը յիշէ Սեպուհը, Սեւ Աշոտը, Պապ Մանուկեանը, Մոկացի Գրիգորը եւ Մեշէտի Աւետիսը։",
+   "alt": "«Շանթ» խումբը, նկարուած 20 Յունիս 1902-ին։ Վերի շարքին գիրքը կը յիշէ Սեպուհը, Սեւ Աշոտը, Պապ Մանուկեանը, Մոկացի Գրիգորը եւ Մեշէտի Աւետիսը։",
+   "src": "assets/images/archive/A/web/shant-group-1902.webp",
+   "thumb": "assets/images/archive/A/thumb/shant-group-1902.webp",
+   "full": "assets/images/archive/A/full/shant-group-1902.jpg",
+   "w": 1293,
+   "h": 916,
+   "sw": 1293,
+   "links": {},
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part004_p88-116.pdf",
+    "p": 8,
+    "g": 95,
+    "pr": 94,
+    "sec": "Գլուխ 4 · Ֆետայական շարժումը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "vorsgan-group-01",
+   "kind": "military",
+   "title": "Թորգոմի «Որսկան» խումբէն",
+   "caption": "Թորգոմի «Որսկան» խումբէն մաս մը (1904)։",
+   "alt": "Թորգոմի «Որսկան» խումբէն մաս մը (1904)։",
+   "src": "assets/images/archive/A/web/vorsgan-group-01.webp",
+   "thumb": "assets/images/archive/A/thumb/vorsgan-group-01.webp",
+   "full": "assets/images/archive/A/full/vorsgan-group-01.jpg",
+   "w": 1303,
+   "h": 946,
+   "sw": 1303,
+   "links": {
+    "event": [
+     "a_vorsgan"
+    ],
+    "person": [
+     "torgom"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part004_p88-116.pdf",
+    "p": 10,
+    "g": 97,
+    "pr": 96,
+    "sec": "Գլուխ 4 · Ֆետայական շարժումը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "vorsgan-group-02",
+   "kind": "military",
+   "title": "Թորգոմի «Որսկան» խումբէն",
+   "caption": "Թորգոմի «Որսկան» խումբէն մաս մը (1904)։",
+   "alt": "Թորգոմի «Որսկան» խումբէն մաս մը (1904)։",
+   "src": "assets/images/archive/A/web/vorsgan-group-02.webp",
+   "thumb": "assets/images/archive/A/thumb/vorsgan-group-02.webp",
+   "full": "assets/images/archive/A/full/vorsgan-group-02.jpg",
+   "w": 1259,
+   "h": 705,
+   "sw": 1259,
+   "links": {
+    "event": [
+     "a_vorsgan"
+    ],
+    "person": [
+     "torgom"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part005_p117-145.pdf",
+    "p": 25,
+    "g": 141,
+    "pr": 140,
+    "sec": "Գլուխ 6 · Կազմակերպական կառոյցը (Կարս)"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "arabo-portrait-01",
+   "kind": "person",
+   "title": "Արաբօ",
+   "caption": "Արաբօ (Առաքել), Տարօնի առաջին ֆետայական դէմքերէն. պատկերը կը գտնուի գիրքի Արաբոյին նուիրուած բաժնին մէջ։",
+   "alt": "Արաբօ (Առաքել), Տարօնի առաջին ֆետայական դէմքերէն. պատկերը կը գտնուի գիրքի Արաբոյին նուիրուած բաժնին մէջ։",
+   "src": "assets/images/archive/A/web/arabo-portrait-01.webp",
+   "thumb": "assets/images/archive/A/thumb/arabo-portrait-01.webp",
+   "full": "assets/images/archive/A/full/arabo-portrait-01.jpg",
+   "w": 699,
+   "h": 1006,
+   "sw": 699,
+   "links": {
+    "person": [
+     "arabo"
+    ],
+    "event": [
+     "a_arabo"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part004_p88-116.pdf",
+    "p": 14,
+    "g": 101,
+    "pr": 100,
+    "sec": "Գլուխ 4 · Ֆետայական շարժումը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "aramian-painting",
+   "kind": "person",
+   "title": "Արամ Արամեան",
+   "caption": "Արամ Արամեան (Աշոտ, Թաթուլ)՝ գունաւոր նկարուած դիմանկար, գիրքի իրեն նուիրուած բաժինէն։ Լուսանկար չէ։",
+   "alt": "Արամ Արամեան (Աշոտ, Թաթուլ)՝ գունաւոր նկարուած դիմանկար, գիրքի իրեն նուիրուած բաժինէն։ Լուսանկար չէ։",
+   "src": "assets/images/archive/A/web/aramian-painting.webp",
+   "thumb": "assets/images/archive/A/thumb/aramian-painting.webp",
+   "full": "assets/images/archive/A/full/aramian-painting.jpg",
+   "w": 1097,
+   "h": 1400,
+   "sw": 1097,
+   "links": {
+    "person": [
+     "aramian"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part004_p88-116.pdf",
+    "p": 20,
+    "g": 107,
+    "pr": 106,
+    "sec": "Գլուխ 4 · Ֆետայական շարժումը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "sanasarian-karin",
+   "kind": "place",
+   "title": "Կարնոյ Սանասարեան վարժարանը",
+   "caption": "Կարնոյ Սանասարեան վարժարանը։",
+   "alt": "Կարնոյ Սանասարեան վարժարանը։",
+   "src": "assets/images/archive/A/web/sanasarian-karin.webp",
+   "thumb": "assets/images/archive/A/thumb/sanasarian-karin.webp",
+   "full": "assets/images/archive/A/full/sanasarian-karin.jpg",
+   "w": 1299,
+   "h": 830,
+   "sw": 1299,
+   "links": {
+    "place": [
+     "karin"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part004_p88-116.pdf",
+    "p": 21,
+    "g": 108,
+    "pr": 107,
+    "sec": "Գլուխ 4 · Ֆետայական շարժումը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "gougounian-expedition-members",
+   "kind": "group",
+   "title": "Կուկունեանի արշաւախումբը",
+   "caption": "Կուկունեանի արշաւախումբի անդամներու լուսանկարներու կազմ մը։ Անհատական անունները աղբիւրին մէջ ընթեռնելի չեն։",
+   "alt": "Կուկունեանի արշաւախումբի անդամներու լուսանկարներու կազմ մը։ Անհատական անունները աղբիւրին մէջ ընթեռնելի չեն։",
+   "src": "assets/images/archive/A/web/gougounian-expedition-members.webp",
+   "thumb": "assets/images/archive/A/thumb/gougounian-expedition-members.webp",
+   "full": "assets/images/archive/A/full/gougounian-expedition-members.jpg",
+   "w": 354,
+   "h": 351,
+   "sw": 354,
+   "links": {
+    "event": [
+     "a_gougounian"
+    ],
+    "person": [
+     "gougounian"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part005_p117-145.pdf",
+    "p": 1,
+    "g": 117,
+    "pr": 116,
+    "sec": "Գլուխ 5 · Կուկունեանի արշաւանքը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "keri-khecho",
+   "kind": "group",
+   "title": "Քեռի եւ Դաշնակցական Խեչօ",
+   "caption": "Քեռի (Արշակ Գաւաֆեան) եւ Դաշնակցական Խեչօ։",
+   "alt": "Քեռի (Արշակ Գաւաֆեան) եւ Դաշնակցական Խեչօ։",
+   "src": "assets/images/archive/A/web/keri-khecho.webp",
+   "thumb": "assets/images/archive/A/thumb/keri-khecho.webp",
+   "full": "assets/images/archive/A/full/keri-khecho.jpg",
+   "w": 709,
+   "h": 1230,
+   "sw": 709,
+   "links": {
+    "person": [
+     "keri",
+     "khecho"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part005_p117-145.pdf",
+    "p": 5,
+    "g": 121,
+    "pr": 120,
+    "sec": "Գլուխ 5 · Կուկունեանի արշաւանքը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "yeprem-horse",
+   "kind": "person",
+   "title": "Եփրեմ Խան",
+   "caption": "Եփրեմ (Դաւթեան) Խան՝ ձիու վրայ. պատկերը կը գտնուի գիրքի Եփրեմին նուիրուած բաժնին մէջ։",
+   "alt": "Եփրեմ (Դաւթեան) Խան՝ ձիու վրայ. պատկերը կը գտնուի գիրքի Եփրեմին նուիրուած բաժնին մէջ։",
+   "src": "assets/images/archive/A/web/yeprem-horse.webp",
+   "thumb": "assets/images/archive/A/thumb/yeprem-horse.webp",
+   "full": "assets/images/archive/A/full/yeprem-horse.jpg",
+   "w": 768,
+   "h": 1180,
+   "sw": 768,
+   "links": {
+    "person": [
+     "yeprem"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part005_p117-145.pdf",
+    "p": 9,
+    "g": 125,
+    "pr": 124,
+    "sec": "Գլուխ 5 · Կուկունեանի արշաւանքը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "yeprem-cavalry-1908",
+   "kind": "military",
+   "title": "Եփրեմի ձիաւոր խումբէն, 1908",
+   "caption": "1908. Եփրեմի ձիաւոր խումբէն ջոկատ մը։",
+   "alt": "1908. Եփրեմի ձիաւոր խումբէն ջոկատ մը։",
+   "src": "assets/images/archive/A/web/yeprem-cavalry-1908.webp",
+   "thumb": "assets/images/archive/A/thumb/yeprem-cavalry-1908.webp",
+   "full": "assets/images/archive/A/full/yeprem-cavalry-1908.jpg",
+   "w": 1304,
+   "h": 810,
+   "sw": 1304,
+   "links": {
+    "person": [
+     "yeprem"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part005_p117-145.pdf",
+    "p": 10,
+    "g": 126,
+    "pr": 125,
+    "sec": "Գլուխ 5 · Կուկունեանի արշաւանքը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "yeprem-commanders",
+   "kind": "military",
+   "title": "Եփրեմի խմբապետներէն",
+   "caption": "Եփրեմի խմբապետներէն։",
+   "alt": "Եփրեմի խմբապետներէն։",
+   "src": "assets/images/archive/A/web/yeprem-commanders.webp",
+   "thumb": "assets/images/archive/A/thumb/yeprem-commanders.webp",
+   "full": "assets/images/archive/A/full/yeprem-commanders.jpg",
+   "w": 709,
+   "h": 935,
+   "sw": 709,
+   "links": {
+    "person": [
+     "yeprem"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part005_p117-145.pdf",
+    "p": 10,
+    "g": 126,
+    "pr": 125,
+    "sec": "Գլուխ 5 · Կուկունեանի արշաւանքը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "torgom-portrait-01",
+   "kind": "person",
+   "title": "Թորգոմ (Թուման Թումեանց)",
+   "caption": "Թորգոմ՝ Թուման Թումեանց (ծն. 11 Մայիս 1879, Շուշի)։",
+   "alt": "Թորգոմ՝ Թուման Թումեանց (ծն. 11 Մայիս 1879, Շուշի)։",
+   "src": "assets/images/archive/A/web/torgom-portrait-01.webp",
+   "thumb": "assets/images/archive/A/thumb/torgom-portrait-01.webp",
+   "full": "assets/images/archive/A/full/torgom-portrait-01.jpg",
+   "w": 604,
+   "h": 720,
+   "sw": 604,
+   "links": {
+    "person": [
+     "torgom"
+    ],
+    "event": [
+     "a_vorsgan"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part005_p117-145.pdf",
+    "p": 24,
+    "g": 140,
+    "pr": 139,
+    "sec": "Գլուխ 6 · Կազմակերպական կառոյցը (Կարս)"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "tourpakh-portrait-01",
+   "kind": "person",
+   "title": "Տուրպախ (Յարութիւն Կիրակոսեան)",
+   "caption": "Տուրպախ՝ Յարութիւն Կիրակոսեան (1866, Կարս — 6 Մայիս 1913)։",
+   "alt": "Տուրպախ՝ Յարութիւն Կիրակոսեան (1866, Կարս — 6 Մայիս 1913)։",
+   "src": "assets/images/archive/A/web/tourpakh-portrait-01.webp",
+   "thumb": "assets/images/archive/A/thumb/tourpakh-portrait-01.webp",
+   "full": "assets/images/archive/A/full/tourpakh-portrait-01.jpg",
+   "w": 564,
+   "h": 710,
+   "sw": 564,
+   "links": {
+    "person": [
+     "tourpakh"
+    ],
+    "event": [
+     "a_kars"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part005_p117-145.pdf",
+    "p": 28,
+    "g": 144,
+    "pr": 143,
+    "sec": "Գլուխ 6 · Կազմակերպական կառոյցը (Կարս)"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "bank-ottoman-marseille",
+   "kind": "group",
+   "title": "Պանք Օթոմանի մասնակիցները Մարսէյլի մէջ",
+   "caption": "Պանք Օթոմանի գրաւման մասնակցած ֆետայիներ Մարսէյլի մէջ (1896)։",
+   "alt": "Պանք Օթոմանի գրաւման մասնակցած ֆետայիներ Մարսէյլի մէջ (1896)։",
+   "src": "assets/images/archive/A/web/bank-ottoman-marseille.webp",
+   "thumb": "assets/images/archive/A/thumb/bank-ottoman-marseille.webp",
+   "full": "assets/images/archive/A/full/bank-ottoman-marseille.jpg",
+   "w": 1303,
+   "h": 905,
+   "sw": 1303,
+   "links": {
+    "event": [
+     "e1_7"
+    ],
+    "place": [
+     "marseille"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part006_p146-174.pdf",
+    "p": 7,
+    "g": 152,
+    "pr": 151,
+    "sec": "Գլուխ 7 · Պանք Օթոմանի գրաւումը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "vardan-shahbaz",
+   "kind": "person",
+   "title": "Վարդան Շահպազ",
+   "caption": "Վարդան Շահպազ՝ Պանք Օթոմանի գրաւման մասնակիցներէն։",
+   "alt": "Վարդան Շահպազ՝ Պանք Օթոմանի գրաւման մասնակիցներէն։",
+   "src": "assets/images/archive/A/web/vardan-shahbaz.webp",
+   "thumb": "assets/images/archive/A/thumb/vardan-shahbaz.webp",
+   "full": "assets/images/archive/A/full/vardan-shahbaz.jpg",
+   "w": 609,
+   "h": 681,
+   "sw": 609,
+   "links": {
+    "event": [
+     "e1_7"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part006_p146-174.pdf",
+    "p": 9,
+    "g": 154,
+    "pr": 153,
+    "sec": "Գլուխ 7 · Պանք Օթոմանի գրաւումը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "khanasor-command",
+   "kind": "military",
+   "title": "Խանասորի արշաւանքի հրամանատարական կազմը",
+   "caption": "Խանասորի արշաւանքին հրամանատարական կազմը (1897)։",
+   "alt": "Խանասորի արշաւանքին հրամանատարական կազմը (1897)։",
+   "src": "assets/images/archive/A/web/khanasor-command.webp",
+   "thumb": "assets/images/archive/A/thumb/khanasor-command.webp",
+   "full": "assets/images/archive/A/full/khanasor-command.jpg",
+   "w": 1303,
+   "h": 920,
+   "sw": 1303,
+   "links": {
+    "event": [
+     "e1_8"
+    ],
+    "person": [
+     "vardan",
+     "ishkhan"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part007_p175-203.pdf",
+    "p": 4,
+    "g": 178,
+    "pr": 177,
+    "sec": "Գլուխ 8 · Խանասորի արշաւանքը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "khanasor-plain",
+   "kind": "place",
+   "title": "Խանասորի դաշտը",
+   "caption": "Խանասորի դաշտը. թուանշանները կը ցուցնեն Շարաֆ բէկի վրանին տեղը, Խանասոր գիւղը եւ այլ կէտեր (ըստ գիրքի բացատրութեան)։",
+   "alt": "Խանասորի դաշտը. թուանշանները կը ցուցնեն Շարաֆ բէկի վրանին տեղը, Խանասոր գիւղը եւ այլ կէտեր (ըստ գիրքի բացատրութեան)։",
+   "src": "assets/images/archive/A/web/khanasor-plain.webp",
+   "thumb": "assets/images/archive/A/thumb/khanasor-plain.webp",
+   "full": "assets/images/archive/A/full/khanasor-plain.jpg",
+   "w": 1303,
+   "h": 701,
+   "sw": 1303,
+   "links": {
+    "event": [
+     "e1_8"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part007_p175-203.pdf",
+    "p": 6,
+    "g": 180,
+    "pr": 179,
+    "sec": "Գլուխ 8 · Խանասորի արշաւանքը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "khanasor-detachment",
+   "kind": "military",
+   "title": "Խանասորի արշաւախումբէն",
+   "caption": "Արշաւախումբէն մաս մը (Խանասոր, 1897)։",
+   "alt": "Արշաւախումբէն մաս մը (Խանասոր, 1897)։",
+   "src": "assets/images/archive/A/web/khanasor-detachment.webp",
+   "thumb": "assets/images/archive/A/thumb/khanasor-detachment.webp",
+   "full": "assets/images/archive/A/full/khanasor-detachment.jpg",
+   "w": 1298,
+   "h": 724,
+   "sw": 1298,
+   "links": {
+    "event": [
+     "e1_8"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part007_p175-203.pdf",
+    "p": 8,
+    "g": 182,
+    "pr": 181,
+    "sec": "Գլուխ 8 · Խանասորի արշաւանքը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "vardan-portrait-01",
+   "kind": "person",
+   "title": "Խանասորայ Վարդան (Սարգիս Մեհրաբեան)",
+   "caption": "Խանասորայ Վարդան՝ Սարգիս Մեհրաբեան (ծն. 1870, Ղարաբաղ)։",
+   "alt": "Խանասորայ Վարդան՝ Սարգիս Մեհրաբեան (ծն. 1870, Ղարաբաղ)։",
+   "src": "assets/images/archive/A/web/vardan-portrait-01.webp",
+   "thumb": "assets/images/archive/A/thumb/vardan-portrait-01.webp",
+   "full": "assets/images/archive/A/full/vardan-portrait-01.jpg",
+   "w": 474,
+   "h": 731,
+   "sw": 474,
+   "links": {
+    "person": [
+     "vardan"
+    ],
+    "event": [
+     "e1_8"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part007_p175-203.pdf",
+    "p": 14,
+    "g": 188,
+    "pr": 187,
+    "sec": "Գլուխ 8 · Խանասորի արշաւանքը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "maro-portrait",
+   "kind": "person",
+   "title": "Մարօ",
+   "caption": "Մարօ՝ Կարոյին ընկերակից յեղափոխական կինը (Գլուխ 8, «Կարօ-Մարօ»)։",
+   "alt": "Մարօ՝ Կարոյին ընկերակից յեղափոխական կինը (Գլուխ 8, «Կարօ-Մարօ»)։",
+   "src": "assets/images/archive/A/web/maro-portrait.webp",
+   "thumb": "assets/images/archive/A/thumb/maro-portrait.webp",
+   "full": "assets/images/archive/A/full/maro-portrait.jpg",
+   "w": 609,
+   "h": 714,
+   "sw": 609,
+   "links": {
+    "person": [
+     "maro"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part007_p175-203.pdf",
+    "p": 18,
+    "g": 192,
+    "pr": 191,
+    "sec": "Գլուխ 8 · Խանասորի արշաւանքը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "karo-portrait",
+   "kind": "person",
+   "title": "Կարօ",
+   "caption": "Կարօ (Գլուխ 8, «Կարօ-Մարօ»)։",
+   "alt": "Կարօ (Գլուխ 8, «Կարօ-Մարօ»)։",
+   "src": "assets/images/archive/A/web/karo-portrait.webp",
+   "thumb": "assets/images/archive/A/thumb/karo-portrait.webp",
+   "full": "assets/images/archive/A/full/karo-portrait.jpg",
+   "w": 474,
+   "h": 670,
+   "sw": 474,
+   "links": {
+    "person": [
+     "karo"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part007_p175-203.pdf",
+    "p": 18,
+    "g": 192,
+    "pr": 191,
+    "sec": "Գլուխ 8 · Խանասորի արշաւանքը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "banner-1890-1896",
+   "kind": "symbol",
+   "title": "Հ.Յ.Դ. դրօշ՝ «1890 – 1896»",
+   "caption": "Դաշնակցական դրօշ՝ «1890» եւ «1896» թուականներով եւ «Հ.Յ.Դ.» տառերով, զետեղուած Խանասորի գլուխին մէջ։ Դրօշին ճշգրիտ պատմութիւնը աղբիւրին մէջ չէ բացատրուած։",
+   "alt": "Դաշնակցական դրօշ՝ «1890» եւ «1896» թուականներով եւ «Հ.Յ.Դ.» տառերով, զետեղուած Խանասորի գլուխին մէջ։ Դրօշին ճշգրիտ պատմութիւնը աղբիւրին մէջ չէ բացատրուած։",
+   "src": "assets/images/archive/A/web/banner-1890-1896.webp",
+   "thumb": "assets/images/archive/A/thumb/banner-1890-1896.webp",
+   "full": "assets/images/archive/A/full/banner-1890-1896.jpg",
+   "w": 794,
+   "h": 465,
+   "sw": 794,
+   "links": {
+    "about": [
+     "flag"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part007_p175-203.pdf",
+    "p": 20,
+    "g": 194,
+    "pr": 193,
+    "sec": "Գլուխ 8 · Խանասորի արշաւանքը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "mushegh-portrait",
+   "kind": "person",
+   "title": "Պիթլիսցի Մուշեղ",
+   "caption": "Պիթլիսցի Մուշեղ, Խաթաւինի կռիւներուն մասնակից։",
+   "alt": "Պիթլիսցի Մուշեղ, Խաթաւինի կռիւներուն մասնակից։",
+   "src": "assets/images/archive/A/web/mushegh-portrait.webp",
+   "thumb": "assets/images/archive/A/thumb/mushegh-portrait.webp",
+   "full": "assets/images/archive/A/full/mushegh-portrait.jpg",
+   "w": 574,
+   "h": 724,
+   "sw": 574,
+   "links": {
+    "person": [
+     "mushegh"
+    ],
+    "event": [
+     "a_khatavin"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part008_p204-232.pdf",
+    "p": 3,
+    "g": 206,
+    "pr": 205,
+    "sec": "Գլուխ 9 · Խաթաւինի եւ Ջաղացքի կռիւները"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "khatavin-fighters",
+   "kind": "military",
+   "title": "Դաւիթ Աւետիսեան, Սարգիս Ղազարեան, Բալաբեխ Կարապետ",
+   "caption": "Դաւիթ Աւետիսեան, Սարգիս Ղազարեան եւ Բալաբեխ Կարապետ։",
+   "alt": "Դաւիթ Աւետիսեան, Սարգիս Ղազարեան եւ Բալաբեխ Կարապետ։",
+   "src": "assets/images/archive/A/web/khatavin-fighters.webp",
+   "thumb": "assets/images/archive/A/thumb/khatavin-fighters.webp",
+   "full": "assets/images/archive/A/full/khatavin-fighters.jpg",
+   "w": 1293,
+   "h": 910,
+   "sw": 1293,
+   "links": {
+    "person": [
+     "balabekh"
+    ],
+    "event": [
+     "a_khatavin"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part008_p204-232.pdf",
+    "p": 5,
+    "g": 208,
+    "pr": 207,
+    "sec": "Գլուխ 9 · Խաթաւինի եւ Ջաղացքի կռիւները"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "andranik-comrades",
+   "kind": "group",
+   "title": "Անդրանիկ իր ընկերներով",
+   "caption": "Անդրանիկ իր ընկերներով. ոտքի՝ Սէյտօ Պօղոս, Սմբատ, Գրիգոր, Յովհաննէս, Սարգիս, Տիգրան եւ այլք։",
+   "alt": "Անդրանիկ իր ընկերներով. ոտքի՝ Սէյտօ Պօղոս, Սմբատ, Գրիգոր, Յովհաննէս, Սարգիս, Տիգրան եւ այլք։",
+   "src": "assets/images/archive/A/web/andranik-comrades.webp",
+   "thumb": "assets/images/archive/A/thumb/andranik-comrades.webp",
+   "full": "assets/images/archive/A/full/andranik-comrades.jpg",
+   "w": 1298,
+   "h": 836,
+   "sw": 1298,
+   "links": {
+    "person": [
+     "andranik",
+     "seyto"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part009_p233-261.pdf",
+    "p": 3,
+    "g": 235,
+    "pr": 234,
+    "sec": "Գլուխ 10 · Պշարէ Խալիլի ահաբեկումը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "andranik-portrait-01",
+   "kind": "person",
+   "title": "Անդրանիկ",
+   "caption": "Անդրանիկ Օզանեան (Առաքելոց վանքի գլուխէն)։",
+   "alt": "Անդրանիկ Օզանեան (Առաքելոց վանքի գլուխէն)։",
+   "src": "assets/images/archive/A/web/andranik-portrait-01.webp",
+   "thumb": "assets/images/archive/A/thumb/andranik-portrait-01.webp",
+   "full": "assets/images/archive/A/full/andranik-portrait-01.jpg",
+   "w": 624,
+   "h": 555,
+   "sw": 624,
+   "links": {
+    "person": [
+     "andranik"
+    ],
+    "event": [
+     "e2_1"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part009_p233-261.pdf",
+    "p": 15,
+    "g": 247,
+    "pr": 246,
+    "sec": "Գլուխ 11 · Առաքելոց վանքի կռիւը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "arakelots-abbot",
+   "kind": "person",
+   "title": "Առաքելոց վանքի վանահայրը",
+   "caption": "Առաքելոց վանքի վանահայրը (ըստ գիրքի մակագրութեան. անունը աղբիւրին մէջ լիովին ընթեռնելի չէ)։",
+   "alt": "Առաքելոց վանքի վանահայրը (ըստ գիրքի մակագրութեան. անունը աղբիւրին մէջ լիովին ընթեռնելի չէ)։",
+   "src": "assets/images/archive/A/web/arakelots-abbot.webp",
+   "thumb": "assets/images/archive/A/thumb/arakelots-abbot.webp",
+   "full": "assets/images/archive/A/full/arakelots-abbot.jpg",
+   "w": 690,
+   "h": 749,
+   "sw": 690,
+   "links": {
+    "event": [
+     "e2_1"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part009_p233-261.pdf",
+    "p": 12,
+    "g": 244,
+    "pr": 243,
+    "sec": "Գլուխ 10 · Պշարէ Խալիլի ահաբեկումը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "koriun-portrait",
+   "kind": "person",
+   "title": "Կորիւն",
+   "caption": "Կորիւն՝ Առաքելոց վանքի կռիւին մասնակից ֆետայի։",
+   "alt": "Կորիւն՝ Առաքելոց վանքի կռիւին մասնակից ֆետայի։",
+   "src": "assets/images/archive/A/web/koriun-portrait.webp",
+   "thumb": "assets/images/archive/A/thumb/koriun-portrait.webp",
+   "full": "assets/images/archive/A/full/koriun-portrait.jpg",
+   "w": 624,
+   "h": 745,
+   "sw": 624,
+   "links": {
+    "event": [
+     "e2_1"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part009_p233-261.pdf",
+    "p": 17,
+    "g": 249,
+    "pr": 248,
+    "sec": "Գլուխ 11 · Առաքելոց վանքի կռիւը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "seyto-boghos-portrait",
+   "kind": "person",
+   "title": "Սէյտօ Պօղոս",
+   "caption": "Սէյտօ Պօղոս (Գլուխ 11)։",
+   "alt": "Սէյտօ Պօղոս (Գլուխ 11)։",
+   "src": "assets/images/archive/A/web/seyto-boghos-portrait.webp",
+   "thumb": "assets/images/archive/A/thumb/seyto-boghos-portrait.webp",
+   "full": "assets/images/archive/A/full/seyto-boghos-portrait.jpg",
+   "w": 594,
+   "h": 725,
+   "sw": 594,
+   "links": {
+    "person": [
+     "seyto"
+    ],
+    "event": [
+     "e2_1"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part009_p233-261.pdf",
+    "p": 23,
+    "g": 255,
+    "pr": 254,
+    "sec": "Գլուխ 11 · Առաքելոց վանքի կռիւը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "nevruz-group-02",
+   "kind": "military",
+   "title": "Նեւրուզի խումբէն",
+   "caption": "Նեւրուզի խումբէն մաս մը։",
+   "alt": "Նեւրուզի խումբէն մաս մը։",
+   "src": "assets/images/archive/A/web/nevruz-group-02.webp",
+   "thumb": "assets/images/archive/A/thumb/nevruz-group-02.webp",
+   "full": "assets/images/archive/A/full/nevruz-group-02.jpg",
+   "w": 1298,
+   "h": 635,
+   "sw": 1298,
+   "links": {
+    "event": [
+     "a_nevruz_khan"
+    ],
+    "person": [
+     "nevruz"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part010_p262-285.pdf",
+    "p": 4,
+    "g": 265,
+    "pr": 264,
+    "sec": "Գլուխ 12 · Նեւրուզի եւ Խանի խումբերը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "armourers-1890-1914",
+   "kind": "group",
+   "title": "Զինագործներ, 1890–1914",
+   "caption": "Զինագործներ 1890–1914. գիրքը կը յիշէ զինագործ Պետրոսը, Բալաջանը եւ Կարապետը։",
+   "alt": "Զինագործներ 1890–1914. գիրքը կը յիշէ զինագործ Պետրոսը, Բալաջանը եւ Կարապետը։",
+   "src": "assets/images/archive/A/web/armourers-1890-1914.webp",
+   "thumb": "assets/images/archive/A/thumb/armourers-1890-1914.webp",
+   "full": "assets/images/archive/A/full/armourers-1890-1914.jpg",
+   "w": 1293,
+   "h": 885,
+   "sw": 1293,
+   "links": {
+    "event": [
+     "a_arms"
+    ]
+   },
+   "source": {
+    "w": "DPG-A",
+    "file": "input_part010_p262-285.pdf",
+    "p": 14,
+    "g": 275,
+    "pr": 274,
+    "sec": "Գլուխ 12 · Նեւրուզի եւ Խանի խումբերը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը», Ա. հատոր (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին, 2003/2005)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "sepuh-portrait-01",
+   "kind": "person",
+   "title": "Սեպուհ (Արշակ Ներսէսեան)",
+   "caption": "Սեպուհ՝ փամփշտակալներով, գիրքի իրեն նուիրուած կենսագրական էջէն։",
+   "alt": "Սեպուհ՝ փամփշտակալներով, գիրքի իրեն նուիրուած կենսագրական էջէն։",
+   "src": "assets/images/archive/B/web/sepuh-portrait-01.webp",
+   "thumb": "assets/images/archive/B/thumb/sepuh-portrait-01.webp",
+   "full": "assets/images/archive/B/full/sepuh-portrait-01.jpg",
+   "w": 914,
+   "h": 955,
+   "sw": 914,
+   "links": {
+    "person": [
+     "sepuh"
+    ]
+   },
+   "source": {
+    "w": "DPG-B",
+    "file": "input1_part002_p16-30.pdf",
+    "p": 14,
+    "g": 29,
+    "sec": "Սասունի երկրորդ ապստամբութիւնը (1904)"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը, Բ. հատոր» (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "khrimian-hayrik",
+   "kind": "person",
+   "title": "Խրիմեան Հայրիկ",
+   "caption": "Մկրտիչ Ա. Խրիմեան՝ Հայրիկ, որ 1903-ին մերժեց եկեղեցական կալուածներու բռնագրաւումը։",
+   "alt": "Մկրտիչ Ա. Խրիմեան՝ Հայրիկ, որ 1903-ին մերժեց եկեղեցական կալուածներու բռնագրաւումը։",
+   "src": "assets/images/archive/B/web/khrimian-hayrik.webp",
+   "thumb": "assets/images/archive/B/thumb/khrimian-hayrik.webp",
+   "full": "assets/images/archive/B/full/khrimian-hayrik.jpg",
+   "w": 769,
+   "h": 914,
+   "sw": 769,
+   "links": {
+    "event": [
+     "e2_2"
+    ]
+   },
+   "source": {
+    "w": "DPG-B",
+    "file": "input1_part005_p61-75.pdf",
+    "p": 8,
+    "g": 68,
+    "sec": "Եկեղեցական կալուածներու պաշտպանութիւնը (1903)"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը, Բ. հատոր» (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "khecho-portrait-01",
+   "kind": "person",
+   "title": "Դաշնակցական Խեչօ",
+   "caption": "Դաշնակցական Խեչօ (Խաչատուր Ամիրեան)։",
+   "alt": "Դաշնակցական Խեչօ (Խաչատուր Ամիրեան)։",
+   "src": "assets/images/archive/B/web/khecho-portrait-01.webp",
+   "thumb": "assets/images/archive/B/thumb/khecho-portrait-01.webp",
+   "full": "assets/images/archive/B/full/khecho-portrait-01.jpg",
+   "w": 629,
+   "h": 749,
+   "sw": 629,
+   "links": {
+    "person": [
+     "khecho"
+    ],
+    "event": [
+     "e2_5"
+    ]
+   },
+   "source": {
+    "w": "DPG-B",
+    "file": "input1_part005_p61-75.pdf",
+    "p": 11,
+    "g": 71,
+    "sec": "Եկեղեցական կալուածներու պաշտպանութիւնը (1903)"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը, Բ. հատոր» (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "keri-khecho-group-b",
+   "kind": "military",
+   "title": "Քեռի, Դաշնակցական Խեչօ եւ զինակից մը",
+   "caption": "Զինեալ խմբապետներ. մակագրութիւնը կը յիշէ Քեռին եւ Դաշնակցական Խեչոն. դիրքերը աղբիւրին մէջ ընթեռնելի չեն։",
+   "alt": "Զինեալ խմբապետներ. մակագրութիւնը կը յիշէ Քեռին եւ Դաշնակցական Խեչոն. դիրքերը աղբիւրին մէջ ընթեռնելի չեն։",
+   "src": "assets/images/archive/B/web/keri-khecho-group-b.webp",
+   "thumb": "assets/images/archive/B/thumb/keri-khecho-group-b.webp",
+   "full": "assets/images/archive/B/full/keri-khecho-group-b.jpg",
+   "w": 794,
+   "h": 954,
+   "sw": 794,
+   "links": {
+    "person": [
+     "khecho",
+     "keri"
+    ],
+    "event": [
+     "b_persia"
+    ]
+   },
+   "source": {
+    "w": "DPG-B",
+    "file": "input1_part005_p61-75.pdf",
+    "p": 10,
+    "g": 70,
+    "sec": "Եկեղեցական կալուածներու պաշտպանութիւնը (1903)"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը, Բ. հատոր» (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "koms-ishkhan",
+   "kind": "group",
+   "title": "Կոմս եւ Իշխան",
+   "caption": "Կոմս (Վահան Փափազեան) եւ Իշխան՝ Վասպուրականի մէջ քիւրտերու հետ համերաշխութեան աշխատանք տանող գործիչներ։",
+   "alt": "Կոմս (Վահան Փափազեան) եւ Իշխան՝ Վասպուրականի մէջ քիւրտերու հետ համերաշխութեան աշխատանք տանող գործիչներ։",
+   "src": "assets/images/archive/B/web/koms-ishkhan.webp",
+   "thumb": "assets/images/archive/B/thumb/koms-ishkhan.webp",
+   "full": "assets/images/archive/B/full/koms-ishkhan.jpg",
+   "w": 629,
+   "h": 710,
+   "sw": 629,
+   "links": {
+    "person": [
+     "papazian",
+     "ishkhan"
+    ]
+   },
+   "source": {
+    "w": "DPG-B",
+    "file": "input1_part008_p106-120.pdf",
+    "p": 10,
+    "g": 115,
+    "sec": "Ազատագրական շարժումներու հետ գործակցութիւն"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը, Բ. հատոր» (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "areshian-group",
+   "kind": "group",
+   "title": "Ռուբինա Արէշեանի կենսագրութեան լուսանկարը",
+   "caption": "Լուսանկար Ռուբինա Արէշեան-Օհանջանեանի կենսագրական էջէն. անուանումները աղբիւրին մէջ ընթեռնելի չեն։",
+   "alt": "Լուսանկար Ռուբինա Արէշեան-Օհանջանեանի կենսագրական էջէն. անուանումները աղբիւրին մէջ ընթեռնելի չեն։",
+   "src": "assets/images/archive/B/web/areshian-group.webp",
+   "thumb": "assets/images/archive/B/thumb/areshian-group.webp",
+   "full": "assets/images/archive/B/full/areshian-group.jpg",
+   "w": 1289,
+   "h": 1164,
+   "sw": 1289,
+   "links": {
+    "person": [
+     "areshian"
+    ]
+   },
+   "source": {
+    "w": "DPG-B",
+    "file": "input1_part004_p46-60.pdf",
+    "p": 2,
+    "g": 47,
+    "sec": "Սուլթան Համիտի մահափորձը (1905)"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը, Բ. հատոր» (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "ruben-portrait-01",
+   "kind": "person",
+   "title": "Ռուբէն Տէր Մինասեան",
+   "caption": "Ռուբէն Տէր Մինասեան՝ իր կենսագրական էջին պատկերը։",
+   "alt": "Ռուբէն Տէր Մինասեան՝ իր կենսագրական էջին պատկերը։",
+   "src": "assets/images/archive/B/web/ruben-portrait-01.webp",
+   "thumb": "assets/images/archive/B/thumb/ruben-portrait-01.webp",
+   "full": "assets/images/archive/B/full/ruben-portrait-01.jpg",
+   "w": 704,
+   "h": 815,
+   "sw": 704,
+   "links": {
+    "person": [
+     "ruben"
+    ],
+    "event": [
+     "e2_6"
+    ]
+   },
+   "source": {
+    "w": "DPG-B",
+    "file": "input1_part011_p151-165.pdf",
+    "p": 11,
+    "g": 161,
+    "sec": "Սուլուխի կռիւը (1907)"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը, Բ. հատոր» (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "kajaznuni-portrait-b",
+   "kind": "person",
+   "title": "Յովհաննէս Քաջազնունի",
+   "caption": "Յովհաննէս Քաջազնունի, Հայաստանի Հանրապետութեան առաջին վարչապետը։",
+   "alt": "Յովհաննէս Քաջազնունի, Հայաստանի Հանրապետութեան առաջին վարչապետը։",
+   "src": "assets/images/archive/B/web/kajaznuni-portrait-b.webp",
+   "thumb": "assets/images/archive/B/thumb/kajaznuni-portrait-b.webp",
+   "full": "assets/images/archive/B/full/kajaznuni-portrait-b.jpg",
+   "w": 699,
+   "h": 748,
+   "sw": 699,
+   "links": {
+    "person": [
+     "kajaznuni"
+    ]
+   },
+   "source": {
+    "w": "DPG-B",
+    "file": "input1_part015_p211-225.pdf",
+    "p": 14,
+    "g": 224,
+    "sec": "Հայաստանի Հանրապետութիւնը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը, Բ. հատոր» (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "ohanjanian-portrait-01",
+   "kind": "person",
+   "title": "Համօ Օհանջանեան",
+   "caption": "Համօ Օհանջանեան, Հանրապետութեան երրորդ վարչապետը՝ իր կենսագրական էջին պատկերը։",
+   "alt": "Համօ Օհանջանեան, Հանրապետութեան երրորդ վարչապետը՝ իր կենսագրական էջին պատկերը։",
+   "src": "assets/images/archive/B/web/ohanjanian-portrait-01.webp",
+   "thumb": "assets/images/archive/B/thumb/ohanjanian-portrait-01.webp",
+   "full": "assets/images/archive/B/full/ohanjanian-portrait-01.jpg",
+   "w": 629,
+   "h": 749,
+   "sw": 629,
+   "links": {
+    "person": [
+     "ohanj"
+    ]
+   },
+   "source": {
+    "w": "DPG-B",
+    "file": "input1_part016_p226-240.pdf",
+    "p": 1,
+    "g": 226,
+    "sec": "Հայաստանի Հանրապետութիւնը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը, Բ. հատոր» (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "vratsian-portrait-01",
+   "kind": "person",
+   "title": "Սիմոն Վրացեան",
+   "caption": "Սիմոն Վրացեան, Հանրապետութեան վերջին վարչապետը՝ իր կենսագրական էջին պատկերը։",
+   "alt": "Սիմոն Վրացեան, Հանրապետութեան վերջին վարչապետը՝ իր կենսագրական էջին պատկերը։",
+   "src": "assets/images/archive/B/web/vratsian-portrait-01.webp",
+   "thumb": "assets/images/archive/B/thumb/vratsian-portrait-01.webp",
+   "full": "assets/images/archive/B/full/vratsian-portrait-01.jpg",
+   "w": 484,
+   "h": 739,
+   "sw": 484,
+   "links": {
+    "person": [
+     "vratsian"
+    ],
+    "event": [
+     "e4_12"
+    ]
+   },
+   "source": {
+    "w": "DPG-B",
+    "file": "input1_part016_p226-240.pdf",
+    "p": 3,
+    "g": 228,
+    "sec": "Հայաստանի Հանրապետութիւնը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը, Բ. հատոր» (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "nzhdeh-portrait-b",
+   "kind": "person",
+   "title": "Գարեգին Նժդեհ",
+   "caption": "Գարեգին Նժդեհ՝ զինուորական համազգեստով, գիրքի իրեն նուիրուած բաժնէն։",
+   "alt": "Գարեգին Նժդեհ՝ զինուորական համազգեստով, գիրքի իրեն նուիրուած բաժնէն։",
+   "src": "assets/images/archive/B/web/nzhdeh-portrait-b.webp",
+   "thumb": "assets/images/archive/B/thumb/nzhdeh-portrait-b.webp",
+   "full": "assets/images/archive/B/full/nzhdeh-portrait-b.jpg",
+   "w": 629,
+   "h": 749,
+   "sw": 629,
+   "links": {
+    "person": [
+     "nzhdeh"
+    ]
+   },
+   "source": {
+    "w": "DPG-B",
+    "file": "input1_part017_p241-255.pdf",
+    "p": 5,
+    "g": 245,
+    "sec": "Սփիւռքը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը, Բ. հատոր» (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "hambik-sassounian",
+   "kind": "person",
+   "title": "Համբիկ Սասունեան",
+   "caption": "Համբիկ Սասունեան, որ 1975–1985 շրջանի զինեալ պայքարի դէմքերէն կը յիշուի։",
+   "alt": "Համբիկ Սասունեան, որ 1975–1985 շրջանի զինեալ պայքարի դէմքերէն կը յիշուի։",
+   "src": "assets/images/archive/B/web/hambik-sassounian.webp",
+   "thumb": "assets/images/archive/B/thumb/hambik-sassounian.webp",
+   "full": "assets/images/archive/B/full/hambik-sassounian.jpg",
+   "w": 535,
+   "h": 884,
+   "sw": 535,
+   "links": {
+    "event": [
+     "e6_12"
+    ]
+   },
+   "source": {
+    "w": "DPG-B",
+    "file": "input1_part017_p241-255.pdf",
+    "p": 1,
+    "g": 241,
+    "sec": "Սփիւռքը"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը, Բ. հատոր» (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։"
+  },
+  {
+   "id": "krpeyan-portrait-b",
+   "kind": "person",
+   "title": "Թաթուլ Կրպէեան",
+   "caption": "Թաթուլ Կրպէեան՝ իր կենսագրական էջին պատկերը։",
+   "alt": "Թաթուլ Կրպէեան՝ իր կենսագրական էջին պատկերը։",
+   "src": "assets/images/archive/B/web/krpeyan-portrait-b.webp",
+   "thumb": "assets/images/archive/B/thumb/krpeyan-portrait-b.webp",
+   "full": "assets/images/archive/B/full/krpeyan-portrait-b.jpg",
+   "w": 609,
+   "h": 749,
+   "sw": 609,
+   "links": {
+    "person": [
+     "krpeyan"
+    ],
+    "event": [
+     "e7_2"
+    ]
+   },
+   "source": {
+    "w": "DPG-B",
+    "file": "input1_part019_p271-285.pdf",
+    "p": 2,
+    "g": 272,
+    "sec": "Արցախ"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը, Բ. հատոր» (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "bakhshian-portrait-01",
+   "kind": "person",
+   "title": "Վարդան Բախշեան",
+   "caption": "Վարդան Բախշեան՝ իր կենսագրական էջին պատկերը։",
+   "alt": "Վարդան Բախշեան՝ իր կենսագրական էջին պատկերը։",
+   "src": "assets/images/archive/B/web/bakhshian-portrait-01.webp",
+   "thumb": "assets/images/archive/B/thumb/bakhshian-portrait-01.webp",
+   "full": "assets/images/archive/B/full/bakhshian-portrait-01.jpg",
+   "w": 624,
+   "h": 744,
+   "sw": 624,
+   "links": {
+    "person": [
+     "bakhshian"
+    ]
+   },
+   "source": {
+    "w": "DPG-B",
+    "file": "input1_part019_p271-285.pdf",
+    "p": 3,
+    "g": 273,
+    "sec": "Արցախ"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը, Բ. հատոր» (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "mosiyan-portrait-01",
+   "kind": "person",
+   "title": "Մերուժան Մոսիյեան",
+   "caption": "Մերուժան Մոսիյեան՝ իր կենսագրական էջին պատկերը։",
+   "alt": "Մերուժան Մոսիյեան՝ իր կենսագրական էջին պատկերը։",
+   "src": "assets/images/archive/B/web/mosiyan-portrait-01.webp",
+   "thumb": "assets/images/archive/B/thumb/mosiyan-portrait-01.webp",
+   "full": "assets/images/archive/B/full/mosiyan-portrait-01.jpg",
+   "w": 629,
+   "h": 749,
+   "sw": 629,
+   "links": {
+    "person": [
+     "mosiyan"
+    ]
+   },
+   "source": {
+    "w": "DPG-B",
+    "file": "input1_part019_p271-285.pdf",
+    "p": 5,
+    "g": 275,
+    "sec": "Արցախ"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը, Բ. հատոր» (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "ghoulyan-portrait-b",
+   "kind": "person",
+   "title": "Աշոտ «Բեկոր» Ղուլեան",
+   "caption": "Աշոտ «Բեկոր» Ղուլեան՝ իր կենսագրական էջին պատկերը։",
+   "alt": "Աշոտ «Բեկոր» Ղուլեան՝ իր կենսագրական էջին պատկերը։",
+   "src": "assets/images/archive/B/web/ghoulyan-portrait-b.webp",
+   "thumb": "assets/images/archive/B/thumb/ghoulyan-portrait-b.webp",
+   "full": "assets/images/archive/B/full/ghoulyan-portrait-b.jpg",
+   "w": 589,
+   "h": 779,
+   "sw": 589,
+   "links": {
+    "person": [
+     "ghoulyan"
+    ]
+   },
+   "source": {
+    "w": "DPG-B",
+    "file": "input1_part019_p271-285.pdf",
+    "p": 6,
+    "g": 276,
+    "sec": "Արցախ"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը, Բ. հատոր» (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "gharibian-portrait-01",
+   "kind": "person",
+   "title": "Արթուր Ղարիպեան",
+   "caption": "Արթուր Ղարիպեան՝ իր կենսագրական էջին պատկերը։",
+   "alt": "Արթուր Ղարիպեան՝ իր կենսագրական էջին պատկերը։",
+   "src": "assets/images/archive/B/web/gharibian-portrait-01.webp",
+   "thumb": "assets/images/archive/B/thumb/gharibian-portrait-01.webp",
+   "full": "assets/images/archive/B/full/gharibian-portrait-01.jpg",
+   "w": 654,
+   "h": 859,
+   "sw": 654,
+   "links": {
+    "person": [
+     "gharibian"
+    ]
+   },
+   "source": {
+    "w": "DPG-B",
+    "file": "input1_part019_p271-285.pdf",
+    "p": 8,
+    "g": 278,
+    "sec": "Արցախ"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը, Բ. հատոր» (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  },
+  {
+   "id": "ghevondian-portrait-01",
+   "kind": "person",
+   "title": "Պետօ Ղեւոնդեան",
+   "caption": "Պետօ Ղեւոնդեան՝ իր կենսագրական էջին պատկերը։",
+   "alt": "Պետօ Ղեւոնդեան՝ իր կենսագրական էջին պատկերը։",
+   "src": "assets/images/archive/B/web/ghevondian-portrait-01.webp",
+   "thumb": "assets/images/archive/B/thumb/ghevondian-portrait-01.webp",
+   "full": "assets/images/archive/B/full/ghevondian-portrait-01.jpg",
+   "w": 589,
+   "h": 813,
+   "sw": 589,
+   "links": {
+    "person": [
+     "ghevondian"
+    ],
+    "event": [
+     "e7_3"
+    ]
+   },
+   "source": {
+    "w": "DPG-B",
+    "file": "input1_part019_p271-285.pdf",
+    "p": 9,
+    "g": 279,
+    "sec": "Արցախ"
+   },
+   "attribution": "«Դաշնակցական պատանիին գիրքը, Բ. հատոր» (Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին)։ Բնօրինակ լուսանկարչի անունը աղբիւրին մէջ նշուած չէ։",
+   "portrait": true
+  }
+ ]
+}

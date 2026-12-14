@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0D0F11">
+<meta name="description" content="Հայ Յեղափոխական Դաշնակցութեան թուանշային պատմական թանգարան՝ պատմական ճանապարհ, ժամանակագրութիւն, դէմքեր, վայրեր, արխիւ եւ կուսակցութեան ինքնութիւնը։">
+<title>Հայ Յեղափոխական Դաշնակցութիւն — Թուանշային պատմական թանգարան</title>
+<link rel="icon" href="logo.png">
+<link rel="preload" href="fonts/amu.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/ag.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body class="is-loading">
+
+<a class="skip" href="#book">Անցնիլ բովանդակութեան</a>
+
+<!-- ── global navigation ── -->
+<header id="top">
+  <button id="brand" class="brand" type="button" data-route="home" title="Թանգարանի մուտք">
+    <img src="logo.png" alt="" width="40" height="40">
+    <span><b>Հայ Յեղափոխական Դաշնակցութիւն</b><small>Թուանշային պատմական թանգարան · 1890 — 2026</small></span>
+  </button>
+
+  <nav id="mainNav" class="main-nav" aria-label="Թանգարանի բաժիններ">
+    <button type="button" data-route="journey" aria-current="page"><span>Ճանապարհ</span></button>
+    <button type="button" data-route="library"><span>Գրադարան</span></button>
+    <button type="button" data-route="people"><span>Դէմքեր</span></button>
+    <button type="button" data-route="places"><span>Քաղաքներ</span></button>
+    <button type="button" data-route="map"><span>Քարտէզ</span></button>
+    <button type="button" data-route="archive"><span>Արխիւ</span></button>
+    <button type="button" data-route="about"><span>Կուսակցութիւնը</span></button>
+    <i class="nav-ink" aria-hidden="true"></i>
+  </nav>
+
+  <div class="tools">
+    <button id="bSearch" class="tool" type="button" title="Որոնում (/)" aria-label="Որոնում" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><span>Որոնում</span>
+    </button>
+    <button id="bSongs" class="tool" type="button" title="Երգարան" aria-label="Երգարան">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12M9 18a3 3 0 1 1-3-3 3 3 0 0 1 3 3Zm10-2a3 3 0 1 1-3-3 3 3 0 0 1 3 3Z"/></svg><span>Երգարան</span>
+    </button>
+    <button id="bPresent" class="tool" type="button" title="Ներկայացման ռեժիմ (P)" aria-label="Ներկայացման ռեժիմ">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM12 16v4M8 20h8"/></svg><span>Ներկայացում</span>
+    </button>
+    <button id="bMenu" class="tool tool-menu" type="button" aria-label="Ցանկ" aria-expanded="false" aria-controls="mainNav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- ── the storybook ── -->
+<main id="stage">
+  <div id="book" tabindex="-1" aria-live="off">
+    <div id="track"></div>
+  </div>
+  <nav id="pager" aria-label="Էջեր">
+    <div class="chapter-nav" aria-label="Փուլեր">
+      <button id="chPrev" class="icon-btn" type="button" aria-label="Նախորդ փուլ" title="Նախորդ փուլ">‹</button>
+      <button id="chChip" class="chip" type="button" aria-haspopup="dialog" title="Փուլերու ցանկ (I)">
+        <b id="chRoman">Ա</b><span id="chTitle"></span><em id="chRange"></em><i aria-hidden="true">▾</i>
+      </button>
+      <button id="chNext" class="icon-btn" type="button" aria-label="Յաջորդ փուլ" title="Յաջորդ փուլ">›</button>
+    </div>
+    <div class="pager-meta"><span id="pgLabel"></span><span id="pgCount" aria-live="polite"></span></div>
+    <div id="pgBar" class="pager-bar"></div>
+    <div class="pager-btns">
+      <button id="pgPrev" class="icon-btn" type="button" aria-label="Նախորդ էջ" title="Նախորդ (←)">←</button>
+      <button id="pgNext" class="icon-btn icon-btn-solid" type="button" aria-label="Յաջորդ էջ" title="Յաջորդ (→)">→</button>
+    </div>
+  </nav>
+</main>
+
+<!-- ── the atlas (opened on demand) ── -->
+<section id="atlasView" hidden aria-label="Պատմական քարտէզ">
+  <div class="atlas-canvas"><canvas id="atlasCanvas"></canvas></div>
+  <div class="atlas-hud">
+    <div id="atlasCaption" class="atlas-caption"></div>
+    <div class="atlas-tools" role="toolbar" aria-label="Քարտէզի կառավարում">
+      <button id="zIn" class="icon-btn" type="button" aria-label="Մօտեցնել" title="Մօտեցնել (+)">+</button>
+      <button id="zOut" class="icon-btn" type="button" aria-label="Հեռացնել" title="Հեռացնել (−)">−</button>
+      <button id="zFit" class="icon-btn" type="button" aria-label="Փուլի շրջանը" title="Փուլի շրջանը">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+      </button>
+      <button id="zArm" class="icon-btn" type="button" aria-label="Հայաստանի ներկայ սահմանը" title="Հայաստանի ներկայ սահմանը" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true" stroke-dasharray="3 2.4"><path d="M5 7l5-2 6 2 3 5-3 6-6 1-5-4z"/></svg>
+      </button>
+      <button id="zBorders" class="icon-btn" type="button" aria-label="Հայաստանի սահմանները տարիներու համաձայն" title="Սահմանները տարիներու համաձայն" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l4-3 3 1 3-2 4 1 3 3-1 3 2 3-3 2-3-1-2 2-4-1-2-3-3-1z"/></svg>
+      </button>
+    </div>
+    <div id="eraBadge" class="era-badge"><span class="era-flag"></span><span class="era-txt"><b></b></span></div>
+  </div>
+  <div id="mapLayers" class="map-layers">
+    <button id="mlToggle" class="map-layers-btn" type="button" aria-expanded="false" aria-controls="mlPanel">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5zM2 13l10 5 10-5M2 17.5l10 5 10-5"/></svg><span>Շերտեր</span><em id="mlCount"></em>
+    </button>
+    <div id="mlPanel" class="map-layers-panel" hidden>
+      <div class="ml-all">
+        <button type="button" class="chip" data-ml="all-on">Ցուցադրել բոլորը</button>
+        <button type="button" class="chip" data-ml="all-off">Թաքցնել բոլորը</button>
+      </div>
+      <ul class="ml-list" id="mlList"></ul>
+    </div>
+  </div>
+  <aside id="mapInfo" class="map-info" hidden aria-live="polite" aria-label="Վայրի տեղեկութիւն"></aside>
+  <aside id="borders" hidden aria-label="Հայաստանի սահմանները">
+    <header><div><h2>Հայաստանի սահմանները</h2><p>տարուայ համաձայն</p></div><button id="amx" class="icon-btn" type="button" aria-label="Փակել">✕</button></header>
+    <div class="bd-year">
+      <button id="amm" class="icon-btn" type="button" aria-label="−">−</button>
+      <input id="aminp" type="number" min="1" max="2026" value="2026" aria-label="Տարի">
+      <button id="ambc" class="chip" type="button" title="Քրիստոսէ առաջ">Ք.ա.</button>
+      <button id="amp" class="icon-btn" type="button" aria-label="+">+</button>
+      <output id="amyr"></output>
+    </div>
+    <input type="range" id="amsl" min="-900" max="2026" value="2026" aria-label="Տարի">
+    <div id="amkr" class="amkr"></div>
+    <button id="amw" class="link-btn" type="button">Լայն տեսարան</button>
+    <div id="aminfo"></div>
+  </aside>
+  <div id="tip" class="tip" hidden></div>
+</section>
+
+<!-- ── the timeline ── -->
+<footer id="timeline" aria-label="Ժամանակի գիծ">
+  <div class="tl-ctrl">
+    <button id="tlPrev" class="icon-btn" type="button" aria-label="Նախորդ դէպք" title="Նախորդ դէպք">‹</button>
+    <button id="tlNext" class="icon-btn" type="button" aria-label="Յաջորդ դէպք" title="Յաջորդ դէպք">›</button>
+  </div>
+  <div class="tl-scroll"><div class="tl-track"></div></div>
+  <div class="tl-readout">
+    <span class="tl-flag" aria-hidden="true"></span>
+    <div><b id="tlYear">1890</b><small id="tlPhase"></small></div>
+  </div>
+</footer>
+
+<!-- ── reader sheet (people, places, chapters, cast network) ── -->
+<div id="sheet" class="sheet" hidden>
+  <div class="sheet-scrim" data-close></div>
+  <div class="sheet-panel" tabindex="-1" role="dialog" aria-modal="true">
+    <header class="sheet-head">
+      <button class="icon-btn sheet-back" type="button" hidden aria-label="Ետ">‹</button>
+      <span class="sheet-kicker"></span>
+      <button class="icon-btn" type="button" data-close aria-label="Փակել">✕</button>
+    </header>
+    <div class="sheet-body"></div>
+  </div>
+</div>
+
+<!-- ── presentation mode controls ── -->
+<div id="presentBar" hidden>
+  <button id="prIndex" class="icon-btn" type="button" title="Փուլերու ցանկ (I)">☰</button>
+  <button id="prMap" class="icon-btn" type="button" title="Քարտէզ (M)">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5zM9 4v13.5M15 6.5V20"/></svg>
+  </button>
+  <button id="prPrev" class="icon-btn" type="button" title="Նախորդ (←)">←</button>
+  <span id="prCount"></span>
+  <button id="prNext" class="icon-btn icon-btn-solid" type="button" title="Յաջորդ (→)">→</button>
+  <button id="prExit" class="icon-btn" type="button" title="Դուրս գալ (Esc)">✕</button>
+</div>
+<div id="presentProgress" hidden><i></i></div>
+
+<!-- ── songbook ── -->
+<section id="songs" hidden aria-label="Երգարան">
+  <div id="shead">
+    <h1>Երգարան</h1>
+    <input id="sq" type="search" placeholder="Փնտռել՝ վերնագիր, բառ կամ հեղինակ…" aria-label="Փնտռել">
+    <button class="btn" id="sexp" type="button" title="Արտածել JSON">JSON ↓</button>
+    <button class="btn btn-primary" id="sadd" type="button">+ Նոր երգ</button>
+    <button class="icon-btn" id="sx" type="button" aria-label="Փակել">✕</button>
+  </div>
+  <div id="smain">
+    <div id="sside"><div id="scount"></div><div id="scats"></div></div>
+    <div id="scont"><div id="sgrid"></div><div id="sdet"><div id="sbody"></div></div></div>
+  </div>
+  <div id="pbar">
+    <button id="pv" class="icon-btn" type="button" aria-label="Նախորդ">‹</button>
+    <button id="pp" class="icon-btn icon-btn-solid" type="button" aria-label="Նուագել">▶</button>
+    <button id="pn" class="icon-btn" type="button" aria-label="Յաջորդ">›</button>
+    <div class="tt"><b id="pt"></b><span id="pa"></span></div>
+    <small id="pc">0:00</small>
+    <input type="range" id="prog" min="0" max="1000" value="0" aria-label="Յառաջընթաց">
+    <small id="pd">0:00</small>
+  </div>
+  <audio id="aud" preload="metadata"></audio>
+</section>
+<div id="sform">
+  <div>
+    <h2>Նոր երգ</h2>
+    <label for="ftitle">Վերնագիր *</label><input id="ftitle">
+    <div class="fr">
+      <div><label for="fcat">Կարգ</label><select id="fcat"></select><input id="fcat2" placeholder="Նոր կարգի անուն" style="display:none;margin-top:8px"></div>
+      <div><label for="fyear">Տարի</label><input id="fyear"></div>
+    </div>
+    <div class="fr">
+      <div><label for="fauthor">Խօսքի հեղինակ</label><input id="fauthor"></div>
+      <div><label for="fcomp">Երաժշտութիւն</label><input id="fcomp"></div>
+    </div>
+    <label for="fdesc">Նկարագրութիւն</label><input id="fdesc">
+    <label for="flyr">Բառերը (կարելի է LRC՝ [00:12.50] տող)</label><textarea id="flyr"></textarea>
+    <label for="ffile">Ձայնային ֆայլ</label><input type="file" id="ffile" accept="audio/*">
+    <label for="furl">կամ ձայնի հասցէ (URL)</label><input id="furl">
+    <div class="fb"><button class="btn" id="fx" type="button">Չեղարկել</button><button class="btn btn-primary" id="fsave" type="button">Պահպանել</button></div>
+  </div>
+</div>
+
+<!-- ── museum sections: library, characters, cities, archive ── -->
+<section id="room" class="room" hidden aria-labelledby="roomTitle">
+  <div class="room-inner" tabindex="-1"></div>
+</section>
+
+<!-- ── the institution: a horizontal landing page ── -->
+<section id="about" class="about" hidden aria-label="Կուսակցութիւնը">
+  <div class="about-viewport"><div class="about-track"></div></div>
+  <nav class="about-nav" aria-label="Բաժիններ">
+    <button class="icon-btn" type="button" data-about="prev" aria-label="Նախորդ բաժին">←</button>
+    <ol class="about-dots"></ol>
+    <span class="about-count" aria-live="polite"></span>
+    <button class="icon-btn icon-btn-solid" type="button" data-about="next" aria-label="Յաջորդ բաժին">→</button>
+  </nav>
+</section>
+
+<!-- ── global search ── -->
+<div id="search" class="search" hidden>
+  <div class="search-scrim" data-close></div>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-label="Որոնում">
+    <div class="search-field">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+      <input id="sQuery" type="search" autocomplete="off" spellcheck="false" placeholder="Փնտռել դէպք, դէմք, վայր, փուլ, պատկեր…" aria-label="Որոնում" aria-controls="sResults">
+      <button class="icon-btn" type="button" data-close aria-label="Փակել">✕</button>
+    </div>
+    <div class="search-filters" role="group" aria-label="Տեսակ"></div>
+    <div id="sResults" class="search-results" role="listbox" aria-label="Արդիւնքներ"></div>
+  </div>
+</div>
+
+<!-- ── image viewer ── -->
+<div id="viewer" class="viewer" hidden>
+  <div class="viewer-panel" role="dialog" aria-modal="true" aria-label="Պատկեր">
+    <header class="viewer-head">
+      <span class="viewer-kicker"></span>
+      <button class="icon-btn" type="button" data-v="prev" aria-label="Նախորդ պատկեր">‹</button>
+      <button class="icon-btn" type="button" data-v="next" aria-label="Յաջորդ պատկեր">›</button>
+      <button class="icon-btn" type="button" data-v="close" aria-label="Փակել">✕</button>
+    </header>
+    <div class="viewer-body">
+      <figure class="viewer-fig"><img alt=""></figure>
+      <aside class="viewer-meta"></aside>
+    </div>
+  </div>
+</div>
+
+<!-- ── museum entrance (also the loading screen) ── -->
+<div id="intro">
+  <canvas id="introMap" aria-hidden="true"></canvas>
+  <div class="intro-shade"></div>
+  <div class="intro-inner">
+    <div class="intro-mark">
+      <div class="intro-flag"><canvas id="introFlag"></canvas></div>
+      <img class="intro-logo" src="logo.png" alt="Հ.Յ.Դ. զինանշանը" width="84" height="84">
+    </div>
+    <p class="intro-eyebrow">Թուանշային պատմական թանգարան</p>
+    <h1>Հայ Յեղափոխական Դաշնակցութիւն</h1>
+    <p class="intro-lead">1890-ին Թիֆլիսի մէջ ծնած կազմակերպութեան պատմութիւնը, դէմքերը, վայրերն ու վաւերագրերը՝ Թիֆլիսի հիմնադրութենէն մինչեւ այսօր։</p>
+    <div class="intro-cta">
+      <button class="btn btn-primary btn-lg" id="go" type="button" disabled>Կը բեռնուի…</button>
+      <button class="btn btn-lg" type="button" data-route="about" disabled>Կուսակցութիւնը</button>
+    </div>
+    <nav class="intro-rooms" aria-label="Թանգարանի սրահներ">
+      <button type="button" data-route="library" disabled><b>Գրադարան</b><small>Պատմութիւններ՝ գիրքերու ձեւով</small></button>
+      <button type="button" data-route="people" disabled><b>Դէմքեր</b><small>Հիմնադիրներ, ֆետայիներ, ղեկավարներ</small></button>
+      <button type="button" data-route="places" disabled><b>Քաղաքներ</b><small>Հայաստանէն մինչեւ Սփիւռք</small></button>
+      <button type="button" data-route="map" disabled><b>Քարտէզ</b><small>Պատմական աշխարհագրութիւն</small></button>
+    </nav>
+    <small class="intro-note">Քարտէզները ուսուցողական նպատակով են. պատմական սահմանները մօտաւոր են։</small>
+  </div>
+</div>
+
+<noscript><p style="padding:2rem">Այս էջը կը պահանջէ JavaScript։</p></noscript>
+<script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

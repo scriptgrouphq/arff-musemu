@@ -1,0 +1,1780 @@
+{
+ "folder": "A",
+ "generated": "2026-12-08",
+ "method": "Page scans rasterised at 300 dpi; photo regions detected automatically (scripts) and curated by hand; identities taken only from printed captions or the biography page they illustrate.",
+ "images": [
+  {
+   "id": "programme-1998-cover",
+   "pdf": "input_part002_p30-58.pdf",
+   "pdfPage": 15,
+   "globalPage": 44,
+   "printedPage": 43,
+   "section": "Գլուխ 2 · Հ.Յ.Դ.-ի ծնունդն ու կազմաւորումը",
+   "cropFraction": [
+    0.3499,
+    0.2938,
+    0.5869,
+    0.5875
+   ],
+   "sourcePixels": [
+    524,
+    940
+   ],
+   "kind": "publication",
+   "title": "Հ.Յ.Դ. Ծրագիր, 1998",
+   "caption": "Հ.Յ.Դ. Ծրագիրի հրատարակութեան կողքը. «Հաստատուած Իէ. Ընդհանուր Ժողովին (արտակարգ) կողմէ», 1998։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "about": [
+     "principles",
+     "goals"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/programme-1998-cover.jpg",
+    "assets/images/archive/A/web/programme-1998-cover.webp",
+    "assets/images/archive/A/thumb/programme-1998-cover.webp"
+   ]
+  },
+  {
+   "id": "bylaws-1998-cover",
+   "pdf": "input_part002_p30-58.pdf",
+   "pdfPage": 17,
+   "globalPage": 46,
+   "printedPage": 45,
+   "section": "Գլուխ 2 · Հ.Յ.Դ.-ի ծնունդն ու կազմաւորումը",
+   "cropFraction": [
+    0.3476,
+    0.2859,
+    0.6411,
+    0.5812
+   ],
+   "sourcePixels": [
+    649,
+    945
+   ],
+   "kind": "publication",
+   "title": "Հ.Յ.Դ. կանոնագիրի հրատարակութիւն, 1998",
+   "caption": "Կազմակերպական կանոններու հրատարակութեան կողքը. «Հաստատուած Իէ. Ընդհանուր Ժողովին (արտակարգ) կողմէ», 1998։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "about": [
+     "rules",
+     "membership"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/bylaws-1998-cover.jpg",
+    "assets/images/archive/A/web/bylaws-1998-cover.webp",
+    "assets/images/archive/A/thumb/bylaws-1998-cover.webp"
+   ]
+  },
+  {
+   "id": "arf-emblem-colour",
+   "pdf": "input_part002_p30-58.pdf",
+   "pdfPage": 19,
+   "globalPage": 48,
+   "printedPage": 47,
+   "section": "Գլուխ 2 · Հ.Յ.Դ.-ի ծնունդն ու կազմաւորումը",
+   "cropFraction": [
+    0.4063,
+    0.5109,
+    0.6321,
+    0.6484
+   ],
+   "sourcePixels": [
+    499,
+    440
+   ],
+   "kind": "symbol",
+   "title": "Հ.Յ.Դ. զինանշանը",
+   "caption": "Կուսակցութեան զինանշանը՝ կարմիր դրօշ, բռունցք, բահ, դաշոյն եւ գրիչ։ Գիրքը իւրաքանչիւր տարրի իմաստը կը բացատրէ նոյն էջին վրայ։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "about": [
+     "flag"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/arf-emblem-colour.jpg",
+    "assets/images/archive/A/web/arf-emblem-colour.webp",
+    "assets/images/archive/A/thumb/arf-emblem-colour.webp"
+   ]
+  },
+  {
+   "id": "droshak-pro-armenia-mastheads",
+   "pdf": "input_part002_p30-58.pdf",
+   "pdfPage": 22,
+   "globalPage": 51,
+   "printedPage": 50,
+   "section": "Գլուխ 2 · Հ.Յ.Դ.-ի ծնունդն ու կազմաւորումը",
+   "cropFraction": [
+    0.3651,
+    0.2884,
+    0.9501,
+    0.4154
+   ],
+   "sourcePixels": [
+    1289,
+    405
+   ],
+   "kind": "publication",
+   "title": "«Դրօշակ» եւ «Pro Armenia» թերթերու խորագրեր",
+   "caption": "Կուսակցութեան պաշտօնաթերթ «Դրօշակ»ի եւ Արեւմտեան Բիւրոյի ֆրանսերէն «Pro Armenia» (1900–1908) թերթի խորագրերը։",
+   "identification": "context of the source section",
+   "identityVerified": false,
+   "destinations": {
+    "event": [
+     "e1_2"
+    ],
+    "about": [
+     "identity"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/droshak-pro-armenia-mastheads.jpg",
+    "assets/images/archive/A/web/droshak-pro-armenia-mastheads.webp",
+    "assets/images/archive/A/thumb/droshak-pro-armenia-mastheads.webp"
+   ]
+  },
+  {
+   "id": "pro-armenia-page",
+   "pdf": "input_part002_p30-58.pdf",
+   "pdfPage": 22,
+   "globalPage": 51,
+   "printedPage": 50,
+   "section": "Գլուխ 2 · Հ.Յ.Դ.-ի ծնունդն ու կազմաւորումը",
+   "cropFraction": [
+    0.5737,
+    0.4389,
+    0.9524,
+    0.6003
+   ],
+   "sourcePixels": [
+    834,
+    515
+   ],
+   "kind": "publication",
+   "title": "«Pro Armenia»՝ ֆրանսերէն պաշտօնաթերթը",
+   "caption": "Արեւմտեան Բիւրոյի Փարիզի մէջ հրատարակած «Pro Armenia» թերթին էջ մը. խմբագրապետ՝ Փիեռ Քիառ։",
+   "identification": "context of the source section",
+   "identityVerified": false,
+   "destinations": {
+    "event": [
+     "e1_2"
+    ],
+    "person": [
+     "mikaelian"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/pro-armenia-page.jpg",
+    "assets/images/archive/A/web/pro-armenia-page.webp",
+    "assets/images/archive/A/thumb/pro-armenia-page.webp"
+   ]
+  },
+  {
+   "id": "founders-trinity",
+   "pdf": "input_part002_p30-58.pdf",
+   "pdfPage": 28,
+   "globalPage": 57,
+   "printedPage": 56,
+   "section": "Գլուխ 3 · Հիմնադիր սերունդը",
+   "cropFraction": [
+    0.3243,
+    0.4389,
+    1.0,
+    1.0
+   ],
+   "sourcePixels": [
+    1488,
+    1790
+   ],
+   "kind": "group",
+   "title": "Հիմնադիր երրորդութիւնը",
+   "caption": "Գլուխ 3-ի բացման պատկերը՝ Քրիստափոր Միքայէլեան, Սիմոն Զաւարեան եւ Ռոստոմ (Ստեփան Զօրեան)։ Դիրքերը գիրքին մէջ առանձին նշուած չեն։",
+   "identification": "context of the source section",
+   "identityVerified": false,
+   "destinations": {
+    "event": [
+     "e1_1"
+    ],
+    "person": [
+     "mikaelian",
+     "zavarian",
+     "rostom"
+    ],
+    "about": [
+     "identity",
+     "why"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/founders-trinity.jpg",
+    "assets/images/archive/A/web/founders-trinity.webp",
+    "assets/images/archive/A/thumb/founders-trinity.webp"
+   ]
+  },
+  {
+   "id": "mikaelian-portrait-01",
+   "pdf": "input_part003_p59-87.pdf",
+   "pdfPage": 2,
+   "globalPage": 60,
+   "printedPage": 59,
+   "section": "Գլուխ 3 · Հիմնադիր սերունդը",
+   "cropFraction": [
+    0.3047,
+    0.2891,
+    0.6208,
+    0.5219
+   ],
+   "sourcePixels": [
+    699,
+    745
+   ],
+   "kind": "person",
+   "title": "Քրիստափոր Միքայէլեան",
+   "caption": "Քրիստափոր Միքայէլեան (1859–1905), հիմնադիր եւ «Դրօշակ»ի խմբագիր։",
+   "identification": "placed on the subject's biography page in the source; no separate caption",
+   "identityVerified": false,
+   "destinations": {
+    "person": [
+     "mikaelian"
+    ],
+    "event": [
+     "e1_1"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/mikaelian-portrait-01.jpg",
+    "assets/images/archive/A/web/mikaelian-portrait-01.webp",
+    "assets/images/archive/A/thumb/mikaelian-portrait-01.webp"
+   ]
+  },
+  {
+   "id": "sofia-1904-congress",
+   "pdf": "input_part003_p59-87.pdf",
+   "pdfPage": 4,
+   "globalPage": 62,
+   "printedPage": 61,
+   "section": "Գլուխ 3 · Հիմնադիր սերունդը",
+   "cropFraction": [
+    0.2438,
+    0.2922,
+    0.6366,
+    0.6703
+   ],
+   "sourcePixels": [
+    868,
+    1209
+   ],
+   "kind": "congress",
+   "title": "Հ.Յ.Դ. Գ. Ընդհանուր Ժողովի մասնակիցներ, Սոֆիա, 1904",
+   "caption": "1904, Սոֆիա. Գ. Ընդհանուր Ժողովի մասնակիցներ։ Ոտքի՝ Հ. Օհանջանեան, Քրիստափոր. նստած՝ Սիմոն Զաւարեան, Սամսոն (Ստեփան Թադէոսեան՝ Քրիստափորի քրոջ որդին)։ Լուսանկարին ամբողջական անուանացանկը աղբիւրին մէջ մասամբ ընթեռնելի է։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "mikaelian",
+     "zavarian"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/sofia-1904-congress.jpg",
+    "assets/images/archive/A/web/sofia-1904-congress.webp",
+    "assets/images/archive/A/thumb/sofia-1904-congress.webp"
+   ]
+  },
+  {
+   "id": "rostom-family",
+   "pdf": "input_part003_p59-87.pdf",
+   "pdfPage": 6,
+   "globalPage": 64,
+   "printedPage": 63,
+   "section": "Գլուխ 3 · Հիմնադիր սերունդը",
+   "cropFraction": [
+    0.2957,
+    0.2891,
+    0.6411,
+    0.5469
+   ],
+   "sourcePixels": [
+    764,
+    825
+   ],
+   "kind": "person",
+   "title": "Ռոստոմ իր ընտանիքով",
+   "caption": "Ռոստոմ, կինը՝ Եղիսաբէթ (Լիզա), եւ աղջիկը՝ Թագուհի։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "rostom"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/rostom-family.jpg",
+    "assets/images/archive/A/web/rostom-family.webp",
+    "assets/images/archive/A/thumb/rostom-family.webp"
+   ]
+  },
+  {
+   "id": "rostom-matteos",
+   "pdf": "input_part003_p59-87.pdf",
+   "pdfPage": 9,
+   "globalPage": 67,
+   "printedPage": 66,
+   "section": "Գլուխ 3 · Հիմնադիր սերունդը",
+   "cropFraction": [
+    0.6667,
+    0.7179,
+    0.9433,
+    0.953
+   ],
+   "sourcePixels": [
+    609,
+    750
+   ],
+   "kind": "group",
+   "title": "Ռոստոմ եւ ահաբեկիչ Մատթէոս",
+   "caption": "Ռոստոմ եւ «ահաբեկիչ Մատթէոս» (ըստ գիրքի մակագրութեան)։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "rostom"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/rostom-matteos.jpg",
+    "assets/images/archive/A/web/rostom-matteos.webp",
+    "assets/images/archive/A/thumb/rostom-matteos.webp"
+   ]
+  },
+  {
+   "id": "rostom-karin-1910",
+   "pdf": "input_part003_p59-87.pdf",
+   "pdfPage": 10,
+   "globalPage": 68,
+   "printedPage": 67,
+   "section": "Գլուխ 3 · Հիմնադիր սերունդը",
+   "cropFraction": [
+    0.0519,
+    0.2875,
+    0.6411,
+    0.5875
+   ],
+   "sourcePixels": [
+    1303,
+    961
+   ],
+   "kind": "group",
+   "title": "Ռոստոմ Կարինի մէջ, 1910",
+   "caption": "Ռոստոմ, 1910-ին, Կարնոյ Հռիփսիմեան վարժարանի տնօրէն, ուսուցիչներու եւ աշակերտներու հետ։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "rostom"
+    ],
+    "place": [
+     "karin"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/rostom-karin-1910.jpg",
+    "assets/images/archive/A/web/rostom-karin-1910.webp",
+    "assets/images/archive/A/thumb/rostom-karin-1910.webp"
+   ]
+  },
+  {
+   "id": "congress-8-karin-1914",
+   "pdf": "input_part003_p59-87.pdf",
+   "pdfPage": 12,
+   "globalPage": 70,
+   "printedPage": 69,
+   "section": "Գլուխ 3 · Հիմնադիր սերունդը",
+   "cropFraction": [
+    0.0564,
+    0.2859,
+    0.6456,
+    0.5688
+   ],
+   "sourcePixels": [
+    1303,
+    906
+   ],
+   "kind": "congress",
+   "title": "Ը. Ընդհանուր Ժողով, Կարին, 1914",
+   "caption": "Ռոստոմ (կեդրոնը նստած) Հ.Յ.Դ. Ը. Ընդհանուր Ժողովին, 1914-ին, Կարին։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "event": [
+     "e2_12"
+    ],
+    "person": [
+     "rostom"
+    ],
+    "place": [
+     "karin"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/congress-8-karin-1914.jpg",
+    "assets/images/archive/A/web/congress-8-karin-1914.webp",
+    "assets/images/archive/A/thumb/congress-8-karin-1914.webp"
+   ]
+  },
+  {
+   "id": "shatirian-portrait-01",
+   "pdf": "input_part003_p59-87.pdf",
+   "pdfPage": 19,
+   "globalPage": 77,
+   "printedPage": 76,
+   "section": "Գլուխ 3 · Հիմնադիր սերունդը",
+   "cropFraction": [
+    0.6576,
+    0.5705,
+    0.9456,
+    0.7712
+   ],
+   "sourcePixels": [
+    634,
+    640
+   ],
+   "kind": "person",
+   "title": "Մարտին Շաթիրեան",
+   "caption": "Մարտին Շաթիրեան (ծն. 1867, Ալեքսանդրապոլ), Դաշնակցութեան հիմնադիրներէն։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "shatirian"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/shatirian-portrait-01.jpg",
+    "assets/images/archive/A/web/shatirian-portrait-01.webp",
+    "assets/images/archive/A/thumb/shatirian-portrait-01.webp"
+   ]
+  },
+  {
+   "id": "sahakian-portrait-01",
+   "pdf": "input_part003_p59-87.pdf",
+   "pdfPage": 20,
+   "globalPage": 78,
+   "printedPage": 77,
+   "section": "Գլուխ 3 · Հիմնադիր սերունդը",
+   "cropFraction": [
+    0.3521,
+    0.6078,
+    0.6343,
+    0.8375
+   ],
+   "sourcePixels": [
+    624,
+    736
+   ],
+   "kind": "person",
+   "title": "Աւետիք Սահակեան (Հայր Աբրահամ)",
+   "caption": "Աւետիք Սահակեան՝ «Հայր Աբրահամ» (ծն. 1865, Ջալալօղլի)։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "sahakian"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/sahakian-portrait-01.jpg",
+    "assets/images/archive/A/web/sahakian-portrait-01.webp",
+    "assets/images/archive/A/thumb/sahakian-portrait-01.webp"
+   ]
+  },
+  {
+   "id": "yusufian-portrait-01",
+   "pdf": "input_part003_p59-87.pdf",
+   "pdfPage": 22,
+   "globalPage": 80,
+   "printedPage": 79,
+   "section": "Գլուխ 3 · Հիմնադիր սերունդը",
+   "cropFraction": [
+    0.3499,
+    0.4906,
+    0.6253,
+    0.6125
+   ],
+   "sourcePixels": [
+    609,
+    391
+   ],
+   "kind": "person",
+   "title": "Յովհաննէս Եուսուֆեան",
+   "caption": "Յովհաննէս Եուսուֆեան (Մելիք Տ. Վահանեան), Պոլսոյ մէջ Դաշնակցութեան հիմնադիրը։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "yusufian"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/yusufian-portrait-01.jpg",
+    "assets/images/archive/A/web/yusufian-portrait-01.webp",
+    "assets/images/archive/A/thumb/yusufian-portrait-01.webp"
+   ]
+  },
+  {
+   "id": "aknouni-portrait-01",
+   "pdf": "input_part003_p59-87.pdf",
+   "pdfPage": 24,
+   "globalPage": 82,
+   "printedPage": 81,
+   "section": "Գլուխ 3 · Հիմնադիր սերունդը",
+   "cropFraction": [
+    0.3544,
+    0.2859,
+    0.6388,
+    0.5172
+   ],
+   "sourcePixels": [
+    629,
+    741
+   ],
+   "kind": "person",
+   "title": "Խաչատուր Մալումեան (Է. Ակնունի)",
+   "caption": "Խաչատուր Մալումեան՝ Է. Ակնունի (ծն. 1863, Մեղրի)։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "aknouni"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/aknouni-portrait-01.jpg",
+    "assets/images/archive/A/web/aknouni-portrait-01.webp",
+    "assets/images/archive/A/thumb/aknouni-portrait-01.webp"
+   ]
+  },
+  {
+   "id": "kocharian-portrait-01",
+   "pdf": "input_part003_p59-87.pdf",
+   "pdfPage": 25,
+   "globalPage": 83,
+   "printedPage": 82,
+   "section": "Գլուխ 3 · Հիմնադիր սերունդը",
+   "cropFraction": [
+    0.6644,
+    0.4608,
+    0.941,
+    0.6818
+   ],
+   "sourcePixels": [
+    609,
+    705
+   ],
+   "kind": "person",
+   "title": "Յակոբ Քոչարեան",
+   "caption": "Յակոբ Քոչարեան, հիմնադիր սերունդի գործիչ։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "kocharian"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/kocharian-portrait-01.jpg",
+    "assets/images/archive/A/web/kocharian-portrait-01.webp",
+    "assets/images/archive/A/thumb/kocharian-portrait-01.webp"
+   ]
+  },
+  {
+   "id": "fedayi-costume",
+   "pdf": "input_part004_p88-116.pdf",
+   "pdfPage": 2,
+   "globalPage": 89,
+   "printedPage": 88,
+   "section": "Գլուխ 4 · Ֆետայական շարժումը",
+   "cropFraction": [
+    0.1716,
+    0.3047,
+    0.6388,
+    0.8109
+   ],
+   "sourcePixels": [
+    1033,
+    1619
+   ],
+   "kind": "document",
+   "title": "Հայ ֆետայիին տարազը",
+   "caption": "«Հայ ֆետայիի տարազ»՝ գիրքի նկարազարդումը (ոչ լուսանկար)։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "event": [
+     "e1_9"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/fedayi-costume.jpg",
+    "assets/images/archive/A/web/fedayi-costume.webp",
+    "assets/images/archive/A/thumb/fedayi-costume.webp"
+   ]
+  },
+  {
+   "id": "nevruz-group-1904",
+   "pdf": "input_part004_p88-116.pdf",
+   "pdfPage": 6,
+   "globalPage": 93,
+   "printedPage": 92,
+   "section": "Գլուխ 4 · Ֆետայական շարժումը",
+   "cropFraction": [
+    0.0542,
+    0.2891,
+    0.6411,
+    0.5703
+   ],
+   "sourcePixels": [
+    1298,
+    899
+   ],
+   "kind": "military",
+   "title": "Նեւրուզի խումբը",
+   "caption": "Նեւրուզի խումբը. Բասէնի եւ Դալիբաբայի կռիւներուն մասնակցած ֆետայիներ, որոնք 1904-ին Սասունի օգնութեան գացին։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "event": [
+     "a_nevruz_khan"
+    ],
+    "person": [
+     "nevruz"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/nevruz-group-1904.jpg",
+    "assets/images/archive/A/web/nevruz-group-1904.webp",
+    "assets/images/archive/A/thumb/nevruz-group-1904.webp"
+   ]
+  },
+  {
+   "id": "shant-group-1902",
+   "pdf": "input_part004_p88-116.pdf",
+   "pdfPage": 8,
+   "globalPage": 95,
+   "printedPage": 94,
+   "section": "Գլուխ 4 · Ֆետայական շարժումը",
+   "cropFraction": [
+    0.0542,
+    0.2906,
+    0.6388,
+    0.5766
+   ],
+   "sourcePixels": [
+    1293,
+    916
+   ],
+   "kind": "military",
+   "title": "«Շանթ» խումբը, 20 Յունիս 1902",
+   "caption": "«Շանթ» խումբը, նկարուած 20 Յունիս 1902-ին։ Վերի շարքին գիրքը կը յիշէ Սեպուհը, Սեւ Աշոտը, Պապ Մանուկեանը, Մոկացի Գրիգորը եւ Մեշէտի Աւետիսը։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {},
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/shant-group-1902.jpg",
+    "assets/images/archive/A/web/shant-group-1902.webp",
+    "assets/images/archive/A/thumb/shant-group-1902.webp"
+   ]
+  },
+  {
+   "id": "vorsgan-group-01",
+   "pdf": "input_part004_p88-116.pdf",
+   "pdfPage": 10,
+   "globalPage": 97,
+   "printedPage": 96,
+   "section": "Գլուխ 4 · Ֆետայական շարժումը",
+   "cropFraction": [
+    0.0497,
+    0.2984,
+    0.6388,
+    0.5938
+   ],
+   "sourcePixels": [
+    1303,
+    946
+   ],
+   "kind": "military",
+   "title": "Թորգոմի «Որսկան» խումբէն",
+   "caption": "Թորգոմի «Որսկան» խումբէն մաս մը (1904)։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "event": [
+     "a_vorsgan"
+    ],
+    "person": [
+     "torgom"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/vorsgan-group-01.jpg",
+    "assets/images/archive/A/web/vorsgan-group-01.webp",
+    "assets/images/archive/A/thumb/vorsgan-group-01.webp"
+   ]
+  },
+  {
+   "id": "vorsgan-group-02",
+   "pdf": "input_part005_p117-145.pdf",
+   "pdfPage": 25,
+   "globalPage": 141,
+   "printedPage": 140,
+   "section": "Գլուխ 6 · Կազմակերպական կառոյցը (Կարս)",
+   "cropFraction": [
+    0.381,
+    0.3683,
+    0.9524,
+    0.5893
+   ],
+   "sourcePixels": [
+    1259,
+    705
+   ],
+   "kind": "military",
+   "title": "Թորգոմի «Որսկան» խումբէն",
+   "caption": "Թորգոմի «Որսկան» խումբէն մաս մը (1904)։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "event": [
+     "a_vorsgan"
+    ],
+    "person": [
+     "torgom"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/vorsgan-group-02.jpg",
+    "assets/images/archive/A/web/vorsgan-group-02.webp",
+    "assets/images/archive/A/thumb/vorsgan-group-02.webp"
+   ]
+  },
+  {
+   "id": "arabo-portrait-01",
+   "pdf": "input_part004_p88-116.pdf",
+   "pdfPage": 14,
+   "globalPage": 101,
+   "printedPage": 100,
+   "section": "Գլուխ 4 · Ֆետայական շարժումը",
+   "cropFraction": [
+    0.3228,
+    0.2859,
+    0.6388,
+    0.6
+   ],
+   "sourcePixels": [
+    699,
+    1006
+   ],
+   "kind": "person",
+   "title": "Արաբօ",
+   "caption": "Արաբօ (Առաքել), Տարօնի առաջին ֆետայական դէմքերէն. պատկերը կը գտնուի գիրքի Արաբոյին նուիրուած բաժնին մէջ։",
+   "identification": "placed on the subject's biography page in the source; no separate caption",
+   "identityVerified": false,
+   "destinations": {
+    "person": [
+     "arabo"
+    ],
+    "event": [
+     "a_arabo"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/arabo-portrait-01.jpg",
+    "assets/images/archive/A/web/arabo-portrait-01.webp",
+    "assets/images/archive/A/thumb/arabo-portrait-01.webp"
+   ]
+  },
+  {
+   "id": "aramian-painting",
+   "pdf": "input_part004_p88-116.pdf",
+   "pdfPage": 20,
+   "globalPage": 107,
+   "printedPage": 106,
+   "section": "Գլուխ 4 · Ֆետայական շարժումը",
+   "cropFraction": [
+    0.0451,
+    0.2828,
+    0.6388,
+    0.8062
+   ],
+   "sourcePixels": [
+    1313,
+    1675
+   ],
+   "kind": "person",
+   "title": "Արամ Արամեան",
+   "caption": "Արամ Արամեան (Աշոտ, Թաթուլ)՝ գունաւոր նկարուած դիմանկար, գիրքի իրեն նուիրուած բաժինէն։ Լուսանկար չէ։",
+   "identification": "placed on the subject's biography page in the source; no separate caption",
+   "identityVerified": false,
+   "destinations": {
+    "person": [
+     "aramian"
+    ]
+   },
+   "colorized_in_source": true,
+   "derivatives": [
+    "assets/images/archive/A/full/aramian-painting.jpg",
+    "assets/images/archive/A/web/aramian-painting.webp",
+    "assets/images/archive/A/thumb/aramian-painting.webp"
+   ]
+  },
+  {
+   "id": "sanasarian-karin",
+   "pdf": "input_part004_p88-116.pdf",
+   "pdfPage": 21,
+   "globalPage": 108,
+   "printedPage": 107,
+   "section": "Գլուխ 4 · Ֆետայական շարժումը",
+   "cropFraction": [
+    0.3583,
+    0.2884,
+    0.9478,
+    0.5486
+   ],
+   "sourcePixels": [
+    1299,
+    830
+   ],
+   "kind": "place",
+   "title": "Կարնոյ Սանասարեան վարժարանը",
+   "caption": "Կարնոյ Սանասարեան վարժարանը։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "place": [
+     "karin"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/sanasarian-karin.jpg",
+    "assets/images/archive/A/web/sanasarian-karin.webp",
+    "assets/images/archive/A/thumb/sanasarian-karin.webp"
+   ]
+  },
+  {
+   "id": "gougounian-expedition-members",
+   "pdf": "input_part005_p117-145.pdf",
+   "pdfPage": 1,
+   "globalPage": 117,
+   "printedPage": 116,
+   "section": "Գլուխ 5 · Կուկունեանի արշաւանքը",
+   "cropFraction": [
+    0.3589,
+    0.7031,
+    0.5192,
+    0.8125
+   ],
+   "sourcePixels": [
+    354,
+    351
+   ],
+   "kind": "group",
+   "title": "Կուկունեանի արշաւախումբը",
+   "caption": "Կուկունեանի արշաւախումբի անդամներու լուսանկարներու կազմ մը։ Անհատական անունները աղբիւրին մէջ ընթեռնելի չեն։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "event": [
+     "a_gougounian"
+    ],
+    "person": [
+     "gougounian"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/gougounian-expedition-members.jpg",
+    "assets/images/archive/A/web/gougounian-expedition-members.webp",
+    "assets/images/archive/A/thumb/gougounian-expedition-members.webp"
+   ]
+  },
+  {
+   "id": "keri-khecho",
+   "pdf": "input_part005_p117-145.pdf",
+   "pdfPage": 5,
+   "globalPage": 121,
+   "printedPage": 120,
+   "section": "Գլուխ 5 · Կուկունեանի արշաւանքը",
+   "cropFraction": [
+    0.316,
+    0.3375,
+    0.6366,
+    0.7219
+   ],
+   "sourcePixels": [
+    709,
+    1230
+   ],
+   "kind": "group",
+   "title": "Քեռի եւ Դաշնակցական Խեչօ",
+   "caption": "Քեռի (Արշակ Գաւաֆեան) եւ Դաշնակցական Խեչօ։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "keri"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/keri-khecho.jpg",
+    "assets/images/archive/A/web/keri-khecho.webp",
+    "assets/images/archive/A/thumb/keri-khecho.webp"
+   ]
+  },
+  {
+   "id": "yeprem-horse",
+   "pdf": "input_part005_p117-145.pdf",
+   "pdfPage": 9,
+   "globalPage": 125,
+   "printedPage": 124,
+   "section": "Գլուխ 5 · Կուկունեանի արշաւանքը",
+   "cropFraction": [
+    0.2664,
+    0.2875,
+    0.614,
+    0.6562
+   ],
+   "sourcePixels": [
+    768,
+    1180
+   ],
+   "kind": "person",
+   "title": "Եփրեմ Խան",
+   "caption": "Եփրեմ (Դաւթեան) Խան՝ ձիու վրայ. պատկերը կը գտնուի գիրքի Եփրեմին նուիրուած բաժնին մէջ։",
+   "identification": "placed on the subject's biography page in the source; no separate caption",
+   "identityVerified": false,
+   "destinations": {
+    "person": [
+     "yeprem"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/yeprem-horse.jpg",
+    "assets/images/archive/A/web/yeprem-horse.webp",
+    "assets/images/archive/A/thumb/yeprem-horse.webp"
+   ]
+  },
+  {
+   "id": "yeprem-cavalry-1908",
+   "pdf": "input_part005_p117-145.pdf",
+   "pdfPage": 10,
+   "globalPage": 126,
+   "printedPage": 125,
+   "section": "Գլուխ 5 · Կուկունեանի արշաւանքը",
+   "cropFraction": [
+    0.356,
+    0.3025,
+    0.9478,
+    0.5564
+   ],
+   "sourcePixels": [
+    1304,
+    810
+   ],
+   "kind": "military",
+   "title": "Եփրեմի ձիաւոր խումբէն, 1908",
+   "caption": "1908. Եփրեմի ձիաւոր խումբէն ջոկատ մը։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "yeprem"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/yeprem-cavalry-1908.jpg",
+    "assets/images/archive/A/web/yeprem-cavalry-1908.webp",
+    "assets/images/archive/A/thumb/yeprem-cavalry-1908.webp"
+   ]
+  },
+  {
+   "id": "yeprem-commanders",
+   "pdf": "input_part005_p117-145.pdf",
+   "pdfPage": 10,
+   "globalPage": 126,
+   "printedPage": 125,
+   "section": "Գլուխ 5 · Կուկունեանի արշաւանքը",
+   "cropFraction": [
+    0.3651,
+    0.6411,
+    0.6871,
+    0.9342
+   ],
+   "sourcePixels": [
+    709,
+    935
+   ],
+   "kind": "military",
+   "title": "Եփրեմի խմբապետներէն",
+   "caption": "Եփրեմի խմբապետներէն։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "yeprem"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/yeprem-commanders.jpg",
+    "assets/images/archive/A/web/yeprem-commanders.webp",
+    "assets/images/archive/A/thumb/yeprem-commanders.webp"
+   ]
+  },
+  {
+   "id": "torgom-portrait-01",
+   "pdf": "input_part005_p117-145.pdf",
+   "pdfPage": 24,
+   "globalPage": 140,
+   "printedPage": 139,
+   "section": "Գլուխ 6 · Կազմակերպական կառոյցը (Կարս)",
+   "cropFraction": [
+    0.3499,
+    0.2922,
+    0.623,
+    0.5172
+   ],
+   "sourcePixels": [
+    604,
+    720
+   ],
+   "kind": "person",
+   "title": "Թորգոմ (Թուման Թումեանց)",
+   "caption": "Թորգոմ՝ Թուման Թումեանց (ծն. 11 Մայիս 1879, Շուշի)։",
+   "identification": "placed on the subject's biography page in the source; no separate caption",
+   "identityVerified": false,
+   "destinations": {
+    "person": [
+     "torgom"
+    ],
+    "event": [
+     "a_vorsgan"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/torgom-portrait-01.jpg",
+    "assets/images/archive/A/web/torgom-portrait-01.webp",
+    "assets/images/archive/A/thumb/torgom-portrait-01.webp"
+   ]
+  },
+  {
+   "id": "tourpakh-portrait-01",
+   "pdf": "input_part005_p117-145.pdf",
+   "pdfPage": 28,
+   "globalPage": 144,
+   "printedPage": 143,
+   "section": "Գլուխ 6 · Կազմակերպական կառոյցը (Կարս)",
+   "cropFraction": [
+    0.3837,
+    0.2984,
+    0.6388,
+    0.5203
+   ],
+   "sourcePixels": [
+    564,
+    710
+   ],
+   "kind": "person",
+   "title": "Տուրպախ (Յարութիւն Կիրակոսեան)",
+   "caption": "Տուրպախ՝ Յարութիւն Կիրակոսեան (1866, Կարս — 6 Մայիս 1913)։",
+   "identification": "placed on the subject's biography page in the source; no separate caption",
+   "identityVerified": false,
+   "destinations": {
+    "person": [
+     "tourpakh"
+    ],
+    "event": [
+     "a_kars"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/tourpakh-portrait-01.jpg",
+    "assets/images/archive/A/web/tourpakh-portrait-01.webp",
+    "assets/images/archive/A/thumb/tourpakh-portrait-01.webp"
+   ]
+  },
+  {
+   "id": "bank-ottoman-marseille",
+   "pdf": "input_part006_p146-174.pdf",
+   "pdfPage": 7,
+   "globalPage": 152,
+   "printedPage": 151,
+   "section": "Գլուխ 7 · Պանք Օթոմանի գրաւումը",
+   "cropFraction": [
+    0.0519,
+    0.2891,
+    0.6411,
+    0.5719
+   ],
+   "sourcePixels": [
+    1303,
+    905
+   ],
+   "kind": "group",
+   "title": "Պանք Օթոմանի մասնակիցները Մարսէյլի մէջ",
+   "caption": "Պանք Օթոմանի գրաւման մասնակցած ֆետայիներ Մարսէյլի մէջ (1896)։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "event": [
+     "e1_7"
+    ],
+    "place": [
+     "marseille"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/bank-ottoman-marseille.jpg",
+    "assets/images/archive/A/web/bank-ottoman-marseille.webp",
+    "assets/images/archive/A/thumb/bank-ottoman-marseille.webp"
+   ]
+  },
+  {
+   "id": "vardan-shahbaz",
+   "pdf": "input_part006_p146-174.pdf",
+   "pdfPage": 9,
+   "globalPage": 154,
+   "printedPage": 153,
+   "section": "Գլուխ 7 · Պանք Օթոմանի գրաւումը",
+   "cropFraction": [
+    0.0406,
+    0.3062,
+    0.316,
+    0.5188
+   ],
+   "sourcePixels": [
+    609,
+    681
+   ],
+   "kind": "person",
+   "title": "Վարդան Շահպազ",
+   "caption": "Վարդան Շահպազ՝ Պանք Օթոմանի գրաւման մասնակիցներէն։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "event": [
+     "e1_7"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/vardan-shahbaz.jpg",
+    "assets/images/archive/A/web/vardan-shahbaz.webp",
+    "assets/images/archive/A/thumb/vardan-shahbaz.webp"
+   ]
+  },
+  {
+   "id": "khanasor-command",
+   "pdf": "input_part007_p175-203.pdf",
+   "pdfPage": 4,
+   "globalPage": 178,
+   "printedPage": 177,
+   "section": "Գլուխ 8 · Խանասորի արշաւանքը",
+   "cropFraction": [
+    0.0542,
+    0.2891,
+    0.6433,
+    0.5766
+   ],
+   "sourcePixels": [
+    1303,
+    920
+   ],
+   "kind": "military",
+   "title": "Խանասորի արշաւանքի հրամանատարական կազմը",
+   "caption": "Խանասորի արշաւանքին հրամանատարական կազմը (1897)։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "event": [
+     "e1_8"
+    ],
+    "person": [
+     "vardan",
+     "ishkhan"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/khanasor-command.jpg",
+    "assets/images/archive/A/web/khanasor-command.webp",
+    "assets/images/archive/A/thumb/khanasor-command.webp"
+   ]
+  },
+  {
+   "id": "khanasor-plain",
+   "pdf": "input_part007_p175-203.pdf",
+   "pdfPage": 6,
+   "globalPage": 180,
+   "printedPage": 179,
+   "section": "Գլուխ 8 · Խանասորի արշաւանքը",
+   "cropFraction": [
+    0.0564,
+    0.3203,
+    0.6456,
+    0.5391
+   ],
+   "sourcePixels": [
+    1303,
+    701
+   ],
+   "kind": "place",
+   "title": "Խանասորի դաշտը",
+   "caption": "Խանասորի դաշտը. թուանշանները կը ցուցնեն Շարաֆ բէկի վրանին տեղը, Խանասոր գիւղը եւ այլ կէտեր (ըստ գիրքի բացատրութեան)։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "event": [
+     "e1_8"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/khanasor-plain.jpg",
+    "assets/images/archive/A/web/khanasor-plain.webp",
+    "assets/images/archive/A/thumb/khanasor-plain.webp"
+   ]
+  },
+  {
+   "id": "khanasor-detachment",
+   "pdf": "input_part007_p175-203.pdf",
+   "pdfPage": 8,
+   "globalPage": 182,
+   "printedPage": 181,
+   "section": "Գլուխ 8 · Խանասորի արշաւանքը",
+   "cropFraction": [
+    0.0497,
+    0.3141,
+    0.6366,
+    0.5406
+   ],
+   "sourcePixels": [
+    1298,
+    724
+   ],
+   "kind": "military",
+   "title": "Խանասորի արշաւախումբէն",
+   "caption": "Արշաւախումբէն մաս մը (Խանասոր, 1897)։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "event": [
+     "e1_8"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/khanasor-detachment.jpg",
+    "assets/images/archive/A/web/khanasor-detachment.webp",
+    "assets/images/archive/A/thumb/khanasor-detachment.webp"
+   ]
+  },
+  {
+   "id": "vardan-portrait-01",
+   "pdf": "input_part007_p175-203.pdf",
+   "pdfPage": 14,
+   "globalPage": 188,
+   "printedPage": 187,
+   "section": "Գլուխ 8 · Խանասորի արշաւանքը",
+   "cropFraction": [
+    0.4063,
+    0.2859,
+    0.6208,
+    0.5141
+   ],
+   "sourcePixels": [
+    474,
+    731
+   ],
+   "kind": "person",
+   "title": "Խանասորայ Վարդան (Սարգիս Մեհրաբեան)",
+   "caption": "Խանասորայ Վարդան՝ Սարգիս Մեհրաբեան (ծն. 1870, Ղարաբաղ)։",
+   "identification": "placed on the subject's biography page in the source; no separate caption",
+   "identityVerified": false,
+   "destinations": {
+    "person": [
+     "vardan"
+    ],
+    "event": [
+     "e1_8"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/vardan-portrait-01.jpg",
+    "assets/images/archive/A/web/vardan-portrait-01.webp",
+    "assets/images/archive/A/thumb/vardan-portrait-01.webp"
+   ]
+  },
+  {
+   "id": "maro-portrait",
+   "pdf": "input_part007_p175-203.pdf",
+   "pdfPage": 18,
+   "globalPage": 192,
+   "printedPage": 191,
+   "section": "Գլուխ 8 · Խանասորի արշաւանքը",
+   "cropFraction": [
+    0.3544,
+    0.2969,
+    0.6298,
+    0.5203
+   ],
+   "sourcePixels": [
+    609,
+    714
+   ],
+   "kind": "person",
+   "title": "Մարօ",
+   "caption": "Մարօ՝ Կարոյին ընկերակից յեղափոխական կինը (Գլուխ 8, «Կարօ-Մարօ»)։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "maro"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/maro-portrait.jpg",
+    "assets/images/archive/A/web/maro-portrait.webp",
+    "assets/images/archive/A/thumb/maro-portrait.webp"
+   ]
+  },
+  {
+   "id": "karo-portrait",
+   "pdf": "input_part007_p175-203.pdf",
+   "pdfPage": 18,
+   "globalPage": 192,
+   "printedPage": 191,
+   "section": "Գլուխ 8 · Խանասորի արշաւանքը",
+   "cropFraction": [
+    0.0497,
+    0.3047,
+    0.2641,
+    0.5141
+   ],
+   "sourcePixels": [
+    474,
+    670
+   ],
+   "kind": "person",
+   "title": "Կարօ",
+   "caption": "Կարօ (Գլուխ 8, «Կարօ-Մարօ»)։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "karo"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/karo-portrait.jpg",
+    "assets/images/archive/A/web/karo-portrait.webp",
+    "assets/images/archive/A/thumb/karo-portrait.webp"
+   ]
+  },
+  {
+   "id": "banner-1890-1896",
+   "pdf": "input_part007_p175-203.pdf",
+   "pdfPage": 20,
+   "globalPage": 194,
+   "printedPage": 193,
+   "section": "Գլուխ 8 · Խանասորի արշաւանքը",
+   "cropFraction": [
+    0.0587,
+    0.7406,
+    0.4176,
+    0.8859
+   ],
+   "sourcePixels": [
+    794,
+    465
+   ],
+   "kind": "symbol",
+   "title": "Հ.Յ.Դ. դրօշ՝ «1890 – 1896»",
+   "caption": "Դաշնակցական դրօշ՝ «1890» եւ «1896» թուականներով եւ «Հ.Յ.Դ.» տառերով, զետեղուած Խանասորի գլուխին մէջ։ Դրօշին ճշգրիտ պատմութիւնը աղբիւրին մէջ չէ բացատրուած։",
+   "identification": "context of the source section",
+   "identityVerified": false,
+   "destinations": {
+    "about": [
+     "flag"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/banner-1890-1896.jpg",
+    "assets/images/archive/A/web/banner-1890-1896.webp",
+    "assets/images/archive/A/thumb/banner-1890-1896.webp"
+   ]
+  },
+  {
+   "id": "mushegh-portrait",
+   "pdf": "input_part008_p204-232.pdf",
+   "pdfPage": 3,
+   "globalPage": 206,
+   "printedPage": 205,
+   "section": "Գլուխ 9 · Խաթաւինի եւ Ջաղացքի կռիւները",
+   "cropFraction": [
+    0.0542,
+    0.2938,
+    0.3138,
+    0.5203
+   ],
+   "sourcePixels": [
+    574,
+    724
+   ],
+   "kind": "person",
+   "title": "Պիթլիսցի Մուշեղ",
+   "caption": "Պիթլիսցի Մուշեղ, Խաթաւինի կռիւներուն մասնակից։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "mushegh"
+    ],
+    "event": [
+     "a_khatavin"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/mushegh-portrait.jpg",
+    "assets/images/archive/A/web/mushegh-portrait.webp",
+    "assets/images/archive/A/thumb/mushegh-portrait.webp"
+   ]
+  },
+  {
+   "id": "khatavin-fighters",
+   "pdf": "input_part008_p204-232.pdf",
+   "pdfPage": 5,
+   "globalPage": 208,
+   "printedPage": 207,
+   "section": "Գլուխ 9 · Խաթաւինի եւ Ջաղացքի կռիւները",
+   "cropFraction": [
+    0.0542,
+    0.2859,
+    0.6388,
+    0.5703
+   ],
+   "sourcePixels": [
+    1293,
+    910
+   ],
+   "kind": "military",
+   "title": "Դաւիթ Աւետիսեան, Սարգիս Ղազարեան, Բալաբեխ Կարապետ",
+   "caption": "Դաւիթ Աւետիսեան, Սարգիս Ղազարեան եւ Բալաբեխ Կարապետ։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "balabekh"
+    ],
+    "event": [
+     "a_khatavin"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/khatavin-fighters.jpg",
+    "assets/images/archive/A/web/khatavin-fighters.webp",
+    "assets/images/archive/A/thumb/khatavin-fighters.webp"
+   ]
+  },
+  {
+   "id": "andranik-comrades",
+   "pdf": "input_part009_p233-261.pdf",
+   "pdfPage": 3,
+   "globalPage": 235,
+   "printedPage": 234,
+   "section": "Գլուխ 10 · Պշարէ Խալիլի ահաբեկումը",
+   "cropFraction": [
+    0.0429,
+    0.3281,
+    0.6298,
+    0.5891
+   ],
+   "sourcePixels": [
+    1298,
+    836
+   ],
+   "kind": "group",
+   "title": "Անդրանիկ իր ընկերներով",
+   "caption": "Անդրանիկ իր ընկերներով. ոտքի՝ Սէյտօ Պօղոս, Սմբատ, Գրիգոր, Յովհաննէս, Սարգիս, Տիգրան եւ այլք։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "andranik",
+     "seyto"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/andranik-comrades.jpg",
+    "assets/images/archive/A/web/andranik-comrades.webp",
+    "assets/images/archive/A/thumb/andranik-comrades.webp"
+   ]
+  },
+  {
+   "id": "andranik-portrait-01",
+   "pdf": "input_part009_p233-261.pdf",
+   "pdfPage": 15,
+   "globalPage": 247,
+   "printedPage": 246,
+   "section": "Գլուխ 11 · Առաքելոց վանքի կռիւը",
+   "cropFraction": [
+    0.3498,
+    0.3433,
+    0.63,
+    0.5172
+   ],
+   "sourcePixels": [
+    624,
+    555
+   ],
+   "kind": "person",
+   "title": "Անդրանիկ",
+   "caption": "Անդրանիկ Օզանեան (Առաքելոց վանքի գլուխէն)։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "andranik"
+    ],
+    "event": [
+     "e2_1"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/andranik-portrait-01.jpg",
+    "assets/images/archive/A/web/andranik-portrait-01.webp",
+    "assets/images/archive/A/thumb/andranik-portrait-01.webp"
+   ]
+  },
+  {
+   "id": "arakelots-abbot",
+   "pdf": "input_part009_p233-261.pdf",
+   "pdfPage": 12,
+   "globalPage": 244,
+   "printedPage": 243,
+   "section": "Գլուխ 10 · Պշարէ Խալիլի ահաբեկումը",
+   "cropFraction": [
+    0.3469,
+    0.7194,
+    0.6599,
+    0.9545
+   ],
+   "sourcePixels": [
+    690,
+    749
+   ],
+   "kind": "person",
+   "title": "Առաքելոց վանքի վանահայրը",
+   "caption": "Առաքելոց վանքի վանահայրը (ըստ գիրքի մակագրութեան. անունը աղբիւրին մէջ լիովին ընթեռնելի չէ)։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "event": [
+     "e2_1"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/arakelots-abbot.jpg",
+    "assets/images/archive/A/web/arakelots-abbot.webp",
+    "assets/images/archive/A/thumb/arakelots-abbot.webp"
+   ]
+  },
+  {
+   "id": "koriun-portrait",
+   "pdf": "input_part009_p233-261.pdf",
+   "pdfPage": 17,
+   "globalPage": 249,
+   "printedPage": 248,
+   "section": "Գլուխ 11 · Առաքելոց վանքի կռիւը",
+   "cropFraction": [
+    0.3475,
+    0.2837,
+    0.6278,
+    0.5172
+   ],
+   "sourcePixels": [
+    624,
+    745
+   ],
+   "kind": "person",
+   "title": "Կորիւն",
+   "caption": "Կորիւն՝ Առաքելոց վանքի կռիւին մասնակից ֆետայի։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "event": [
+     "e2_1"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/koriun-portrait.jpg",
+    "assets/images/archive/A/web/koriun-portrait.webp",
+    "assets/images/archive/A/thumb/koriun-portrait.webp"
+   ]
+  },
+  {
+   "id": "seyto-boghos-portrait",
+   "pdf": "input_part009_p233-261.pdf",
+   "pdfPage": 23,
+   "globalPage": 255,
+   "printedPage": 254,
+   "section": "Գլուխ 11 · Առաքելոց վանքի կռիւը",
+   "cropFraction": [
+    0.3632,
+    0.29,
+    0.63,
+    0.5172
+   ],
+   "sourcePixels": [
+    594,
+    725
+   ],
+   "kind": "person",
+   "title": "Սէյտօ Պօղոս",
+   "caption": "Սէյտօ Պօղոս (Գլուխ 11)։",
+   "identification": "placed on the subject's biography page in the source; no separate caption",
+   "identityVerified": false,
+   "destinations": {
+    "person": [
+     "seyto"
+    ],
+    "event": [
+     "e2_1"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/seyto-boghos-portrait.jpg",
+    "assets/images/archive/A/web/seyto-boghos-portrait.webp",
+    "assets/images/archive/A/thumb/seyto-boghos-portrait.webp"
+   ]
+  },
+  {
+   "id": "nevruz-group-02",
+   "pdf": "input_part010_p262-285.pdf",
+   "pdfPage": 4,
+   "globalPage": 265,
+   "printedPage": 264,
+   "section": "Գլուխ 12 · Նեւրուզի եւ Խանի խումբերը",
+   "cropFraction": [
+    0.0404,
+    0.3793,
+    0.6233,
+    0.5784
+   ],
+   "sourcePixels": [
+    1298,
+    635
+   ],
+   "kind": "military",
+   "title": "Նեւրուզի խումբէն",
+   "caption": "Նեւրուզի խումբէն մաս մը։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "event": [
+     "a_nevruz_khan"
+    ],
+    "person": [
+     "nevruz"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/nevruz-group-02.jpg",
+    "assets/images/archive/A/web/nevruz-group-02.webp",
+    "assets/images/archive/A/thumb/nevruz-group-02.webp"
+   ]
+  },
+  {
+   "id": "armourers-1890-1914",
+   "pdf": "input_part010_p262-285.pdf",
+   "pdfPage": 14,
+   "globalPage": 275,
+   "printedPage": 274,
+   "section": "Գլուխ 12 · Նեւրուզի եւ Խանի խումբերը",
+   "cropFraction": [
+    0.0673,
+    0.3056,
+    0.648,
+    0.5831
+   ],
+   "sourcePixels": [
+    1293,
+    885
+   ],
+   "kind": "group",
+   "title": "Զինագործներ, 1890–1914",
+   "caption": "Զինագործներ 1890–1914. գիրքը կը յիշէ զինագործ Պետրոսը, Բալաջանը եւ Կարապետը։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "event": [
+     "a_arms"
+    ]
+   },
+   "colorized_in_source": false,
+   "derivatives": [
+    "assets/images/archive/A/full/armourers-1890-1914.jpg",
+    "assets/images/archive/A/web/armourers-1890-1914.webp",
+    "assets/images/archive/A/thumb/armourers-1890-1914.webp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,558 @@
+{
+ "folder": "B",
+ "generated": "2026-12-13",
+ "method": "Page scans rasterised at 300 dpi; photo regions detected automatically and curated by hand; identities taken only from printed captions or the biography page the image illustrates. Unidentifiable images (no legible caption, not on a biography page) were not used.",
+ "images": [
+  {
+   "id": "sepuh-portrait-01",
+   "pdf": "input1_part002_p16-30.pdf",
+   "pdfPage": 14,
+   "globalPage": 29,
+   "section": "Սասունի երկրորդ ապստամբութիւնը (1904)",
+   "cropFraction": [
+    0.2706,
+    0.323,
+    0.6667,
+    0.6182
+   ],
+   "extraCrop": null,
+   "kind": "person",
+   "title": "Սեպուհ (Արշակ Ներսէսեան)",
+   "caption": "Սեպուհ՝ փամփշտակալներով, գիրքի իրեն նուիրուած կենսագրական էջէն։",
+   "identification": "placed on the subject's biography page in the source; no separate legible caption",
+   "identityVerified": false,
+   "destinations": {
+    "person": [
+     "sepuh"
+    ]
+   },
+   "derivatives": [
+    "assets/images/archive/B/full/sepuh-portrait-01.jpg",
+    "assets/images/archive/B/web/sepuh-portrait-01.webp",
+    "assets/images/archive/B/thumb/sepuh-portrait-01.webp"
+   ]
+  },
+  {
+   "id": "khrimian-hayrik",
+   "pdf": "input1_part005_p61-75.pdf",
+   "pdfPage": 8,
+   "globalPage": 68,
+   "section": "Եկեղեցական կալուածներու պաշտպանութիւնը (1903)",
+   "cropFraction": [
+    0.3621,
+    0.2925,
+    0.694,
+    0.5727
+   ],
+   "extraCrop": null,
+   "kind": "person",
+   "title": "Խրիմեան Հայրիկ",
+   "caption": "Մկրտիչ Ա. Խրիմեան՝ Հայրիկ, որ 1903-ին մերժեց եկեղեցական կալուածներու բռնագրաւումը։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "event": [
+     "e2_2"
+    ]
+   },
+   "derivatives": [
+    "assets/images/archive/B/full/khrimian-hayrik.jpg",
+    "assets/images/archive/B/web/khrimian-hayrik.webp",
+    "assets/images/archive/B/thumb/khrimian-hayrik.webp"
+   ]
+  },
+  {
+   "id": "khecho-portrait-01",
+   "pdf": "input1_part005_p61-75.pdf",
+   "pdfPage": 11,
+   "globalPage": 71,
+   "section": "Եկեղեցական կալուածներու պաշտպանութիւնը (1903)",
+   "cropFraction": [
+    0.3642,
+    0.2833,
+    0.6358,
+    0.513
+   ],
+   "extraCrop": null,
+   "kind": "person",
+   "title": "Դաշնակցական Խեչօ",
+   "caption": "Դաշնակցական Խեչօ (Խաչատուր Ամիրեան)։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "khecho"
+    ],
+    "event": [
+     "e2_5"
+    ]
+   },
+   "derivatives": [
+    "assets/images/archive/B/full/khecho-portrait-01.jpg",
+    "assets/images/archive/B/web/khecho-portrait-01.webp",
+    "assets/images/archive/B/thumb/khecho-portrait-01.webp"
+   ]
+  },
+  {
+   "id": "keri-khecho-group-b",
+   "pdf": "input1_part005_p61-75.pdf",
+   "pdfPage": 10,
+   "globalPage": 70,
+   "section": "Եկեղեցական կալուածներու պաշտպանութիւնը (1903)",
+   "cropFraction": [
+    0.3599,
+    0.6417,
+    0.7026,
+    0.9342
+   ],
+   "extraCrop": null,
+   "kind": "military",
+   "title": "Քեռի, Դաշնակցական Խեչօ եւ զինակից մը",
+   "caption": "Զինեալ խմբապետներ. մակագրութիւնը կը յիշէ Քեռին եւ Դաշնակցական Խեչոն. դիրքերը աղբիւրին մէջ ընթեռնելի չեն։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "khecho",
+     "keri"
+    ],
+    "event": [
+     "b_persia"
+    ]
+   },
+   "derivatives": [
+    "assets/images/archive/B/full/keri-khecho-group-b.jpg",
+    "assets/images/archive/B/web/keri-khecho-group-b.webp",
+    "assets/images/archive/B/thumb/keri-khecho-group-b.webp"
+   ]
+  },
+  {
+   "id": "koms-ishkhan",
+   "pdf": "input1_part008_p106-120.pdf",
+   "pdfPage": 10,
+   "globalPage": 115,
+   "section": "Ազատագրական շարժումներու հետ գործակցութիւն",
+   "cropFraction": [
+    0.3685,
+    0.3078,
+    0.6401,
+    0.5253
+   ],
+   "extraCrop": null,
+   "kind": "group",
+   "title": "Կոմս եւ Իշխան",
+   "caption": "Կոմս (Վահան Փափազեան) եւ Իշխան՝ Վասպուրականի մէջ քիւրտերու հետ համերաշխութեան աշխատանք տանող գործիչներ։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "papazian",
+     "ishkhan"
+    ]
+   },
+   "derivatives": [
+    "assets/images/archive/B/full/koms-ishkhan.jpg",
+    "assets/images/archive/B/web/koms-ishkhan.webp",
+    "assets/images/archive/B/thumb/koms-ishkhan.webp"
+   ]
+  },
+  {
+   "id": "areshian-group",
+   "pdf": "input1_part004_p46-60.pdf",
+   "pdfPage": 2,
+   "globalPage": 47,
+   "section": "Սուլթան Համիտի մահափորձը (1905)",
+   "cropFraction": [
+    0.0797,
+    0.2894,
+    0.6358,
+    0.6462
+   ],
+   "extraCrop": null,
+   "kind": "group",
+   "title": "Ռուբինա Արէշեանի կենսագրութեան լուսանկարը",
+   "caption": "Լուսանկար Ռուբինա Արէշեան-Օհանջանեանի կենսագրական էջէն. անուանումները աղբիւրին մէջ ընթեռնելի չեն։",
+   "identification": "placed on the subject's biography page in the source; no separate legible caption",
+   "identityVerified": false,
+   "destinations": {
+    "person": [
+     "areshian"
+    ]
+   },
+   "derivatives": [
+    "assets/images/archive/B/full/areshian-group.jpg",
+    "assets/images/archive/B/web/areshian-group.webp",
+    "assets/images/archive/B/thumb/areshian-group.webp"
+   ]
+  },
+  {
+   "id": "ruben-portrait-01",
+   "pdf": "input1_part011_p151-165.pdf",
+   "pdfPage": 11,
+   "globalPage": 161,
+   "section": "Սուլուխի կռիւը (1907)",
+   "cropFraction": [
+    0.3642,
+    0.2864,
+    0.6681,
+    0.7029
+   ],
+   "extraCrop": [
+    0,
+    0.6
+   ],
+   "kind": "person",
+   "title": "Ռուբէն Տէր Մինասեան",
+   "caption": "Ռուբէն Տէր Մինասեան՝ իր կենսագրական էջին պատկերը։",
+   "identification": "placed on the subject's biography page in the source; no separate legible caption",
+   "identityVerified": false,
+   "destinations": {
+    "person": [
+     "ruben"
+    ],
+    "event": [
+     "e2_6"
+    ]
+   },
+   "derivatives": [
+    "assets/images/archive/B/full/ruben-portrait-01.jpg",
+    "assets/images/archive/B/web/ruben-portrait-01.webp",
+    "assets/images/archive/B/thumb/ruben-portrait-01.webp"
+   ]
+  },
+  {
+   "id": "kajaznuni-portrait-b",
+   "pdf": "input1_part015_p211-225.pdf",
+   "pdfPage": 14,
+   "globalPage": 224,
+   "section": "Հայաստանի Հանրապետութիւնը",
+   "cropFraction": [
+    0.3384,
+    0.4594,
+    0.6401,
+    0.7228
+   ],
+   "extraCrop": [
+    0.13,
+    1
+   ],
+   "kind": "person",
+   "title": "Յովհաննէս Քաջազնունի",
+   "caption": "Յովհաննէս Քաջազնունի, Հայաստանի Հանրապետութեան առաջին վարչապետը։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "person": [
+     "kajaznuni"
+    ]
+   },
+   "derivatives": [
+    "assets/images/archive/B/full/kajaznuni-portrait-b.jpg",
+    "assets/images/archive/B/web/kajaznuni-portrait-b.webp",
+    "assets/images/archive/B/thumb/kajaznuni-portrait-b.webp"
+   ]
+  },
+  {
+   "id": "ohanjanian-portrait-01",
+   "pdf": "input1_part016_p226-240.pdf",
+   "pdfPage": 1,
+   "globalPage": 226,
+   "section": "Հայաստանի Հանրապետութիւնը",
+   "cropFraction": [
+    0.3707,
+    0.5314,
+    0.6422,
+    0.7611
+   ],
+   "extraCrop": null,
+   "kind": "person",
+   "title": "Համօ Օհանջանեան",
+   "caption": "Համօ Օհանջանեան, Հանրապետութեան երրորդ վարչապետը՝ իր կենսագրական էջին պատկերը։",
+   "identification": "placed on the subject's biography page in the source; no separate legible caption",
+   "identityVerified": false,
+   "destinations": {
+    "person": [
+     "ohanj"
+    ]
+   },
+   "derivatives": [
+    "assets/images/archive/B/full/ohanjanian-portrait-01.jpg",
+    "assets/images/archive/B/web/ohanjanian-portrait-01.webp",
+    "assets/images/archive/B/thumb/ohanjanian-portrait-01.webp"
+   ]
+  },
+  {
+   "id": "vratsian-portrait-01",
+   "pdf": "input1_part016_p226-240.pdf",
+   "pdfPage": 3,
+   "globalPage": 228,
+   "section": "Հայաստանի Հանրապետութիւնը",
+   "cropFraction": [
+    0.3858,
+    0.2925,
+    0.5948,
+    0.5191
+   ],
+   "extraCrop": null,
+   "kind": "person",
+   "title": "Սիմոն Վրացեան",
+   "caption": "Սիմոն Վրացեան, Հանրապետութեան վերջին վարչապետը՝ իր կենսագրական էջին պատկերը։",
+   "identification": "placed on the subject's biography page in the source; no separate legible caption",
+   "identityVerified": false,
+   "destinations": {
+    "person": [
+     "vratsian"
+    ],
+    "event": [
+     "e4_12"
+    ]
+   },
+   "derivatives": [
+    "assets/images/archive/B/full/vratsian-portrait-01.jpg",
+    "assets/images/archive/B/web/vratsian-portrait-01.webp",
+    "assets/images/archive/B/thumb/vratsian-portrait-01.webp"
+   ]
+  },
+  {
+   "id": "nzhdeh-portrait-b",
+   "pdf": "input1_part017_p241-255.pdf",
+   "pdfPage": 5,
+   "globalPage": 245,
+   "section": "Սփիւռքը",
+   "cropFraction": [
+    0.3599,
+    0.2833,
+    0.6315,
+    0.513
+   ],
+   "extraCrop": null,
+   "kind": "person",
+   "title": "Գարեգին Նժդեհ",
+   "caption": "Գարեգին Նժդեհ՝ զինուորական համազգեստով, գիրքի իրեն նուիրուած բաժնէն։",
+   "identification": "placed on the subject's biography page in the source; no separate legible caption",
+   "identityVerified": false,
+   "destinations": {
+    "person": [
+     "nzhdeh"
+    ]
+   },
+   "derivatives": [
+    "assets/images/archive/B/full/nzhdeh-portrait-b.jpg",
+    "assets/images/archive/B/web/nzhdeh-portrait-b.webp",
+    "assets/images/archive/B/thumb/nzhdeh-portrait-b.webp"
+   ]
+  },
+  {
+   "id": "hambik-sassounian",
+   "pdf": "input1_part017_p241-255.pdf",
+   "pdfPage": 1,
+   "globalPage": 241,
+   "section": "Սփիւռքը",
+   "cropFraction": [
+    0.6918,
+    0.2894,
+    0.9224,
+    0.5605
+   ],
+   "extraCrop": null,
+   "kind": "person",
+   "title": "Համբիկ Սասունեան",
+   "caption": "Համբիկ Սասունեան, որ 1975–1985 շրջանի զինեալ պայքարի դէմքերէն կը յիշուի։",
+   "identification": "printed caption in the source",
+   "identityVerified": true,
+   "destinations": {
+    "event": [
+     "e6_12"
+    ]
+   },
+   "derivatives": [
+    "assets/images/archive/B/full/hambik-sassounian.jpg",
+    "assets/images/archive/B/web/hambik-sassounian.webp",
+    "assets/images/archive/B/thumb/hambik-sassounian.webp"
+   ]
+  },
+  {
+   "id": "krpeyan-portrait-b",
+   "pdf": "input1_part019_p271-285.pdf",
+   "pdfPage": 2,
+   "globalPage": 272,
+   "section": "Արցախ",
+   "cropFraction": [
+    0.375,
+    0.4916,
+    0.6379,
+    0.7213
+   ],
+   "extraCrop": null,
+   "kind": "person",
+   "title": "Թաթուլ Կրպէեան",
+   "caption": "Թաթուլ Կրպէեան՝ իր կենսագրական էջին պատկերը։",
+   "identification": "placed on the subject's biography page in the source; no separate legible caption",
+   "identityVerified": false,
+   "destinations": {
+    "person": [
+     "krpeyan"
+    ],
+    "event": [
+     "e7_2"
+    ]
+   },
+   "derivatives": [
+    "assets/images/archive/B/full/krpeyan-portrait-b.jpg",
+    "assets/images/archive/B/web/krpeyan-portrait-b.webp",
+    "assets/images/archive/B/thumb/krpeyan-portrait-b.webp"
+   ]
+  },
+  {
+   "id": "bakhshian-portrait-01",
+   "pdf": "input1_part019_p271-285.pdf",
+   "pdfPage": 3,
+   "globalPage": 273,
+   "section": "Արցախ",
+   "cropFraction": [
+    0.3685,
+    0.5758,
+    0.6379,
+    0.804
+   ],
+   "extraCrop": null,
+   "kind": "person",
+   "title": "Վարդան Բախշեան",
+   "caption": "Վարդան Բախշեան՝ իր կենսագրական էջին պատկերը։",
+   "identification": "placed on the subject's biography page in the source; no separate legible caption",
+   "identityVerified": false,
+   "destinations": {
+    "person": [
+     "bakhshian"
+    ]
+   },
+   "derivatives": [
+    "assets/images/archive/B/full/bakhshian-portrait-01.jpg",
+    "assets/images/archive/B/web/bakhshian-portrait-01.webp",
+    "assets/images/archive/B/thumb/bakhshian-portrait-01.webp"
+   ]
+  },
+  {
+   "id": "mosiyan-portrait-01",
+   "pdf": "input1_part019_p271-285.pdf",
+   "pdfPage": 5,
+   "globalPage": 275,
+   "section": "Արցախ",
+   "cropFraction": [
+    0.3728,
+    0.5023,
+    0.6444,
+    0.732
+   ],
+   "extraCrop": null,
+   "kind": "person",
+   "title": "Մերուժան Մոսիյեան",
+   "caption": "Մերուժան Մոսիյեան՝ իր կենսագրական էջին պատկերը։",
+   "identification": "placed on the subject's biography page in the source; no separate legible caption",
+   "identityVerified": false,
+   "destinations": {
+    "person": [
+     "mosiyan"
+    ]
+   },
+   "derivatives": [
+    "assets/images/archive/B/full/mosiyan-portrait-01.jpg",
+    "assets/images/archive/B/web/mosiyan-portrait-01.webp",
+    "assets/images/archive/B/thumb/mosiyan-portrait-01.webp"
+   ]
+  },
+  {
+   "id": "ghoulyan-portrait-b",
+   "pdf": "input1_part019_p271-285.pdf",
+   "pdfPage": 6,
+   "globalPage": 276,
+   "section": "Արցախ",
+   "cropFraction": [
+    0.3707,
+    0.6279,
+    0.625,
+    0.8668
+   ],
+   "extraCrop": null,
+   "kind": "person",
+   "title": "Աշոտ «Բեկոր» Ղուլեան",
+   "caption": "Աշոտ «Բեկոր» Ղուլեան՝ իր կենսագրական էջին պատկերը։",
+   "identification": "placed on the subject's biography page in the source; no separate legible caption",
+   "identityVerified": false,
+   "destinations": {
+    "person": [
+     "ghoulyan"
+    ]
+   },
+   "derivatives": [
+    "assets/images/archive/B/full/ghoulyan-portrait-b.jpg",
+    "assets/images/archive/B/web/ghoulyan-portrait-b.webp",
+    "assets/images/archive/B/thumb/ghoulyan-portrait-b.webp"
+   ]
+  },
+  {
+   "id": "gharibian-portrait-01",
+   "pdf": "input1_part019_p271-285.pdf",
+   "pdfPage": 8,
+   "globalPage": 278,
+   "section": "Արցախ",
+   "cropFraction": [
+    0.3556,
+    0.2818,
+    0.6379,
+    0.5452
+   ],
+   "extraCrop": null,
+   "kind": "person",
+   "title": "Արթուր Ղարիպեան",
+   "caption": "Արթուր Ղարիպեան՝ իր կենսագրական էջին պատկերը։",
+   "identification": "placed on the subject's biography page in the source; no separate legible caption",
+   "identityVerified": false,
+   "destinations": {
+    "person": [
+     "gharibian"
+    ]
+   },
+   "derivatives": [
+    "assets/images/archive/B/full/gharibian-portrait-01.jpg",
+    "assets/images/archive/B/web/gharibian-portrait-01.webp",
+    "assets/images/archive/B/thumb/gharibian-portrait-01.webp"
+   ]
+  },
+  {
+   "id": "ghevondian-portrait-01",
+   "pdf": "input1_part019_p271-285.pdf",
+   "pdfPage": 9,
+   "globalPage": 279,
+   "section": "Արցախ",
+   "cropFraction": [
+    0.3556,
+    0.2603,
+    0.6099,
+    0.5283
+   ],
+   "extraCrop": [
+    0.07,
+    1
+   ],
+   "kind": "person",
+   "title": "Պետօ Ղեւոնդեան",
+   "caption": "Պետօ Ղեւոնդեան՝ իր կենսագրական էջին պատկերը։",
+   "identification": "placed on the subject's biography page in the source; no separate legible caption",
+   "identityVerified": false,
+   "destinations": {
+    "person": [
+     "ghevondian"
+    ],
+    "event": [
+     "e7_3"
+    ]
+   },
+   "derivatives": [
+    "assets/images/archive/B/full/ghevondian-portrait-01.jpg",
+    "assets/images/archive/B/web/ghevondian-portrait-01.webp",
+    "assets/images/archive/B/thumb/ghevondian-portrait-01.webp"
+   ]
+  }
+ ]
+}

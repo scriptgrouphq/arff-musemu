@@ -1,0 +1,374 @@
+{
+ "folder": "A",
+ "work": {
+  "id": "DPG-A",
+  "title": "Դաշնակցական պատանիին գիրքը, Ա. հատոր",
+  "publisher": "Հ.Յ.Դ. Լիբանանի Պատանեկան Միութիւններու Ընդհանուր Վարիչ Մարմին",
+  "editions": "1st print Feb 2003; 2nd print Feb 2005",
+  "language": "Western Armenian, classical orthography"
+ },
+ "pageNumbering": "printed page = global PDF page − 1 (verified on pp. 76/77 and 79–82). Global page = file start + PDF page − 1.",
+ "sequence": "Filenames match internal order; verified by continuous pagination and running text across every boundary.",
+ "ocr": "Tesseract 5, hye+eng, 300 dpi greyscale; raw text in docs/research/A/ocr/<part>_<page>.txt. OCR is noisy; facts were checked against page images where integrated.",
+ "excludedContent": "One casualty figure in Chapter 12 (printed p.265) is attributed by the book to Turkish sources and was deliberately not used (project source policy).",
+ "files": [
+  {
+   "order": 1,
+   "filename": "A/input_part001_p1-29.pdf",
+   "sizeBytes": 22152015,
+   "pdfPages": 29,
+   "globalPages": [
+    1,
+    29
+   ],
+   "printedPages": [
+    0,
+    28
+   ],
+   "textLayer": false,
+   "scan": "one JPEG per page, ~2200×3190 px, ~300 dpi",
+   "firstSection": "Front matter (cover, title, forewords, contents)",
+   "lastSection": "Գլուխ 1 · Հայաստանն ու հայ ժողովուրդը",
+   "chaptersStartingHere": [
+    "Գլուխ 1 · Հայաստանն ու հայ ժողովուրդը"
+   ],
+   "imagesExtracted": [],
+   "citedByRecords": [],
+   "boundaryCheck": "Starts with the cover (p.1).",
+   "status": "processed (OCR complete, read for integration)"
+  },
+  {
+   "order": 2,
+   "filename": "A/input_part002_p30-58.pdf",
+   "sizeBytes": 26415366,
+   "pdfPages": 29,
+   "globalPages": [
+    30,
+    58
+   ],
+   "printedPages": [
+    29,
+    57
+   ],
+   "textLayer": false,
+   "scan": "one JPEG per page, ~2200×3190 px, ~300 dpi",
+   "firstSection": "Գլուխ 1 · Հայաստանն ու հայ ժողովուրդը",
+   "lastSection": "Գլուխ 3 · Հիմնադիր սերունդը",
+   "chaptersStartingHere": [
+    "Գլուխ 2 · Հ.Յ.Դ.-ի ծնունդն ու կազմաւորումը",
+    "Գլուխ 3 · Հիմնադիր սերունդը"
+   ],
+   "imagesExtracted": [
+    "programme-1998-cover",
+    "bylaws-1998-cover",
+    "arf-emblem-colour",
+    "droshak-pro-armenia-mastheads",
+    "pro-armenia-page",
+    "founders-trinity"
+   ],
+   "citedByRecords": [
+    "e1_1",
+    "e1_2",
+    "e1_3"
+   ],
+   "boundaryCheck": "Checked against OCR: the text at the boundary continues logically (a running sentence or a new section heading). No duplicated or missing pages found.",
+   "status": "processed (OCR complete, read for integration)"
+  },
+  {
+   "order": 3,
+   "filename": "A/input_part003_p59-87.pdf",
+   "sizeBytes": 25227829,
+   "pdfPages": 29,
+   "globalPages": [
+    59,
+    87
+   ],
+   "printedPages": [
+    58,
+    86
+   ],
+   "textLayer": false,
+   "scan": "one JPEG per page, ~2200×3190 px, ~300 dpi",
+   "firstSection": "Գլուխ 3 · Հիմնադիր սերունդը",
+   "lastSection": "Գլուխ 4 · Ֆետայական շարժումը",
+   "chaptersStartingHere": [
+    "Գլուխ 4 · Ֆետայական շարժումը"
+   ],
+   "imagesExtracted": [
+    "mikaelian-portrait-01",
+    "sofia-1904-congress",
+    "rostom-family",
+    "rostom-matteos",
+    "rostom-karin-1910",
+    "congress-8-karin-1914",
+    "shatirian-portrait-01",
+    "sahakian-portrait-01",
+    "yusufian-portrait-01",
+    "aknouni-portrait-01",
+    "kocharian-portrait-01"
+   ],
+   "citedByRecords": [
+    "e1_2",
+    "e1_4",
+    "kocharian",
+    "mikaelian",
+    "rostom",
+    "sahakian",
+    "shatirian",
+    "yusufian"
+   ],
+   "boundaryCheck": "Checked against OCR: the text at the boundary continues logically (a running sentence or a new section heading). No duplicated or missing pages found.",
+   "status": "processed (OCR complete, read for integration)"
+  },
+  {
+   "order": 4,
+   "filename": "A/input_part004_p88-116.pdf",
+   "sizeBytes": 24962794,
+   "pdfPages": 29,
+   "globalPages": [
+    88,
+    116
+   ],
+   "printedPages": [
+    87,
+    115
+   ],
+   "textLayer": false,
+   "scan": "one JPEG per page, ~2200×3190 px, ~300 dpi",
+   "firstSection": "Գլուխ 4 · Ֆետայական շարժումը",
+   "lastSection": "Գլուխ 5 · Կուկունեանի արշաւանքը",
+   "chaptersStartingHere": [
+    "Գլուխ 5 · Կուկունեանի արշաւանքը"
+   ],
+   "imagesExtracted": [
+    "fedayi-costume",
+    "nevruz-group-1904",
+    "shant-group-1902",
+    "vorsgan-group-01",
+    "arabo-portrait-01",
+    "aramian-painting",
+    "sanasarian-karin"
+   ],
+   "citedByRecords": [
+    "a_arabo",
+    "a_gougounian",
+    "arabo",
+    "aramian",
+    "e1_3",
+    "gougounian"
+   ],
+   "boundaryCheck": "Checked against OCR: the text at the boundary continues logically (a running sentence or a new section heading). No duplicated or missing pages found.",
+   "status": "processed (OCR complete, read for integration)"
+  },
+  {
+   "order": 5,
+   "filename": "A/input_part005_p117-145.pdf",
+   "sizeBytes": 25631632,
+   "pdfPages": 29,
+   "globalPages": [
+    117,
+    145
+   ],
+   "printedPages": [
+    116,
+    144
+   ],
+   "textLayer": false,
+   "scan": "one JPEG per page, ~2200×3190 px, ~300 dpi",
+   "firstSection": "Գլուխ 5 · Կուկունեանի արշաւանքը",
+   "lastSection": "Գլուխ 6 · Կազմակերպական կառոյցը (Կարս)",
+   "chaptersStartingHere": [
+    "Գլուխ 6 · Կազմակերպական կառոյցը (Կարս)"
+   ],
+   "imagesExtracted": [
+    "vorsgan-group-02",
+    "gougounian-expedition-members",
+    "keri-khecho",
+    "yeprem-horse",
+    "yeprem-cavalry-1908",
+    "yeprem-commanders",
+    "torgom-portrait-01",
+    "tourpakh-portrait-01"
+   ],
+   "citedByRecords": [
+    "a_gougounian",
+    "a_kars",
+    "a_khalil",
+    "a_vorsgan",
+    "keri",
+    "torgom",
+    "tourpakh"
+   ],
+   "boundaryCheck": "Checked against OCR: the text at the boundary continues logically (a running sentence or a new section heading). No duplicated or missing pages found.",
+   "status": "processed (OCR complete, read for integration)"
+  },
+  {
+   "order": 6,
+   "filename": "A/input_part006_p146-174.pdf",
+   "sizeBytes": 28564790,
+   "pdfPages": 29,
+   "globalPages": [
+    146,
+    174
+   ],
+   "printedPages": [
+    145,
+    173
+   ],
+   "textLayer": false,
+   "scan": "one JPEG per page, ~2200×3190 px, ~300 dpi",
+   "firstSection": "Գլուխ 6 · Կազմակերպական կառոյցը (Կարս)",
+   "lastSection": "Գլուխ 7 · Պանք Օթոմանի գրաւումը",
+   "chaptersStartingHere": [
+    "Գլուխ 7 · Պանք Օթոմանի գրաւումը"
+   ],
+   "imagesExtracted": [
+    "bank-ottoman-marseille",
+    "vardan-shahbaz"
+   ],
+   "citedByRecords": [
+    "e1_7"
+   ],
+   "boundaryCheck": "Checked against OCR: the text at the boundary continues logically (a running sentence or a new section heading). No duplicated or missing pages found.",
+   "status": "processed (OCR complete, read for integration)"
+  },
+  {
+   "order": 7,
+   "filename": "A/input_part007_p175-203.pdf",
+   "sizeBytes": 24633798,
+   "pdfPages": 29,
+   "globalPages": [
+    175,
+    203
+   ],
+   "printedPages": [
+    174,
+    202
+   ],
+   "textLayer": false,
+   "scan": "one JPEG per page, ~2200×3190 px, ~300 dpi",
+   "firstSection": "Գլուխ 8 · Խանասորի արշաւանքը",
+   "lastSection": "Գլուխ 9 · Խաթաւինի եւ Ջաղացքի կռիւները",
+   "chaptersStartingHere": [
+    "Գլուխ 8 · Խանասորի արշաւանքը",
+    "Գլուխ 9 · Խաթաւինի եւ Ջաղացքի կռիւները"
+   ],
+   "imagesExtracted": [
+    "khanasor-command",
+    "khanasor-plain",
+    "khanasor-detachment",
+    "vardan-portrait-01",
+    "maro-portrait",
+    "karo-portrait",
+    "banner-1890-1896"
+   ],
+   "citedByRecords": [
+    "a_khatavin",
+    "e1_8",
+    "mushegh"
+   ],
+   "boundaryCheck": "Checked against OCR: the text at the boundary continues logically (a running sentence or a new section heading). No duplicated or missing pages found.",
+   "status": "processed (OCR complete, read for integration)"
+  },
+  {
+   "order": 8,
+   "filename": "A/input_part008_p204-232.pdf",
+   "sizeBytes": 21144716,
+   "pdfPages": 29,
+   "globalPages": [
+    204,
+    232
+   ],
+   "printedPages": [
+    203,
+    231
+   ],
+   "textLayer": false,
+   "scan": "one JPEG per page, ~2200×3190 px, ~300 dpi",
+   "firstSection": "Գլուխ 9 · Խաթաւինի եւ Ջաղացքի կռիւները",
+   "lastSection": "Գլուխ 10 · Պշարէ Խալիլի ահաբեկումը",
+   "chaptersStartingHere": [
+    "Գլուխ 10 · Պշարէ Խալիլի ահաբեկումը"
+   ],
+   "imagesExtracted": [
+    "mushegh-portrait",
+    "khatavin-fighters"
+   ],
+   "citedByRecords": [
+    "a_khalil",
+    "a_khatavin",
+    "balabekh",
+    "e1_10",
+    "e1_9",
+    "mushegh"
+   ],
+   "boundaryCheck": "Checked against OCR: the text at the boundary continues logically (a running sentence or a new section heading). No duplicated or missing pages found.",
+   "status": "processed (OCR complete, read for integration)"
+  },
+  {
+   "order": 9,
+   "filename": "A/input_part009_p233-261.pdf",
+   "sizeBytes": 27386012,
+   "pdfPages": 29,
+   "globalPages": [
+    233,
+    261
+   ],
+   "printedPages": [
+    232,
+    260
+   ],
+   "textLayer": false,
+   "scan": "one JPEG per page, ~2200×3190 px, ~300 dpi",
+   "firstSection": "Գլուխ 10 · Պշարէ Խալիլի ահաբեկումը",
+   "lastSection": "Գլուխ 11 · Առաքելոց վանքի կռիւը",
+   "chaptersStartingHere": [
+    "Գլուխ 11 · Առաքելոց վանքի կռիւը"
+   ],
+   "imagesExtracted": [
+    "andranik-comrades",
+    "andranik-portrait-01",
+    "arakelots-abbot",
+    "koriun-portrait",
+    "seyto-boghos-portrait"
+   ],
+   "citedByRecords": [
+    "e2_1",
+    "seyto"
+   ],
+   "boundaryCheck": "Checked against OCR: the text at the boundary continues logically (a running sentence or a new section heading). No duplicated or missing pages found.",
+   "status": "processed (OCR complete, read for integration)"
+  },
+  {
+   "order": 10,
+   "filename": "A/input_part010_p262-285.pdf",
+   "sizeBytes": 22864057,
+   "pdfPages": 24,
+   "globalPages": [
+    262,
+    285
+   ],
+   "printedPages": [
+    261,
+    284
+   ],
+   "textLayer": false,
+   "scan": "one JPEG per page, ~2200×3190 px, ~300 dpi",
+   "firstSection": "Գլուխ 11 · Առաքելոց վանքի կռիւը",
+   "lastSection": "Գլուխ 12 · Նեւրուզի եւ Խանի խումբերը",
+   "chaptersStartingHere": [
+    "Գլուխ 12 · Նեւրուզի եւ Խանի խումբերը"
+   ],
+   "imagesExtracted": [
+    "nevruz-group-02",
+    "armourers-1890-1914"
+   ],
+   "citedByRecords": [
+    "a_nevruz_khan",
+    "e1_4"
+   ],
+   "boundaryCheck": "Checked against OCR: the text at the boundary continues logically (a running sentence or a new section heading). No duplicated or missing pages found.",
+   "status": "processed (OCR complete, read for integration)"
+  }
+ ]
+}
