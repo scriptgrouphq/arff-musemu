@@ -22,9 +22,7 @@ export const COL = {
   poleTop: '#F0F1F2',
   node: '#202429',
   node2: '#2B3036',
-  border: 'rgba(56,189,248,0.55)', // other countries: light Electric Blue
-  armBorder: '#C32638', // present-day Armenia: bold Scarlet Red
-  hist: '255,140,30', // historical Armenia: orange
+  border: '#C32638', // country borders: bold Scarlet Red
   arm: 'rgba(195,38,56,0.16)',
   armLine: '#E5566A',
 };
