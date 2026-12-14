@@ -40,6 +40,9 @@
     <button id="bSongs" class="tool" type="button" title="Երգարան" aria-label="Երգարան">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12M9 18a3 3 0 1 1-3-3 3 3 0 0 1 3 3Zm10-2a3 3 0 1 1-3-3 3 3 0 0 1 3 3Z"/></svg><span>Երգարան</span>
     </button>
+    <button id="bAuth" class="tool" type="button" hidden aria-label="Ադմինի մուտք">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Մուտք</span>
+    </button>
     <button id="bPresent" class="tool" type="button" title="Ներկայացման ռեժիմ (P)" aria-label="Ներկայացման ռեժիմ">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM12 16v4M8 20h8"/></svg><span>Ներկայացում</span>
     </button>
@@ -160,13 +163,24 @@
 </div>
 <div id="presentProgress" hidden><i></i></div>
 
+<!-- ── admin sign-in (visible only when the Node server provides /api) ── -->
+<div id="authBox" hidden role="dialog" aria-modal="true" aria-labelledby="authTitle">
+  <form id="authForm" autocomplete="on">
+    <h2 id="authTitle">Ադմինի մուտք</h2>
+    <label for="authEmail">Էլ. փոստ</label><input id="authEmail" type="email" autocomplete="username" required>
+    <label for="authPw">Գաղտնաբառ</label><input id="authPw" type="password" autocomplete="current-password" required>
+    <p id="authErr" role="alert"></p>
+    <div class="fb"><button class="btn" id="authCancel" type="button">Չեղարկել</button><button class="btn btn-primary" type="submit">Մուտք</button></div>
+  </form>
+</div>
+
 <!-- ── songbook ── -->
 <section id="songs" hidden aria-label="Երգարան">
   <div id="shead">
     <h1>Երգարան</h1>
     <input id="sq" type="search" placeholder="Փնտռել՝ վերնագիր, բառ կամ հեղինակ…" aria-label="Փնտռել">
-    <button class="btn" id="sexp" type="button" title="Արտածել JSON">JSON ↓</button>
-    <button class="btn btn-primary" id="sadd" type="button">+ Նոր երգ</button>
+    <button class="btn admin-only" id="sexp" type="button" title="Արտածել JSON">JSON ↓</button>
+    <button class="btn btn-primary admin-only" id="sadd" type="button">+ Նոր երգ</button>
     <button class="icon-btn" id="sx" type="button" aria-label="Փակել">✕</button>
   </div>
   <div id="smain">
@@ -198,8 +212,8 @@
     </div>
     <label for="fdesc">Նկարագրութիւն</label><input id="fdesc">
     <label for="flyr">Բառերը (կարելի է LRC՝ [00:12.50] տող)</label><textarea id="flyr"></textarea>
-    <label for="ffile">Ձայնային ֆայլ</label><input type="file" id="ffile" accept="audio/*">
-    <label for="furl">կամ ձայնի հասցէ (URL)</label><input id="furl">
+    <label for="ffile">Ձայնային ֆայլ (mp3) *</label><input type="file" id="ffile" accept="audio/mpeg,.mp3">
+    <p id="ferr" role="alert"></p>
     <div class="fb"><button class="btn" id="fx" type="button">Չեղարկել</button><button class="btn btn-primary" id="fsave" type="button">Պահպանել</button></div>
   </div>
 </div>

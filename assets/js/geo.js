@@ -101,12 +101,42 @@ export function buildGeoSet(topo) {
   for (const f of features) {
     if (f.name === 'Antarctica') continue;
     const rings = [];
-    for (const poly of f.polygons) for (const r of poly) if (r.length > 2) rings.push(packRing(r));
+    for (const poly of f.polygons) for (const r of poly) {
+      if (r.length < 3 || r.every((p) => p[1] < -58)) continue;
+      // a ring that jumps across the antimeridian is shifted so it stays in one piece
+      const fixed = [r[0].slice()];
+      for (let i = 1; i < r.length; i++) {
+        const q = r[i].slice(), pv = fixed[i - 1];
+        while (q[0] - pv[0] > 180) q[0] -= 360;
+        while (q[0] - pv[0] < -180) q[0] += 360;
+        fixed.push(q);
+      }
+      rings.push(packRing(fixed));
+    }
     const entry = { id: f.id, name: f.name, rings, polygons: f.polygons };
     land.push(entry);
     if (f.id) byId[f.id] = entry;
   }
-  const lines = (arr) => arr.filter((l) => l.length > 1).map(packRing);
+  // line sets: drop the Antarctic shelf (its arcs would smear into streaks in Mercator), cut
+  // every arc where it jumps across the antimeridian, and keep only usable polylines
+  const lines = (arr) => {
+    const out = [];
+    for (const l of arr) {
+      if (l.length < 2) continue;
+      if (l.every((p) => p[1] < -58)) continue;
+      if (l.every((p) => Math.abs(p[0]) > 179.4)) continue; // artificial cut along the antimeridian
+      let cur = [l[0]];
+      for (let i = 1; i < l.length; i++) {
+        const prev = l[i - 1], p = l[i];
+        if (Math.abs(p[0] - prev[0]) > 180) {
+          if (cur.length > 1) out.push(cur);
+          cur = [p];
+        } else cur.push(p);
+      }
+      if (cur.length > 1) out.push(cur);
+    }
+    return out.map(packRing);
+  };
   return { land, byId, borders: lines(borders), coast: lines(coast) };
 }
 

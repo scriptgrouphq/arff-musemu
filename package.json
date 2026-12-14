@@ -3,5 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "description": "ARF historical storybook and atlas",
-  "scripts": { "start": "node server.js" }
+  "scripts": {
+    "start": "node server.js",
+    "set-admin": "node tools/set-admin.js"
+  }
 }

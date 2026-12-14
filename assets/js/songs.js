@@ -3,6 +3,7 @@
 
 import { SONG_CATEGORIES } from './legacy-data.js';
 import { esc } from './data.js';
+import { auth, api, onAuth } from './auth.js';
 
 const STORE = 'arf-songs-v1';
 const $ = (id) => document.getElementById(id);
@@ -31,16 +32,8 @@ export class Songbook {
   }
 
   async init() {
-    let base = [];
-    try {
-      base = await fetch('songs.json').then((r) => (r.ok ? r.json() : []));
-    } catch {}
-    let user = [];
-    try {
-      user = JSON.parse(localStorage.getItem(STORE) || '[]');
-    } catch {}
-    this.songs = [...base.map((s, i) => ({ id: 's' + i, ...s })), ...user.map((s, i) => ({ id: 'u' + i, user: 1, ...s }))];
-    this.render();
+    await this.load();
+    onAuth(() => this.root && this.render());
 
     $('sx').onclick = () => this.close();
     $('sq').oninput = (e) => {
@@ -65,6 +58,13 @@ export class Songbook {
     $('prog').oninput = (e) => {
       if (a.duration) a.currentTime = (e.target.value / 1000) * a.duration;
     };
+  }
+
+  async load() {
+    const get = (u) => fetch(u, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : [])).catch(() => []);
+    const [base, lib] = await Promise.all([get('songs.json'), get('music.json')]);
+    this.songs = [...(Array.isArray(base) ? base : []).map((s, i) => ({ id: 's' + i, ...s })), ...(Array.isArray(lib) ? lib : [])];
+    this.render();
   }
 
   open() {
@@ -113,7 +113,7 @@ export class Songbook {
     const list = this.filtered();
     $('scount').textContent = list.length + ' երգ';
     if (!this.songs.length) {
-      $('sgrid').innerHTML = `<div class="sempty"><i aria-hidden="true">♪</i><b>Երգարանը դեռ դատարկ է</b><p>Սեղմեցէք «Նոր երգ»՝ առաջին երգը աւելցնելու համար։</p></div>`;
+      $('sgrid').innerHTML = `<div class="sempty"><i aria-hidden="true">♪</i><b>Երգարանը դեռ դատարկ է</b>${auth.admin ? '<p>Սեղմեցէք «Նոր երգ»՝ առաջին երգը աւելցնելու համար։</p>' : '<p>Երգերը շուտով կ՚աւելնան։</p>'}</div>`;
       return;
     }
     if (!list.length) {
@@ -155,9 +155,16 @@ export class Songbook {
         <h2>${esc(s.title)}</h2>
         <p class="meta">${esc([s.author && 'Խօսք՝ ' + s.author, s.composer && 'Երաժշտութիւն՝ ' + s.composer].filter(Boolean).join(' · '))}</p>
         ${s.desc ? `<p class="dsc">${esc(s.desc)}</p>` : ''}
+        ${s.audio ? `<div class="song-actions"><a class="btn" id="sdl" href="${esc(s.audio)}" download="${esc(s.title.replace(/[^\p{L}\p{N} ._-]/gu, ' ').trim() || 'song')}.mp3">↓ Բեռնել mp3</a>${auth.admin && s.server ? '<button class="btn" id="sdel" type="button">Ջնջել</button>' : ''}</div>` : ''}
       </header>
       <div class="lyr" id="lyr">${lines || '<p class="ly st dim">Բառերը դեռ աւելցուած չեն</p>'}</div>`;
     $('sback').onclick = () => $('sdet').classList.remove('on');
+    const del = $('sdel');
+    if (del) del.onclick = async () => {
+      if (!confirm('Ջնջե՞լ այս երգը։')) return;
+      const r = await api('api/music/' + s.id, { method: 'DELETE' });
+      if (r.ok) { a.pause(); $('pbar').classList.remove('on'); $('sdet').classList.remove('on'); await this.load(); }
+    };
     $('sbody').querySelectorAll('.ly[data-i]').forEach((p) => {
       p.onclick = () => {
         a.currentTime = this.lrc[+p.dataset.i].t;
@@ -208,37 +215,31 @@ export class Songbook {
     $('fcat').innerHTML = SONG_CATEGORIES.map((c) => `<option>${esc(c)}</option>`).join('') + '<option value="__n">+ Նոր կարգ…</option>';
   }
 
-  persist() {
-    try {
-      localStorage.setItem(STORE, JSON.stringify(this.songs.filter((s) => s.user).map((s) => ({ ...s, audio: s.audioUrl || '' }))));
-    } catch {}
-  }
-
-  save() {
+  async save() {
+    if (!auth.admin) return;
     const title = $('ftitle').value.trim();
+    const file = $('ffile').files[0];
+    const err = $('ferr');
+    err.textContent = '';
     if (!title) return $('ftitle').focus();
+    if (!file) return (err.textContent = 'Ընտրեցէք mp3 ֆայլ։');
+    if (file.size > 40 * 1024 * 1024) return (err.textContent = 'Ֆայլը շատ մեծ է (մինչեւ 40 ՄԲ)։');
     let cat = $('fcat').value;
     if (cat === '__n') cat = $('fcat2').value.trim() || 'Այլ';
-    const file = $('ffile').files[0];
-    const url = $('furl').value.trim();
-    this.songs.push({
-      id: 'u' + Date.now(),
-      user: 1,
-      title,
-      cat,
-      author: $('fauthor').value.trim(),
-      composer: $('fcomp').value.trim(),
-      year: $('fyear').value.trim(),
-      desc: $('fdesc').value.trim(),
-      lyrics: $('flyr').value,
-      audio: file ? URL.createObjectURL(file) : url,
-      audioUrl: url,
-    });
-    this.persist();
-    ['ftitle', 'fauthor', 'fcomp', 'fyear', 'fdesc', 'flyr', 'furl', 'ffile'].forEach((id) => ($(id).value = ''));
+    const meta = { title, cat, author: $('fauthor').value, composer: $('fcomp').value, year: $('fyear').value, desc: $('fdesc').value, lyrics: $('flyr').value };
+    const b64 = btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(meta))));
+    const btn = $('fsave');
+    btn.disabled = true;
+    const r = await api('api/music', { method: 'POST', headers: { 'X-Meta': b64, 'Content-Type': 'audio/mpeg' }, body: file });
+    btn.disabled = false;
+    if (!r.ok) {
+      err.textContent = r.status === 401 ? 'Նորէն մուտք գործեցէք։' : r.status === 415 ? 'Ֆայլը mp3 չէ։' : 'Չյաջողեցաւ պահպանել։';
+      return;
+    }
+    ['ftitle', 'fauthor', 'fcomp', 'fyear', 'fdesc', 'flyr', 'ffile'].forEach((id) => ($(id).value = ''));
     $('sform').classList.remove('on');
     this.cat = 'ALL';
-    this.render();
+    await this.load();
   }
 
   exportJson() {

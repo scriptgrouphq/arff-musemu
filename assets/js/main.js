@@ -14,6 +14,8 @@ import { Stage } from './stage.js';
 import { Timeline } from './timeline.js';
 import { Sheet, personHtml, personDirHtml, placeHtml, castMapHtml, bindCastMap, chaptersHtml } from './sheets.js';
 import { Songbook } from './songs.js';
+import { initAuth, guardVisitor } from './auth.js';
+import { swipeToClose } from './touch.js';
 import { BordersExplorer } from './borders.js';
 import { FlagCanvas, loadFlag, reduceMotion } from './flag.js';
 import { buildEiffelSprite } from './eiffel.js';
@@ -506,7 +508,7 @@ function showHome() {
   document.body.classList.add('home-open');
   introAtlas.setActive(true);
   introAtlas.resize();
-  introAtlas.setView({ lon: 26, lat: 30, zoom: 2.7 });
+  introAtlas.setView({ lon: 26, lat: 28, zoom: 2.55 });
   startDrift();
   introFlag.start();
   setNav('home');
@@ -705,7 +707,7 @@ async function boot() {
 
   // intro backdrop: a slow, quiet world
   introAtlas = new Atlas($('introMap'), { geoLo: app.geoLo, geoHi: app.geoHi, interactive: false, labels: false, minZoom: 1.5, maxZoom: 12 });
-  introAtlas.setView({ lon: 26, lat: 30, zoom: 2.7 });
+  introAtlas.setView({ lon: 26, lat: 28, zoom: 2.55 });
   introAtlas.setYear(1890, true);
   startDrift();
   introFlag = new FlagCanvas($('introFlag'), { width: 88 });
@@ -719,6 +721,15 @@ async function boot() {
   about.onChange = (sec) => app.view === 'about' && writeUrl('/about/' + sec, false);
   await about.load().catch((e) => console.warn('about.json unavailable', e));
   search = new Search($('search'), { onAction, aboutIndex: () => about.index() });
+  guardVisitor();
+  initAuth();
+  // swipe down closes panels on touch screens
+  swipeToClose(document.querySelector('#sheet .sheet-panel'), { scroller: document.querySelector('#sheet .sheet-body'), isOpen: () => sheet.isOpen, onClose: () => sheet.close() });
+  swipeToClose(document.querySelector('#viewer .viewer-panel'), { scroller: document.querySelector('#viewer .viewer-meta') || document.querySelector('#viewer .viewer-panel'), isOpen: () => viewer.isOpen, onClose: () => viewer.close() });
+  swipeToClose(document.querySelector('#search .search-panel'), { scroller: document.getElementById('sResults'), isOpen: () => !document.getElementById('search').hidden, onClose: () => search.close() });
+  swipeToClose($('mapInfo'), { isOpen: () => !$('mapInfo').hidden && $('mapInfo').classList.contains('open'), onClose: () => hideMapInfo() });
+  swipeToClose($('songs'), { scroller: document.getElementById('scont'), isOpen: () => songs.isOpen, onClose: () => songs.close() });
+  swipeToClose(document.querySelector('#authForm'), { isOpen: () => !$('authBox').hidden, onClose: () => ($('authBox').hidden = true) });
   songs = new Songbook();
   songs.init();
 
