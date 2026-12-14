@@ -1,9 +1,9 @@
 // sheets.js — the single "reader sheet" used for every piece of detailed information
 // (person dossiers, place notes, the phase cast network, the chapter index).
 
-import { PHASES, PERSON_KINDS, PERSON_KINDS_PLURAL } from './legacy-data.js';
-import { state, esc, cleanTitle, pad2, phaseRange, phaseInfo, imagesFor } from './data.js';
-import { portraitHtml, figureHtml, refsHtml } from './media.js';
+import { PHASES, PERSON_KINDS, PERSON_KINDS_PLURAL } from './legacy-data.js?v=20261214b';
+import { state, esc, cleanTitle, pad2, phaseRange, phaseInfo, imagesFor } from './data.js?v=20261214b';
+import { portraitHtml, figureHtml, refsHtml } from './media.js?v=20261214b';
 
 export class Sheet {
   constructor(root, { onAction }) {

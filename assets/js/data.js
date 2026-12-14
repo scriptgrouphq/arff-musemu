@@ -2,9 +2,9 @@
 // The relationships (phase assignment by year, person uids, event↔person links) follow the
 // original application exactly; no record is filtered, shortened or rewritten.
 
-import { PHASES } from './legacy-data.js';
+import { PHASES } from './legacy-data.js?v=20261214b';
 
-const getJSON = (url) => fetch(url).then((r) => {
+const getJSON = (url) => fetch(url, { cache: 'no-cache' }).then((r) => {
   if (!r.ok) throw new Error(url + ' → ' + r.status);
   return r.json();
 });
@@ -97,13 +97,13 @@ export async function loadData() {
   state.world110 = w110;
   state.content = content;
   try {
-    const sr = await fetch('sources.json');
+    const sr = await fetch('sources.json', { cache: 'no-cache' });
     state.sources = sr.ok ? (await sr.json()).works || {} : {};
   } catch {
     state.sources = {};
   }
   try {
-    const im = await fetch('images.json');
+    const im = await fetch('images.json', { cache: 'no-cache' });
     loadImages(im.ok ? await im.json() : {});
   } catch (e) {
     console.warn('images.json unavailable', e);

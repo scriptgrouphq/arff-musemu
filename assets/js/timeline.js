@@ -1,9 +1,9 @@
 // timeline.js — the compact horizontal orientation strip.
 // Native horizontal scrolling (mouse drag, trackpad, touch) with a selected-node centring behaviour.
 
-import { PHASES, eraFlagSvg, eraAt } from './legacy-data.js';
-import { state, cleanTitle } from './data.js';
-import { reduceMotion } from './flag.js';
+import { PHASES, eraFlagSvg, eraAt } from './legacy-data.js?v=20261214b';
+import { state, cleanTitle } from './data.js?v=20261214b';
+import { reduceMotion } from './flag.js?v=20261214b';
 
 // milestones: founding moments, statehood, the Genocide — drawn as larger diamond markers
 const MAJOR = new Set(['found', 'state', 'genocide']);

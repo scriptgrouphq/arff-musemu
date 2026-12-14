@@ -1,8 +1,8 @@
 // viewer.js — full-size archival image viewer with caption, attribution and source page.
 // Accessible dialog: focus moves in, Esc / arrows work, focus returns to the opener.
 
-import { state, esc, eventById } from './data.js';
-import { citeLabel, citeLocator } from './media.js';
+import { state, esc, eventById } from './data.js?v=20261214b';
+import { citeLabel, citeLocator } from './media.js?v=20261214b';
 
 const KIND = {
   person: 'Դիմանկար',

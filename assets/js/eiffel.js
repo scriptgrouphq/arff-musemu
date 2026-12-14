@@ -1,4 +1,4 @@
-import { COL } from './theme.js';
+import { COL } from './theme.js?v=20261214b';
 // eiffel.js — reads the original eiffel.txt (a base64 glTF-binary model) and renders it once
 // into a small blueprint-style sprite used as the Paris landmark on the atlas.
 

@@ -4,11 +4,11 @@
 // All text comes from the data layer; this module only arranges it.
 // One filter pattern everywhere: a compact bar, a Show/Hide panel, active-filter count and reset.
 
-import { state, esc, cleanTitle, pad2, phaseRange, imagesFor, eventById } from './data.js';
-import { PHASES, CATEGORIES, PERSON_KINDS, PERSON_KINDS_PLURAL } from './legacy-data.js';
-import { figureHtml, portraitHtml, refsHtml, imgTag, monogram } from './media.js';
-import { KINDS, kindLabel } from './viewer.js';
-import { fold } from './search.js';
+import { state, esc, cleanTitle, pad2, phaseRange, imagesFor, eventById } from './data.js?v=20261214b';
+import { PHASES, CATEGORIES, PERSON_KINDS, PERSON_KINDS_PLURAL } from './legacy-data.js?v=20261214b';
+import { figureHtml, portraitHtml, refsHtml, imgTag, monogram } from './media.js?v=20261214b';
+import { KINDS, kindLabel } from './viewer.js?v=20261214b';
+import { fold } from './search.js?v=20261214b';
 
 /* ───────── shared helpers ───────── */
 

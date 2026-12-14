@@ -1,9 +1,9 @@
 // songs.js — the songbook (songs.json + user-added songs in localStorage, LRC-synced lyrics,
 // audio player, JSON export). Behaviour is ported 1:1 from the original; only the interface changed.
 
-import { SONG_CATEGORIES } from './legacy-data.js';
-import { esc } from './data.js';
-import { auth, api, onAuth } from './auth.js';
+import { SONG_CATEGORIES } from './legacy-data.js?v=20261214b';
+import { esc } from './data.js?v=20261214b';
+import { auth, api, onAuth } from './auth.js?v=20261214b';
 
 const STORE = 'arf-songs-v1';
 const $ = (id) => document.getElementById(id);

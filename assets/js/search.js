@@ -1,9 +1,9 @@
 // search.js — one index over events, people, places, phases, archival images and the
 // institutional sections. Classical / reformed Armenian spellings are folded together.
 
-import { state, esc, cleanTitle, phaseRange } from './data.js';
-import { PHASES, CATEGORIES, PERSON_KINDS } from './legacy-data.js';
-import { trapFocus, kindLabel } from './viewer.js';
+import { state, esc, cleanTitle, phaseRange } from './data.js?v=20261214b';
+import { PHASES, CATEGORIES, PERSON_KINDS } from './legacy-data.js?v=20261214b';
+import { trapFocus, kindLabel } from './viewer.js?v=20261214b';
 
 /** Fold for matching: lower-case, classical→reformed approximations, strip punctuation. */
 export function fold(s) {

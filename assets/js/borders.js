@@ -1,8 +1,8 @@
 // borders.js — the "Armenia's borders by year" explorer (eras.json), now drawn on the main atlas
 // instead of in a separate little map. Same data, same confidence/dispute/source information.
 
-import { CONFIDENCE, KEY_YEARS } from './legacy-data.js';
-import { state, esc } from './data.js';
+import { CONFIDENCE, KEY_YEARS } from './legacy-data.js?v=20261214b';
+import { state, esc } from './data.js?v=20261214b';
 
 const $ = (id) => document.getElementById(id);
 const yearLabel = (y) => (y < 0 ? 'Ք.ա. ' + Math.ceil(-y) : String(Math.floor(y)));

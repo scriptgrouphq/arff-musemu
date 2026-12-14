@@ -1,9 +1,9 @@
 // about.js — the institutional page: a horizontal landing page of eight sections, built from about.json.
 // Each section scrolls vertically inside itself; sections change with arrows, dots, keys and swipes.
 
-import { state, esc } from './data.js';
-import { figureHtml, refsHtml } from './media.js';
-import { reduceMotion } from './flag.js';
+import { state, esc } from './data.js?v=20261214b';
+import { figureHtml, refsHtml } from './media.js?v=20261214b';
+import { reduceMotion } from './flag.js?v=20261214b';
 
 const PART_ICON = {
   flag: '<path d="M6 21V4M6 4h11l-2.5 4L17 12H6"/>',
@@ -52,7 +52,7 @@ export class About {
 
   async load() {
     if (this.data) return this.data;
-    const r = await fetch('about.json');
+    const r = await fetch('about.json', { cache: 'no-cache' });
     if (!r.ok) throw new Error('about.json → ' + r.status);
     this.data = await r.json();
     this.render();

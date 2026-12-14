@@ -5,10 +5,10 @@
 // It consumes the original datasets (world50 / world110 topologies, territory rings,
 // label tables, eras and places) — nothing is hard-coded to a subset.
 
-import { project0, unproject0, packRing, boundsOf, centroid } from './geo.js';
-import { drawWavingFlag, reduceMotion } from './flag.js';
-import { COL } from './theme.js';
-import { TERRITORIES, COUNTRY_LABELS, CITY_LABELS, REGION_LABELS, HIDDEN_CITY_LABELS } from './legacy-data.js';
+import { project0, unproject0, packRing, boundsOf, centroid } from './geo.js?v=20261214b';
+import { drawWavingFlag, reduceMotion } from './flag.js?v=20261214b';
+import { COL } from './theme.js?v=20261214b';
+import { TERRITORIES, COUNTRY_LABELS, CITY_LABELS, REGION_LABELS, HIDDEN_CITY_LABELS } from './legacy-data.js?v=20261214b';
 
 // palette lives in theme.js (single fixed identity)
 

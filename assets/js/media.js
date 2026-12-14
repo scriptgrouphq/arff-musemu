@@ -1,7 +1,7 @@
 // media.js — archival figures, portraits (with a typographic fallback, never an invented face)
 // and the small, unobtrusive source-reference blocks.
 
-import { state, esc } from './data.js';
+import { state, esc } from './data.js?v=20261214b';
 
 /** Works cited across the museum (sources.json). */
 export const work = (id) => (state.sources && state.sources[id]) || null;

@@ -1,26 +1,26 @@
 // main.js — application controller.
 // Story (horizontal book) is the primary experience; the atlas, timeline and reader sheets support it.
 
-import { loadData, state, esc, cleanTitle, pad2, phaseRange, eventById } from './data.js';
-import { Rooms, PLACE_CATS, placeEvents, placeCover } from './rooms.js';
-import { About } from './about.js';
-import { Search } from './search.js';
-import { Viewer, trapFocus } from './viewer.js';
-import { revealIn, initMotion } from './motion.js';
-import { buildGeoSet } from './geo.js';
-import { zoomFromEventZ } from './geo.js';
-import { Atlas } from './atlas.js';
-import { Stage } from './stage.js';
-import { Timeline } from './timeline.js';
-import { Sheet, personHtml, personDirHtml, placeHtml, castMapHtml, bindCastMap, chaptersHtml } from './sheets.js';
-import { Songbook } from './songs.js';
-import { initAuth, guardVisitor } from './auth.js';
-import { swipeToClose } from './touch.js';
-import { BordersExplorer } from './borders.js';
-import { FlagCanvas, loadFlag, reduceMotion } from './flag.js';
-import { buildEiffelSprite } from './eiffel.js';
-import { phasePoints } from './pages.js';
-import { PHASES, eraFlagSvg, eraAt } from './legacy-data.js';
+import { loadData, state, esc, cleanTitle, pad2, phaseRange, eventById } from './data.js?v=20261214b';
+import { Rooms, PLACE_CATS, placeEvents, placeCover } from './rooms.js?v=20261214b';
+import { About } from './about.js?v=20261214b';
+import { Search } from './search.js?v=20261214b';
+import { Viewer, trapFocus } from './viewer.js?v=20261214b';
+import { revealIn, initMotion } from './motion.js?v=20261214b';
+import { buildGeoSet } from './geo.js?v=20261214b';
+import { zoomFromEventZ } from './geo.js?v=20261214b';
+import { Atlas } from './atlas.js?v=20261214b';
+import { Stage } from './stage.js?v=20261214b';
+import { Timeline } from './timeline.js?v=20261214b';
+import { Sheet, personHtml, personDirHtml, placeHtml, castMapHtml, bindCastMap, chaptersHtml } from './sheets.js?v=20261214b';
+import { Songbook } from './songs.js?v=20261214b';
+import { initAuth, guardVisitor } from './auth.js?v=20261214b';
+import { swipeToClose } from './touch.js?v=20261214b';
+import { BordersExplorer } from './borders.js?v=20261214b';
+import { FlagCanvas, loadFlag, reduceMotion } from './flag.js?v=20261214b';
+import { buildEiffelSprite } from './eiffel.js?v=20261214b';
+import { phasePoints } from './pages.js?v=20261214b';
+import { PHASES, eraFlagSvg, eraAt } from './legacy-data.js?v=20261214b';
 
 const $ = (id) => document.getElementById(id);
 const app = { atlasOpen: false, present: false, geoLo: null, geoHi: null, view: 'journey', homeOpen: true };

@@ -1,11 +1,11 @@
 // stage.js — the horizontal "book": a track of pages that slide sideways, with a segmented
 // progress pager, keyboard / touch / wheel navigation, and lazily-created map plates.
 
-import { buildPhasePages, SECTION_LABEL } from './pages.js';
-import { Atlas } from './atlas.js';
-import { FlagCanvas, reduceMotion } from './flag.js';
-import { state, pad2 } from './data.js';
-import { PHASES } from './legacy-data.js';
+import { buildPhasePages, SECTION_LABEL } from './pages.js?v=20261214b';
+import { Atlas } from './atlas.js?v=20261214b';
+import { FlagCanvas, reduceMotion } from './flag.js?v=20261214b';
+import { state, pad2 } from './data.js?v=20261214b';
+import { PHASES } from './legacy-data.js?v=20261214b';
 
 export class Stage {
   constructor({ book, track, pager, geoLo, geoHi, landmark, onChange, onAction }) {

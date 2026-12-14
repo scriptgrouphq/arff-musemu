@@ -1,10 +1,10 @@
 // pages.js — turns one historical phase into a sequence of horizontally-paged editorial spreads.
 // All text is taken verbatim from content.json; this module only decides *composition*.
 
-import { PHASES, CATEGORIES, LEGEND_LABELS, PERSON_KINDS_PLURAL } from './legacy-data.js';
-import { state, esc, cleanTitle, pad2, phaseRange, phaseInfo, imagesFor } from './data.js';
-import { figureHtml, refsHtml, portraitHtml } from './media.js';
-import { zoomFromEventZ } from './geo.js';
+import { PHASES, CATEGORIES, LEGEND_LABELS, PERSON_KINDS_PLURAL } from './legacy-data.js?v=20261214b';
+import { state, esc, cleanTitle, pad2, phaseRange, phaseInfo, imagesFor } from './data.js?v=20261214b';
+import { figureHtml, refsHtml, portraitHtml } from './media.js?v=20261214b';
+import { zoomFromEventZ } from './geo.js?v=20261214b';
 
 export const SECTION_LABEL = {
   opening: 'Բացում',
